@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Copy of Jeopardy Pro",
+  "description": "A fully functional Jeopardy-style game application with two teams, a countdown timer, automatic scoring, and media support for questions. Built with React and Tailwind CSS for a modern, game-show aesthetic.",
+  "requestFramePermissions": []
+}
