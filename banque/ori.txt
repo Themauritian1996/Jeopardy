@@ -1,0 +1,25 @@
+1|O|Quel film a remporté l'Oscar du meilleur film en 2020?|Which film won the Oscar for Best Picture in 2020?|Parasite|Parasite
+1|M|Dans quel sport utilise-t-on un « birdie »?|In which sport do you hit a "birdie" with a racket?|le badminton|badminton
+1|M|Quel est le symbole chimique de l'or?|What is the chemical symbol for gold?|Au|Au
+1|N|Sur quel continent se trouve l'Égypte?|On which continent is Egypt?|l'Afrique|Africa
+1|M|Quelle est la tradition principale d'Halloween pour les enfants?|What is the main Halloween tradition for children?|la collecte de bonbons|trick-or-treating
+2|H|Qui a réalisé la trilogie « The Dark Knight »?|Who directed the "Dark Knight" trilogy?|Christopher Nolan|Christopher Nolan
+2|D|Combien de joueurs une équipe de basketball a-t-elle sur le terrain?|How many players does a basketball team have on the court?|5|5
+2|D|Combien de planètes y a-t-il dans notre système solaire?|How many planets are there in our solar system?|8|8
+2|D|En quelle année la Révolution française a-t-elle commencé?|In what year did the French Revolution begin?|1789|1789
+2|B|Que sculpte-t-on aujourd'hui pour faire une lanterne « Jack-o'-lantern »?|What do people carve today to make a jack-o'-lantern?|une citrouille|a pumpkin
+3|M|Dans « Pulp Fiction », que contient la mystérieuse mallette?|In "Pulp Fiction," what is inside the mysterious briefcase?|on ne le sait jamais (c'est un MacGuffin)|it is never revealed (it's a MacGuffin)
+3|N|Quel pays a remporté la première Coupe du monde de la FIFA, en 1930?|Which country won the first FIFA World Cup in 1930?|l'Uruguay|Uruguay
+3|D|Quelle est la vitesse de la lumière, à peu près?|What is the approximate speed of light?|300 000 km/s|300,000 km/s (186,000 miles per second)
+3|L|Quelle est la plus longue chaîne de montagnes continentale du monde?|What is the longest continental mountain range in the world?|les Andes|the Andes
+3|H|Quel personnage est la création du docteur Victor Frankenstein?|Which character did Dr. Victor Frankenstein create?|son monstre (Frankenstein, c'est le docteur)|his monster (Frankenstein is the doctor)
+4|M|Quel est le nom du vaisseau dans « Alien »?|What is the name of the ship in "Alien"?|le Nostromo|the Nostromo
+4|H|Qui a couru le 100 m en 9,58 secondes en 2009, un record du monde?|Who ran the 100 m in a world-record 9.58 seconds in 2009?|Usain Bolt|Usain Bolt
+4|H|Qui a développé la théorie de la relativité?|Who developed the theory of relativity?|Albert Einstein|Albert Einstein
+4|H|Qui a été le premier homme à marcher sur la Lune?|Who was the first man to walk on the Moon?|Neil Armstrong|Neil Armstrong
+4|M|De quelle fête celtique Halloween tire-t-elle son origine?|Which Celtic festival is Halloween believed to come from?|Samhain|Samhain
+5|D|Combien de films composent la saga « Harry Potter »?|How many films make up the "Harry Potter" series?|8|8
+5|M|Qu'est-ce qu'un « hat trick » au hockey?|What is a hat trick in hockey?|trois buts du même joueur dans un match|three goals by one player in a single game
+5|M|Qu'est-ce que la mitose?|What is mitosis?|la division d'une cellule en deux cellules identiques|the division of one cell into two identical cells
+5|G|Quelle civilisation a construit le Machu Picchu?|Which civilization built Machu Picchu?|les Incas|the Incas
+5|M|Comment appelle-t-on la peur d'Halloween?|What is the fear of Halloween called?|la samhainophobie|samhainophobia
