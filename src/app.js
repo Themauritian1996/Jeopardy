@@ -290,7 +290,7 @@ const vRegles = () => `<div class="entete"><button class="btn doux petit" data-a
 function vMiens() {
   return `<div class="entete"><button class="btn doux petit" data-a="accueil">‹ ${t('retour')}</button><h1>${t('mesQ')}</h1><p>${t('mesQTexte')}</p></div>
   ${miens.length ? '' : `<p class="vide">${t('vide')}</p>`}${miens.map((m, x) => `<section class="carte mien"><div class="titre"><input data-i="titreMien" data-v="${x}" value="${esc(m.titre)}" maxlength="30" placeholder="${t('nomSujet')}" aria-label="${t('nomSujet')}"><button class="x" data-a="mienMoins" data-v="${x}" aria-label="${t('supprimer')}">${confirme === 'mien' + x ? '✓' : '×'}</button></div>${[1, 2, 3, 4, 5].map(n => { const q = m.qs[n]; return `<button class="mq" data-a="mienQ" data-v="${x},${n}"><b>${montant(n * 100)}</b><span>${q?.qf ? esc(q.qf) : `<em>${t('aRemplir')}</em>`}</span></button>`; }).join('')}</section>`).join('')}
-  <div class="rang centre">${btn('mienPlus', '+ ' + t('nouveauSujet'), 'or')}${miens.length ? btn('exporter', t('exporter'), 'doux') : ''}<label class="btn doux">${t('importer')}<input type="file" accept="application/json,.json" data-i="importer" hidden></label></div>`;
+  <div class="rang centre">${btn('mienPlus', '+ ' + t('nouveauSujet'), 'or')}${miens.length && window.__SW__ ? btn('exporter', t('exporter'), 'doux') : ''}<label class="btn doux">${t('importer')}<input type="file" accept="application/json,.json" data-i="importer" hidden></label></div>`;
 }
 const sauveMiens = () => { const ok = ecrit('miens', miens); chargerBanque(); if (!ok) avis(t('plein2')); return ok; };
 
@@ -308,7 +308,8 @@ function feuille(f) {
 }
 let avisT; function avis(m) { const e = $('#avis'); e.textContent = m; e.hidden = false; clearTimeout(avisT); avisT = setTimeout(() => e.hidden = true, 2600); }
 function fete() { if (matchMedia('(prefers-reduced-motion: reduce)').matches) return; const e = document.createElement('div'); e.className = 'confettis'; e.innerHTML = Array.from({ length: 70 }, (_, i) => `<i style="left:${Math.random() * 100}%;background:${[...COUL, '#ffcf5a'][i % 7]};animation-delay:${(Math.random() * .8).toFixed(2)}s;animation-duration:${(2 + Math.random() * 1.8).toFixed(2)}s;--x:${(Math.random() * 160 - 80).toFixed(0)}px"></i>`).join(''); document.body.append(e); setTimeout(() => e.remove(), 4800); }
-function theme() { const s = reg.theme === 'sombre' || reg.theme === 'systeme' && matchMedia('(prefers-color-scheme: dark)').matches; document.documentElement.dataset.theme = s ? 'sombre' : 'clair'; $('meta[name=theme-color]').content = s ? '#0c1233' : '#f1f3fc'; }
+function theme() { const h = document.documentElement.dataset.theme, s = reg.theme === 'sombre' || reg.theme === 'systeme' && (h ? h === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches); document.documentElement.dataset.mode = s ? 'sombre' : 'clair'; $('meta[name=theme-color]').content = s ? '#0c1233' : '#f1f3fc'; }
+new MutationObserver(() => theme()).observe(document.documentElement, { attributeFilter: ['data-theme'] });
 matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change', theme);
 
 const demande = (cle, fn) => { if (confirme === cle) { confirme = null; fn(); } else { confirme = cle; feuilleActive ? feuille(feuilleActive) : rendre(true); setTimeout(() => { if (confirme === cle) { confirme = null; feuilleActive ? feuille(feuilleActive) : rendre(true); } }, 3500); } };

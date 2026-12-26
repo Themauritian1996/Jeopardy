@@ -6,7 +6,7 @@ const textes = Object.fromEntries(sujets.map(([c]) => [c, l(`banque/${c}.txt`).t
 const css = l('src/style.css').replace('__OSWALD__', b64('src/polices/oswald.woff2')).replace('__SERIF__', b64('src/polices/serif.woff2'));
 const js = '(()=>{"use strict";\n' + ['moteur', 'textes', 'app'].map(f => l(`src/${f}.js`).replace(/^import .*$/gm, '').replace(/^export /gm, '')).join('\n') + '\n})();';
 const donnees = JSON.stringify({ sujets, textes }).replace(/</g, '\\u003c');
-const page = sw => { let p = l('src/page.html'); if (!sw) p = p.replace(/<!--PWA-->.*<!--\/PWA-->/s, ''); else p = p.replace(/<!--\/?PWA-->/g, '');
+const page = sw => { let p = l('src/page.html'); if (!sw) p = p.replace(/<!--PWA-->.*<!--\/PWA-->/s, '<meta name="claude:search" content="Jeu de questions bilingue français-anglais sur un plateau bleu à cases dorées : 40 sujets, plus de 3000 questions, équipes, buzzers, finale et modes solo. Quiz trivia game board, Jeopardy style.">'); else p = p.replace(/<!--\/?PWA-->/g, '');
   return p.replace('__SWON__', String(sw)).replace('__CSS__', () => css).replace('__DONNEES__', () => donnees).replace('__JS__', () => js.replace(/<\/script/g, '<\\/script')); };
 const p = page(true), v = crypto.createHash('sha1').update(p).digest('hex').slice(0, 10);
 fs.writeFileSync(path.join(R, 'index.html'), p);
