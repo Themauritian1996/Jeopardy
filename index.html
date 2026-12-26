@@ -307,7 +307,7 @@ const efface = k => { delete secours[k]; try { localStorage.removeItem('jp_' + k
 const COUL = ['#e5484d', '#2f9e5b', '#3b82f6', '#e8890c', '#a855f7', '#0fa3b1'];
 const EMO = ['🦊', '🐻', '🦉', '🐙', '🦁', '🐸', '🦄', '🐧', '🐯', '🦈', '🐝', '🐢'];
 const TOUCHES = ['A', 'G', 'L', 'P', 'X', 'M'];
-let reg = { lang: (navigator.language || 'fr').startsWith('en') ? 'en' : 'fr', deux: true, theme: 'systeme', son: true, ...lit('reglages', {}) };
+let reg = { lang: 'fr', deux: true, theme: 'systeme', son: true, ...lit('reglages', {}) };
 let vues = lit('vues', {}), modifs = lit('modifs', {}), cachees = new Set(lit('cachees', [])), miens = lit('miens', []), records = lit('records', {});
 let prefs = { equipes: [{ nom: '', emo: '🦊' }, { nom: '', emo: '🐻' }], sujets: [], reponse: 'voix', chrono: 30, penalite: true, replique: 'plein', doubles: true, finale: true, manches: 2, nbCats: 6, rangs: 5, base: 100, forme: true, duree: 120, niveaux: [1, 2, 3, 4, 5], ...lit('prefs', {}) };
 let G = lit('partie', null), S = null, ecran = 'accueil', modeChoisi = null, editeur = null, confirme = null;
