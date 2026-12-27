@@ -29,3 +29,15 @@ for(const [c] of S){ const f=`${D}/banque/${c}.txt`; if(!fs.existsSync(f)){ if(!
 const by={};for(const q of all)(by[q.na]??=[]).push(q);
 for(const a in by){const g=by[a];for(let i=0;i<g.length;i++)for(let j=i+1;j<g.length;j++){const x=g[i],y=g[j];if(only.length&&!only.includes(x.c)&&!only.includes(y.c))continue;const inter=[...x.w].filter(w=>y.w.has(w)).length;const r=inter/Math.min(x.w.size,y.w.size||1);if(r>=.34||(x.c===y.c&&r>=.28)){console.log(`DOUBLON ${x.c}:${x.i} / ${y.c}:${y.i} [${a}] ${r.toFixed(2)}\n   ${x.qf}\n   ${y.qf}`);err++}}}
 console.log(`total ${tot} questions, ${err} remarque(s)`);
+
+// Questions avec média : niveau|type|sujet|indice FR|indice EN|réponse FR|réponse EN|média|leurres facultatifs
+{ let e2=0,n2=0;const dit=m=>{console.log(m);e2++},codes=new Set(S.map(s=>s[0]));
+for(const [c] of JSON.parse(fs.readFileSync(D+'/medias.json','utf8')).collections){const n={};fs.readFileSync(`${D}/banque/${c}.txt`,'utf8').trim().split('\n').forEach((l,i)=>{const p=l.split('|').map(x=>x.trim()),at=`${c}:${i+1}`;n2++;
+ if(p.length<8||p.length>9)return dit(`${at} ${p.length} champs`);const [lv,k,s,qf,qe,af,ae,m,x]=p;n[lv]=(n[lv]||0)+1;if(!/^[1-5]$/.test(lv)||!/^[HWGVNLODABEM]$/.test(k)||!codes.has(s))dit(`${at} niveau, type ou sujet`);
+ if(!/^(drap|carte|img|son|yt):.+/.test(m)||m.startsWith('yt:')&&!/^yt:[\w-]{11}@\d+$/.test(m))dit(`${at} média ${m}`);
+ if(/^(drap|carte):/.test(m)){const [t,z]=m.split(':');if(!fs.existsSync(`${D}/medias/${t==='drap'?'drapeaux':'cartes'}/${z}.svg`))dit(`${at} fichier absent ${m}`)}
+ if(x&&(x.split(';').length!==3||x.split(';').some(z=>!z.trim())))dit(`${at} leurres ${x}`);
+ for(const [q,a,g] of [[qf,af,'FR'],[qe,ae,'EN'],[qf,ae,'FR/en'],[qe,af,'EN/fr']]){const nq=' '+norm(q)+' ',hit=words(a.replace(/\(.*?\)/g,'')).filter(w=>nq.includes(' '+w+' ')||nq.includes(' '+w+'s '));if(hit.length)dit(`${at} fuite ${g} « ${hit} » dans : ${q} => ${a}`)}
+ if(qf.split(/\s+/).length>30)dit(`${at} indice long`)});
+ if([1,2,3,4,5].some(v=>(n[v]||0)<3))dit(`${c} niveaux ${JSON.stringify(n)}`)}
+console.log(`médias ${n2} questions, ${e2} remarque(s)`)}

@@ -1,70 +1,70 @@
-1|N|pay|De quel pays est ce drapeau? On y mange des sushis.|Whose flag is this? Think sushi.|Le Japon|Japan|drap:jp
-1|N|pay|De quel pays est ce drapeau? La pizza y est née.|Whose flag is this? Pizza was born there.|L'Italie|Italy|drap:it
-1|N|pay|De quel pays est ce drapeau aux 50 étoiles?|Which country has this flag with 50 stars?|Les États-Unis|The United States|drap:us
-1|N|pay|De quel pays est ce drapeau à croix blanche? On y fait du chocolat et des montres.|Which country has this white cross flag? It is known for chocolate and watches.|La Suisse|Switzerland|drap:ch
-1|N|pay|De quel pays est ce drapeau? Le carnaval de Rio y attire les foules.|Whose flag is this? Rio's carnival draws the crowds there.|Le Brésil|Brazil|drap:br
-1|N|pay|De quel pays est ce drapeau, qu'on appelle l'Union Jack?|Which country has this flag, known as the Union Jack?|Le Royaume-Uni|The United Kingdom|drap:gb
-1|N|pay|Quel pays a cette forme de botte?|Which country is shaped like this boot?|L'Italie|Italy|carte:it
-1|N|pay|Quel pays-continent a cette forme?|Which country, also a continent, has this shape?|L'Australie|Australia|carte:au
-1|N|pay|On surnomme ce pays « l'Hexagone ». Lequel est-ce?|This country is nicknamed "the Hexagon". Which one is it?|La France|France|carte:fr
-1|N|can|Quel est ce pays, le deuxième plus grand du monde?|Which country is this, the second largest in the world?|Le Canada|Canada|carte:ca
-2|N|pay|De quel pays est ce drapeau? Ses couleurs sont aussi celles d'IKEA.|Whose flag is this? IKEA uses the same colours.|La Suède|Sweden|drap:se
-2|N|pay|De quel pays est ce drapeau? On y trouve l'Acropole.|Whose flag is this? The Acropolis is there.|La Grèce|Greece|drap:gr
-2|N|pay|De quel pays est ce drapeau au croissant et à l'étoile? Istanbul est sa plus grande ville.|Which country has this crescent-and-star flag? Istanbul is its largest city.|La Turquie|Turkey|drap:tr
-2|N|pay|De quel pays est ce drapeau? Le reggae y est né.|Whose flag is this? Reggae was born there.|La Jamaïque|Jamaica|drap:jm
-2|N|pay|De quel pays est ce drapeau au yin et au yang?|Which country has this flag with a yin-yang?|La Corée du Sud|South Korea|drap:kr
-2|N|pay|De quel pays est ce drapeau? Son roi vit à Bruxelles.|Whose flag is this? Its king lives in Brussels.|La Belgique|Belgium|drap:be
-2|N|pay|De quel pays est ce drapeau? On y a inventé les LEGO.|Whose flag is this? LEGO was invented there.|Le Danemark|Denmark|drap:dk
+1|N|pay|De quel pays est ce drapeau? On y mange des sushis.|Whose flag is this? Think sushi.|le Japon|Japan|drap:jp
+1|N|pay|De quel pays est ce drapeau? La pizza y est née.|Whose flag is this? Pizza was born there.|l'Italie|Italy|drap:it
+1|N|pay|De quel pays est ce drapeau aux 50 étoiles?|Which country has this flag with 50 stars?|les États-Unis|the United States|drap:us
+1|N|pay|De quel pays est ce drapeau à croix blanche? On y fait du chocolat et des montres.|Which country has this white cross flag? It is known for chocolate and watches.|la Suisse|Switzerland|drap:ch
+1|N|pay|De quel pays est ce drapeau? Le carnaval de Rio y attire les foules.|Whose flag is this? Rio's carnival draws the crowds there.|le Brésil|Brazil|drap:br
+1|N|pay|De quel pays est ce drapeau, qu'on appelle l'Union Jack?|Which country has this flag, known as the Union Jack?|le Royaume-Uni|the United Kingdom|drap:gb
+1|N|pay|Quel pays a cette forme de botte?|Which country is shaped like this boot?|l'Italie|Italy|carte:it
+1|N|pay|Quel pays-continent a cette forme?|Which country, also a continent, has this shape?|l'Australie|Australia|carte:au
+1|N|pay|On surnomme ce pays « l'Hexagone ». Lequel est-ce?|This country is nicknamed "the Hexagon". Which one is it?|la France|France|carte:fr
+1|N|can|Quel est ce pays, le deuxième plus grand du monde?|Which country is this, the second largest in the world?|le Canada|Canada|carte:ca
+2|N|pay|De quel pays est ce drapeau? Ses couleurs sont aussi celles d'IKEA.|Whose flag is this? IKEA uses the same colours.|la Suède|Sweden|drap:se
+2|N|pay|De quel pays est ce drapeau? On y trouve l'Acropole.|Whose flag is this? The Acropolis is there.|la Grèce|Greece|drap:gr
+2|N|pay|De quel pays est ce drapeau au croissant et à l'étoile? Istanbul est sa plus grande ville.|Which country has this crescent-and-star flag? Istanbul is its largest city.|la Turquie|Turkey|drap:tr
+2|N|pay|De quel pays est ce drapeau? Le reggae y est né.|Whose flag is this? Reggae was born there.|la Jamaïque|Jamaica|drap:jm
+2|N|pay|De quel pays est ce drapeau au yin et au yang?|Which country has this flag with a yin-yang?|la Corée du Sud|South Korea|drap:kr
+2|N|pay|De quel pays est ce drapeau? Son roi vit à Bruxelles.|Whose flag is this? Its king lives in Brussels.|la Belgique|Belgium|drap:be
+2|N|pay|De quel pays est ce drapeau? On y a inventé les LEGO.|Whose flag is this? LEGO was invented there.|le Danemark|Denmark|drap:dk
 2|N|pay|De quel pays est ce drapeau à une seule étoile? Che Guevara y a fait la révolution.|Which country has this single-star flag? Che Guevara fought a revolution there.|Cuba|Cuba|drap:cu
-2|N|pay|De quel pays est ce drapeau? On y célèbre la Saint-Patrick.|Whose flag is this? Saint Patrick is its patron saint.|L'Irlande|Ireland|drap:ie
-2|N|pay|De quel pays est ce drapeau à la roue bleue?|Which country has this flag with a blue wheel?|L'Inde|India|drap:in
-2|N|pay|De quel pays est ce drapeau à une étoile jaune? Hanoï est sa capitale.|Which country has this flag with one yellow star? Hanoi is its capital.|Le Viêt Nam|Vietnam|drap:vn
-2|N|pay|Quel long pays d'Amérique du Sud a cette forme?|Which long South American country has this shape?|Le Chili|Chile|carte:cl
-2|N|pay|Quel pays formé d'îles a cette silhouette?|Which country made of islands has this outline?|Le Japon|Japan|carte:jp
-2|N|pay|Quel pays a cette silhouette? Les Vikings et les geysers y sont chez eux.|Which country has this outline? Vikings and geysers are at home there.|L'Islande|Iceland|carte:is
-2|N|pay|Quel pays, le plus grand d'Amérique du Sud, a cette forme?|Which country, the largest in South America, has this shape?|Le Brésil|Brazil|carte:br
-2|N|pay|Quel pays a cette silhouette? Les Maoris y vivent depuis des siècles.|Which country has this outline? The Māori have lived there for centuries.|La Nouvelle-Zélande|New Zealand|carte:nz
-2|N|pay|Quel pays a cette forme? Guadalajara et Cancún s'y trouvent.|Which country has this shape? Guadalajara and Cancún are there.|Le Mexique|Mexico|carte:mx
-3|N|pay|De quel pays est ce drapeau? Nelson Mandela en a été le président.|Whose flag is this? Nelson Mandela was its president.|L'Afrique du Sud|South Africa|drap:za
-3|N|pay|De quel pays est ce drapeau? Bogota est sa capitale.|Which country has this flag? Bogotá is its capital.|La Colombie|Colombia|drap:co
-3|N|pay|De quel pays est ce drapeau? Björk y est née.|Whose flag is this? Björk was born there.|L'Islande|Iceland|drap:is
-3|N|pay|De quel pays est ce drapeau au triangle rouge? Pétra s'y trouve.|Whose flag is this, with a red triangle? Petra is there.|La Jordanie|Jordan|drap:jo
-3|N|pay|De quel pays est ce drapeau? Les premiers cafés, dit-on, viennent de ses montagnes.|Whose flag is this? Coffee is said to come from its mountains.|L'Éthiopie|Ethiopia|drap:et
-3|N|pay|De quel pays est ce drapeau qui n'est pas rectangulaire? L'Everest s'y dresse.|Which country has this non-rectangular flag? Everest stands there.|Le Népal|Nepal|drap:np
-3|N|pay|De quel pays est ce drapeau au bouclier et aux lances? Les Massaïs y vivent.|Which country has this flag with a shield and spears? The Maasai live there.|Le Kenya|Kenya|drap:ke
-3|N|pay|De quel pays est ce drapeau? Dakar est sa capitale.|Whose flag is this? Dakar is its capital.|Le Sénégal|Senegal|drap:sn
-3|N|pay|De quel pays est ce drapeau au soleil? Montevideo est sa capitale.|Which country has this flag with a sun? Montevideo is its capital.|L'Uruguay|Uruguay|drap:uy
-3|N|pay|De quel pays est ce drapeau au damier rouge et blanc?|Which country has this flag with red and white checks?|La Croatie|Croatia|drap:hr
-3|N|pay|De quel pays est ce drapeau? Manille est sa capitale.|Whose flag is this? Manila is its capital.|Les Philippines|The Philippines|drap:ph
+2|N|pay|De quel pays est ce drapeau? On y célèbre la Saint-Patrick.|Whose flag is this? Saint Patrick is its patron saint.|l'Irlande|Ireland|drap:ie
+2|N|pay|De quel pays est ce drapeau à la roue bleue?|Which country has this flag with a blue wheel?|l'Inde|India|drap:in
+2|N|pay|De quel pays est ce drapeau à une étoile jaune? Hanoï est sa capitale.|Which country has this flag with one yellow star? Hanoi is its capital.|le Viêt Nam|Vietnam|drap:vn
+2|N|pay|Quel long pays d'Amérique du Sud a cette forme?|Which long South American country has this shape?|le Chili|Chile|carte:cl
+2|N|pay|Quel pays formé d'îles a cette silhouette?|Which country made of islands has this outline?|le Japon|Japan|carte:jp
+2|N|pay|Quel pays a cette silhouette? Les Vikings et les geysers y sont chez eux.|Which country has this outline? Vikings and geysers are at home there.|l'Islande|Iceland|carte:is
+2|N|pay|Quel pays, le plus grand d'Amérique du Sud, a cette forme?|Which country, the largest in South America, has this shape?|le Brésil|Brazil|carte:br
+2|N|pay|Quel pays a cette silhouette? Les Maoris y vivent depuis des siècles.|Which country has this outline? The Māori have lived there for centuries.|la Nouvelle-Zélande|New Zealand|carte:nz
+2|N|pay|Quel pays a cette forme? Guadalajara et Cancún s'y trouvent.|Which country has this shape? Guadalajara and Cancún are there.|le Mexique|Mexico|carte:mx
+3|N|pay|De quel pays est ce drapeau? Nelson Mandela en a été le président.|Whose flag is this? Nelson Mandela was its president.|l'Afrique du Sud|South Africa|drap:za
+3|N|pay|De quel pays est ce drapeau? Bogota est sa capitale.|Which country has this flag? Bogotá is its capital.|la Colombie|Colombia|drap:co
+3|N|pay|De quel pays est ce drapeau? Björk y est née.|Whose flag is this? Björk was born there.|l'Islande|Iceland|drap:is
+3|N|pay|De quel pays est ce drapeau au triangle rouge? Pétra s'y trouve.|Whose flag is this, with a red triangle? Petra is there.|la Jordanie|Jordan|drap:jo
+3|N|pay|De quel pays est ce drapeau? Les premiers cafés, dit-on, viennent de ses montagnes.|Whose flag is this? Coffee is said to come from its mountains.|l'Éthiopie|Ethiopia|drap:et
+3|N|pay|De quel pays est ce drapeau qui n'est pas rectangulaire? L'Everest s'y dresse.|Which country has this non-rectangular flag? Everest stands there.|le Népal|Nepal|drap:np
+3|N|pay|De quel pays est ce drapeau au bouclier et aux lances? Les Massaïs y vivent.|Which country has this flag with a shield and spears? The Maasai live there.|le Kenya|Kenya|drap:ke
+3|N|pay|De quel pays est ce drapeau? Dakar est sa capitale.|Whose flag is this? Dakar is its capital.|le Sénégal|Senegal|drap:sn
+3|N|pay|De quel pays est ce drapeau au soleil? Montevideo est sa capitale.|Which country has this flag with a sun? Montevideo is its capital.|l'Uruguay|Uruguay|drap:uy
+3|N|pay|De quel pays est ce drapeau au damier rouge et blanc?|Which country has this flag with red and white checks?|la Croatie|Croatia|drap:hr
+3|N|pay|De quel pays est ce drapeau? Manille est sa capitale.|Whose flag is this? Manila is its capital.|les Philippines|the Philippines|drap:ph
 3|N|pay|Quelle grande île au large de l'Afrique a cette forme? Des lémuriens y vivent.|Which large island off Africa has this shape? Lemurs live there.|Madagascar|Madagascar|carte:mg
-3|N|pay|Quel pays nordique a cette forme? Le père Noël y a son bureau, à Rovaniemi.|Which Nordic country has this shape? Santa has an office there, in Rovaniemi.|La Finlande|Finland|carte:fi
-3|N|pay|Quel pays en forme de S a cette silhouette?|Which S-shaped country has this outline?|Le Viêt Nam|Vietnam|carte:vn
-3|N|pay|Quel pays découpé par les fjords a cette silhouette?|Which fjord-lined country has this outline?|La Norvège|Norway|carte:no
+3|N|pay|Quel pays nordique a cette forme? Le père Noël y a son bureau, à Rovaniemi.|Which Nordic country has this shape? Santa has an office there, in Rovaniemi.|la Finlande|Finland|carte:fi
+3|N|pay|Quel pays en forme de S a cette silhouette?|Which S-shaped country has this outline?|le Viêt Nam|Vietnam|carte:vn
+3|N|pay|Quel pays découpé par les fjords a cette silhouette?|Which fjord-lined country has this outline?|la Norvège|Norway|carte:no
 3|N|pay|Quelle île des Caraïbes a cette silhouette allongée?|Which Caribbean island has this long outline?|Cuba|Cuba|carte:cu
-3|N|pay|Quel pays, traversé par un célèbre canal, a cette forme?|Which country, crossed by a famous canal, has this shape?|Le Panama|Panama|carte:pa
-3|N|pay|Quel pays de l'océan Indien a cette forme de larme?|Which Indian Ocean country is shaped like this teardrop?|Le Sri Lanka|Sri Lanka|carte:lk
-3|N|pay|Quel pays ibérique a cette forme de rectangle?|Which Iberian country has this rectangular shape?|Le Portugal|Portugal|carte:pt
-4|N|pay|De quel pays est ce drapeau qui ressemble à celui du Japon? Dacca est sa capitale.|Which country has this flag, much like Japan's? Dhaka is its capital.|Le Bangladesh|Bangladesh|drap:bd
-4|N|pay|De quel pays est ce drapeau au cèdre?|Which country has this flag with a cedar tree?|Le Liban|Lebanon|drap:lb
-4|N|pay|De quel pays est ce drapeau orange, blanc et vert? Abidjan est sa plus grande ville.|Which country has this orange, white and green flag? Abidjan is its big city.|La Côte d'Ivoire|Côte d'Ivoire (Ivory Coast)|drap:ci
-4|N|pay|De quel pays est ce drapeau? Tallinn est sa capitale.|Whose flag is this? Tallinn is its capital.|L'Estonie|Estonia|drap:ee
-4|N|pay|De quel pays est ce drapeau aux cinq croix? Tbilissi est sa capitale.|Which country has this flag with five crosses? Tbilisi is its capital.|La Géorgie|Georgia|drap:ge
+3|N|pay|Quel pays, traversé par un célèbre canal, a cette forme?|Which country, crossed by a famous canal, has this shape?|le Panama|Panama|carte:pa
+3|N|pay|Quel pays de l'océan Indien a cette forme de larme?|Which Indian Ocean country is shaped like this teardrop?|le Sri Lanka|Sri Lanka|carte:lk
+3|N|pay|Quel pays ibérique a cette forme de rectangle?|Which Iberian country has this rectangular shape?|le Portugal|Portugal|carte:pt
+4|N|pay|De quel pays est ce drapeau qui ressemble à celui du Japon? Dacca est sa capitale.|Which country has this flag, much like Japan's? Dhaka is its capital.|le Bangladesh|Bangladesh|drap:bd
+4|N|pay|De quel pays est ce drapeau au cèdre?|Which country has this flag with a cedar tree?|le Liban|Lebanon|drap:lb
+4|N|pay|De quel pays est ce drapeau orange, blanc et vert? Abidjan est sa plus grande ville.|Which country has this orange, white and green flag? Abidjan is its big city.|la Côte d'Ivoire|Côte d'Ivoire (Ivory Coast)|drap:ci
+4|N|pay|De quel pays est ce drapeau? Tallinn est sa capitale.|Whose flag is this? Tallinn is its capital.|l'Estonie|Estonia|drap:ee
+4|N|pay|De quel pays est ce drapeau aux cinq croix? Tbilissi est sa capitale.|Which country has this flag with five crosses? Tbilisi is its capital.|la Géorgie|Georgia|drap:ge
 4|N|pay|De quel pays est ce drapeau aux quatre bandes horizontales? Il s'agit d'une île de l'océan Indien, à l'est de Madagascar.|Which country has this flag with four stripes? It is an Indian Ocean island east of Madagascar.|Maurice|Mauritius|drap:mu
-4|N|pay|De quel pays est ce drapeau? Le Machu Picchu s'y trouve.|Whose flag is this? Machu Picchu is there.|Le Pérou|Peru|drap:pe
-4|N|pay|De quel pays est ce drapeau à la feuille de muscade? C'est « l'île aux épices ».|Which country has this flag with a nutmeg on it? It is the "Island of Spice".|La Grenade|Grenada|drap:gd
-4|N|pay|De quel pays est ce drapeau au trident brisé? Rihanna y est née.|Which country has this flag with a broken trident? Rihanna was born there.|La Barbade|Barbados|drap:bb
-4|N|pay|Quel pays des Balkans a cette forme de boomerang?|Which Balkan country is shaped like this boomerang?|La Croatie|Croatia|carte:hr
-4|N|pay|Quel pays d'Asie, sans accès à la mer, a cette forme? Oulan-Bator est sa capitale.|Which landlocked Asian country has this shape? Ulaanbaatar is its capital.|La Mongolie|Mongolia|carte:mn
-4|N|pay|Quel pays d'Asie du Sud-Est a cette silhouette, qu'on compare à une tête d'éléphant?|Which Southeast Asian country has this outline, often compared to an elephant's head?|La Thaïlande|Thailand|carte:th
-4|N|pay|Quel pays d'Afrique de l'Ouest, bordant un fleuve du même nom, a cette forme étroite?|Which West African country, hugging a river of the same name, has this thin shape?|La Gambie|The Gambia|carte:gm
+4|N|pay|De quel pays est ce drapeau? Le Machu Picchu s'y trouve.|Whose flag is this? Machu Picchu is there.|le Pérou|Peru|drap:pe
+4|N|pay|De quel pays est ce drapeau à la feuille de muscade? C'est « l'île aux épices ».|Which country has this flag with a nutmeg on it? It is the "Island of Spice".|la Grenade|Grenada|drap:gd
+4|N|pay|De quel pays est ce drapeau au trident brisé? Rihanna y est née.|Which country has this flag with a broken trident? Rihanna was born there.|la Barbade|Barbados|drap:bb
+4|N|pay|Quel pays des Balkans a cette forme de boomerang?|Which Balkan country is shaped like this boomerang?|la Croatie|Croatia|carte:hr
+4|N|pay|Quel pays d'Asie, sans accès à la mer, a cette forme? Oulan-Bator est sa capitale.|Which landlocked Asian country has this shape? Ulaanbaatar is its capital.|la Mongolie|Mongolia|carte:mn
+4|N|pay|Quel pays d'Asie du Sud-Est a cette silhouette, qu'on compare à une tête d'éléphant?|Which Southeast Asian country has this outline, often compared to an elephant's head?|la Thaïlande|Thailand|carte:th
+4|N|pay|Quel pays d'Afrique de l'Ouest, bordant un fleuve du même nom, a cette forme étroite?|Which West African country, hugging a river of the same name, has this thin shape?|la Gambie|the Gambia|carte:gm
 4|N|pay|Quel pays, qui partage l'île d'Hispaniola, a cette forme?|Which country, sharing the island of Hispaniola, has this shape?|Haïti|Haiti|carte:ht
-5|N|pay|De quel petit pays d'Afrique australe est ce drapeau au chapeau de paille noir?|Which small southern African country has this flag with a black straw hat?|Le Lesotho|Lesotho|drap:ls
-5|N|pay|De quel pays de l'Himalaya est ce drapeau au dragon blanc? Thimphou est sa capitale.|Which Himalayan country has this flag with a white dragon? Thimphu is its capital.|Le Bhoutan|Bhutan|drap:bt
-5|N|pay|De quel pays est ce drapeau à l'oiseau de paradis? Port Moresby est sa capitale.|Which country has this flag with a bird of paradise? Port Moresby is its capital.|La Papouasie-Nouvelle-Guinée|Papua New Guinea|drap:pg
-5|N|pay|De quel archipel de l'océan Indien est ce drapeau aux rayons obliques? Victoria est sa capitale.|Which Indian Ocean archipelago has this flag of slanting rays? Victoria is its capital.|Les Seychelles|Seychelles|drap:sc
-5|N|pay|De quel pays est ce drapeau blanc et bordeaux à neuf pointes? Doha est sa capitale.|Which country has this maroon and white flag with nine points? Doha is its capital.|Le Qatar|Qatar|drap:qa
-5|N|pay|De quel pays est ce drapeau? Vilnius est sa capitale.|Whose flag is this? Vilnius is its capital.|La Lituanie|Lithuania|drap:lt
-5|N|pay|De quel archipel du Pacifique est ce drapeau au soleil levant sur la mer? Tarawa est sa capitale.|Which Pacific island nation has this flag of a sun rising over the sea? Tarawa is its capital.|Les Kiribati|Kiribati|drap:ki
-5|N|pay|Quel pays d'Asie du Sud-Est, sans accès à la mer, a cette forme? Vientiane est sa capitale.|Which landlocked Southeast Asian country has this shape? Vientiane is its capital.|Le Laos|Laos|carte:la
-5|N|pay|Quel pays d'Afrique, face à Madagascar, a cette forme de Y? Maputo est sa capitale.|Which Y-shaped African country faces Madagascar? Maputo is its capital.|Le Mozambique|Mozambique|carte:mz
-5|N|pay|Quel petit pays d'Europe centrale a cette silhouette de poule? Ljubljana est sa capitale.|Which small Central European country has this chicken-shaped outline? Ljubljana is its capital.|La Slovénie|Slovenia|carte:si
+5|N|pay|De quel petit pays d'Afrique australe est ce drapeau au chapeau de paille noir?|Which small southern African country has this flag with a black straw hat?|le Lesotho|Lesotho|drap:ls
+5|N|pay|De quel pays de l'Himalaya est ce drapeau au dragon blanc? Thimphou est sa capitale.|Which Himalayan country has this flag with a white dragon? Thimphu is its capital.|le Bhoutan|Bhutan|drap:bt
+5|N|pay|De quel pays est ce drapeau à l'oiseau de paradis? Port Moresby est sa capitale.|Which country has this flag with a bird of paradise? Port Moresby is its capital.|la Papouasie-Nouvelle-Guinée|Papua New Guinea|drap:pg
+5|N|pay|De quel archipel de l'océan Indien est ce drapeau aux rayons obliques? Victoria est sa capitale.|Which Indian Ocean archipelago has this flag of slanting rays? Victoria is its capital.|les Seychelles|Seychelles|drap:sc
+5|N|pay|De quel pays est ce drapeau blanc et bordeaux à neuf pointes? Doha est sa capitale.|Which country has this maroon and white flag with nine points? Doha is its capital.|le Qatar|Qatar|drap:qa
+5|N|pay|De quel pays est ce drapeau? Vilnius est sa capitale.|Whose flag is this? Vilnius is its capital.|la Lituanie|Lithuania|drap:lt
+5|N|pay|De quel archipel du Pacifique est ce drapeau au soleil levant sur la mer? Tarawa est sa capitale.|Which Pacific island nation has this flag of a sun rising over the sea? Tarawa is its capital.|les Kiribati|Kiribati|drap:ki
+5|N|pay|Quel pays d'Asie du Sud-Est, sans accès à la mer, a cette forme? Vientiane est sa capitale.|Which landlocked Southeast Asian country has this shape? Vientiane is its capital.|le Laos|Laos|carte:la
+5|N|pay|Quel pays d'Afrique, face à Madagascar, a cette forme de Y? Maputo est sa capitale.|Which Y-shaped African country faces Madagascar? Maputo is its capital.|le Mozambique|Mozambique|carte:mz
+5|N|pay|Quel petit pays d'Europe centrale a cette silhouette de poule? Ljubljana est sa capitale.|Which small Central European country has this chicken-shaped outline? Ljubljana is its capital.|la Slovénie|Slovenia|carte:si

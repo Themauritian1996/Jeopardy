@@ -1,40 +1,40 @@
-1|H|cin|Écoute cette marche. À quel méchant casqué est-elle associée?|Listen to this march. Which helmeted villain is it linked to?|Dark Vador (Darth Vader)|Darth Vader|yt:vsMWVW4xtwI@5
-1|A|lit|Ce thème porte le nom d'un animal du jeune sorcier. Quelle sorte d'animal?|This theme is named after the young wizard's pet. What kind of animal is it?|Une chouette (un harfang)|An owl (a snowy owl)|yt:qsCZP3wdF4w@20
-1|W|des|Une reine des neiges chante ici. Comment s'appelle sa sœur?|A snow queen sings here. What is her sister's name?|Anna|Anna|yt:moSFlvxnbgk@55
-1|H|cin|Quel acteur joue le héros de ce film de 1994?|Which actor plays the hero of this 1994 film?|Tom Hanks|Tom Hanks|yt:XHhAG-YLdk8@10
-1|N|oly|Le sprinteur le plus rapide de cette course court pour quel pays?|The fastest sprinter in this race runs for which country?|La Jamaïque|Jamaica|yt:o-urnlaJpOA@20
-1|H|jvi|Un orchestre joue la musique d'un plombier. Comment s'appelle son frère?|An orchestra plays a plumber's music. What is his brother's name?|Luigi|Luigi|yt:IVxXW3p7Cbg@10
-1|M|lit|Dans quelle école étudie le héros de ces films?|Which school does the hero of these films attend?|Poudlard|Hogwarts|yt:FxR8GhXXgvE@10
-2|H|cin|Quel acteur joue l'archéologue au fouet qui a inspiré cette marche?|Which actor plays the whip-cracking archaeologist who inspired this march?|Harrison Ford|Harrison Ford|yt:4DgNu2iHme4@10
-2|H|cin|Quel cinéaste a réalisé le film de dinosaures dont voici le thème?|Which filmmaker directed the dinosaur film whose theme this is?|Steven Spielberg|Steven Spielberg|yt:-NqaupGcCpw@60
-2|M|ser|Quel vaisseau explore l'espace dans la série d'où vient ce thème?|Which ship explores space in the series this theme comes from?|L'Enterprise|The Enterprise|yt:Bfwiy9JQ-PI@10
-2|H|cin|Quel acteur écossais a été le premier à incarner cet espion au cinéma?|Which Scottish actor was the first to play this spy on film?|Sean Connery|Sean Connery|yt:Xu2tpBrY6GI@0
-2|L|ser|Regarde ce générique. Dans quelle petite ville de l'Indiana se passe la série?|Watch these opening credits. In which small Indiana town is the series set?|Hawkins|Hawkins|yt:-RcPZdihrp4@0
-2|M|cin|Dans ce film de 1999, quelle couleur de pilule Neo avale-t-il?|In this 1999 film, which colour pill does Neo swallow?|La rouge|The red one|yt:TPxQqWp7kTA@10
-2|N|cin|Dans quel pays d'aujourd'hui se trouve la ville de ce film de 1942?|In which present-day country is the city in this 1942 film?|Le Maroc|Morocco|yt:MF7JH_54d8c@10
-2|L|cin|De quel État américain vient la jeune héroïne de ce film de 1939?|Which American state is this 1939 film's young heroine from?|Le Kansas|Kansas|yt:Cg8PrPVqCd8@10
-2|H|cin|Comment s'appelle le garçon qui pédale dans cette scène de 1982?|What is the name of the boy pedalling in this 1982 scene?|Elliott|Elliott|yt:-fuKTInm2Q0@60
-2|H|cin|Quel cinéaste canadien a réalisé ce film de 1997?|Which Canadian filmmaker directed this 1997 film?|James Cameron|James Cameron|yt:1YGfrGKK9Mo@20
-2|H|cin|Quel cinéaste a écrit et réalisé ce film de 1994?|Which filmmaker wrote and directed this 1994 film?|Quentin Tarantino|Quentin Tarantino|yt:5ZAhzsi1ybM@40
-2|L|ser|Dans quel café les personnages de cette série passent-ils leur temps?|In which coffee shop do the characters of this series hang out?|Le Central Perk|Central Perk|yt:S8PNXgLhkT0@5
-2|M|lit|Le héros reçoit ce balai pour jouer à quel sport?|The hero gets this broom to play which sport?|Le quidditch|Quidditch|yt:ztehp6aPCYU@5
-2|M|esp|Quel objet insolite cette fusée a-t-elle envoyé dans l'espace en 2018?|What unusual object did this rocket send into space in 2018?|Une auto (la Tesla d'Elon Musk)|A car (Elon Musk's Tesla)|yt:wbSwFU6tY1c@1318
-2|H|esp|Qui a été le deuxième homme à marcher sur la Lune pendant cette mission?|Who was the second man to walk on the Moon during this mission?|Buzz Aldrin|Buzz Aldrin|yt:cwZb2mqId0A@20
-2|O|hoc|Quel équipement ce gardien a-t-il popularisé en 1959?|Which piece of equipment did this goalie make popular in 1959?|Le masque|The mask|yt:D73lg2abotU@0
-2|N|oly|Quel pays cette gymnaste de 14 ans représentait-elle?|Which country did this 14-year-old gymnast represent?|La Roumanie|Romania|yt:adlaLvSYjs8@15
-3|H|cin|Quel compositeur italien a écrit la musique de ce western?|Which Italian composer wrote the music for this western?|Ennio Morricone|Ennio Morricone|yt:enuOArEfqGo@10
-3|H|cin|Quel inspecteur maladroit mène l'enquête dans les films associés à ce thème?|Which clumsy inspector leads the case in the films linked to this theme?|L'inspecteur Clouseau|Inspector Clouseau|yt:3roQbeRyme4@15
-3|H|ser|Quel romancier a écrit les livres à l'origine de cette série?|Which novelist wrote the books this series is based on?|George R. R. Martin|George R. R. Martin|yt:s7L2PVdrb_8@0
-3|H|blo|Quel acteur tient le rôle principal du film de 2010 d'où vient ce morceau?|Which actor stars in the 2010 film this piece comes from?|Leonardo DiCaprio|Leonardo DiCaprio|yt:c56t7upa8Bk@60
-3|H|cin|Quel compositeur a créé le fameux thème à deux notes de ce film de 1975?|Which composer created this 1975 film's famous two-note theme?|John Williams|John Williams|yt:nmxiHwAPwIg@10
-3|A|cin|Quel dinosaure à long cou les visiteurs voient-ils d'abord dans cette scène?|Which long-necked dinosaur do the visitors see first in this scene?|Un brachiosaure|A Brachiosaurus|yt:PJlmYh27MHg@30
-3|M|esp|Quel petit hélicoptère voyageait avec ce robot vers Mars?|Which small helicopter travelled to Mars with this rover?|Ingenuity|Ingenuity|yt:4czjS9h4Fpg@60
-3|L|can|Le soldat a nommé cette ourse d'après quelle ville canadienne?|The soldier named this bear after which Canadian city?|Winnipeg|Winnipeg|yt:02i4ZeeH9Ag@0
-4|H|cin|Quel compositeur italien a écrit la musique de cette saga de la mafia?|Which Italian composer wrote the music for this Mafia saga?|Nino Rota|Nino Rota|yt:X-jdl9hcCeg@20
-4|A|cin|Le premier voyageur temporel est un chien. Comment s'appelle-t-il?|The first time traveller is a dog. What is his name?|Einstein|Einstein|yt:FWG3Dfss3Jc@120
-4|M|ser|Une des chansons jouées ici célèbre la victoire de quelle famille au lion?|One of the songs played here celebrates which lion family's victory?|Les Lannister|The Lannisters|yt:3pCGU3bIPEc@120
-4|L|bdm|Le dessinateur Joe Shuster, qu'on voit ici, est né dans quelle ville canadienne?|Artist Joe Shuster, seen here, was born in which Canadian city?|Toronto|Toronto|yt:ScFwRoLhR2s@0
-5|H|jvi|Quel compositeur japonais a écrit cet air pour Nintendo?|Which Japanese composer wrote this tune for Nintendo?|Koji Kondo|Koji Kondo|yt:IVxXW3p7Cbg@60
-5|H|cin|Quel compositeur est officiellement crédité pour ce thème d'espion?|Which composer is officially credited with this spy theme?|Monty Norman|Monty Norman|yt:Xu2tpBrY6GI@40
-5|H|cin|Quel compositeur américain a écrit ce thème au saxophone en 1963?|Which American composer wrote this saxophone theme in 1963?|Henry Mancini|Henry Mancini|yt:3roQbeRyme4@5
-5|H|ser|Quel compositeur germano-iranien a signé la musique de ce générique?|Which German-Iranian composer wrote the music for these opening credits?|Ramin Djawadi|Ramin Djawadi|yt:s7L2PVdrb_8@0
+1|H|cin|Écoute cette marche. À quel méchant casqué est-elle associée?|Listen to this march. Which helmeted villain is it linked to?|Dark Vador (Darth Vader)|Darth Vader|yt:vsMWVW4xtwI@5|l'Empereur Palpatine=Emperor Palpatine;Kylo Ren;Boba Fett
+1|A|lit|Ce thème porte le nom d'un animal du jeune sorcier. Quelle sorte d'animal?|This theme is named after the young wizard's pet. What kind of animal is it?|une chouette (un harfang)|an owl (a snowy owl)|yt:qsCZP3wdF4w@20|un rat=a rat;un chat=a cat;un crapaud=a toad
+1|W|des|Une reine des neiges chante ici. Comment s'appelle sa sœur?|A snow queen sings here. What is her sister's name?|Anna|Anna|yt:moSFlvxnbgk@55|Ariel;Raiponce=Rapunzel;Mérida=Merida
+1|H|cin|Quel acteur joue le héros de ce film de 1994?|Which actor plays the hero of this 1994 film?|Tom Hanks|Tom Hanks|yt:XHhAG-YLdk8@10|Kevin Costner;Bill Murray;Robin Williams
+1|N|oly|Le sprinteur le plus rapide de cette course court pour quel pays?|The fastest sprinter in this race runs for which country?|la Jamaïque|Jamaica|yt:o-urnlaJpOA@20
+1|H|jvi|Un orchestre joue la musique d'un plombier. Comment s'appelle son frère?|An orchestra plays a plumber's music. What is his brother's name?|Luigi|Luigi|yt:IVxXW3p7Cbg@10|Wario;Toad;Yoshi
+1|M|lit|Dans quelle école étudie le héros de ces films?|Which school does the hero of these films attend?|Poudlard|Hogwarts|yt:FxR8GhXXgvE@10|Durmstrang;Beauxbâtons=Beauxbatons;Narnia
+2|H|cin|Quel acteur joue l'archéologue au fouet qui a inspiré cette marche?|Which actor plays the whip-cracking archaeologist who inspired this march?|Harrison Ford|Harrison Ford|yt:4DgNu2iHme4@10|Brendan Fraser;Kevin Costner;Mel Gibson
+2|H|cin|Quel cinéaste a réalisé le film de dinosaures dont voici le thème?|Which filmmaker directed the dinosaur film whose theme this is?|Steven Spielberg|Steven Spielberg|yt:-NqaupGcCpw@60|James Cameron;George Lucas;Ridley Scott
+2|M|ser|Quel vaisseau explore l'espace dans la série d'où vient ce thème?|Which ship explores space in the series this theme comes from?|l'Enterprise|the Enterprise|yt:Bfwiy9JQ-PI@10|le Faucon Millenium=the Millennium Falcon;le Discovery One=Discovery One;le Nostromo=the Nostromo
+2|H|cin|Quel acteur écossais a été le premier à incarner cet espion au cinéma?|Which Scottish actor was the first to play this spy on film?|Sean Connery|Sean Connery|yt:Xu2tpBrY6GI@0|Roger Moore;Pierce Brosnan;David Niven
+2|L|ser|Regarde ce générique. Dans quelle petite ville de l'Indiana se passe la série?|Watch these opening credits. In which small Indiana town is the series set?|Hawkins|Hawkins|yt:-RcPZdihrp4@0|Twin Peaks;Sunnydale;Springfield
+2|M|cin|Dans ce film de 1999, quelle couleur de pilule Neo avale-t-il?|In this 1999 film, which colour pill does Neo swallow?|la rouge|the red one|yt:TPxQqWp7kTA@10|la bleue=the blue one;la verte=the green one;la blanche=the white one
+2|N|cin|Dans quel pays d'aujourd'hui se trouve la ville de ce film de 1942?|In which present-day country is the city in this 1942 film?|le Maroc|Morocco|yt:MF7JH_54d8c@10
+2|L|cin|De quel État américain vient la jeune héroïne de ce film de 1939?|Which American state is this 1939 film's young heroine from?|le Kansas|Kansas|yt:Cg8PrPVqCd8@10|le Texas=Texas;l'Ohio=Ohio;le Nebraska=Nebraska
+2|H|cin|Comment s'appelle le garçon qui pédale dans cette scène de 1982?|What is the name of the boy pedalling in this 1982 scene?|Elliott|Elliott|yt:-fuKTInm2Q0@60|Michael;Kevin;Oliver
+2|H|cin|Quel cinéaste canadien a réalisé ce film de 1997?|Which Canadian filmmaker directed this 1997 film?|James Cameron|James Cameron|yt:1YGfrGKK9Mo@20|Denis Villeneuve;Norman Jewison;David Cronenberg
+2|H|cin|Quel cinéaste a écrit et réalisé ce film de 1994?|Which filmmaker wrote and directed this 1994 film?|Quentin Tarantino|Quentin Tarantino|yt:5ZAhzsi1ybM@40|Martin Scorsese;Joel Coen;Guy Ritchie
+2|L|ser|Dans quel café les personnages de cette série passent-ils leur temps?|In which coffee shop do the characters of this series hang out?|le Central Perk|Central Perk|yt:S8PNXgLhkT0@5|le Café Nervosa=Café Nervosa;le Monk's=Monk's;le MacLaren's=MacLaren's
+2|M|lit|Le héros reçoit ce balai pour jouer à quel sport?|The hero gets this broom to play which sport?|le quidditch|Quidditch|yt:ztehp6aPCYU@5|le polo=polo;le curling=curling;le lacrosse=lacrosse
+2|M|esp|Quel objet insolite cette fusée a-t-elle envoyé dans l'espace en 2018?|What unusual object did this rocket send into space in 2018?|une auto (la Tesla d'Elon Musk)|a car (Elon Musk's Tesla)|yt:wbSwFU6tY1c@1318|une guitare=a guitar;un bateau=a boat;un piano=a piano
+2|H|esp|Qui a été le deuxième homme à marcher sur la Lune pendant cette mission?|Who was the second man to walk on the Moon during this mission?|Buzz Aldrin|Buzz Aldrin|yt:cwZb2mqId0A@20|Michael Collins;John Glenn;Alan Shepard
+2|O|hoc|Quel équipement ce gardien a-t-il popularisé en 1959?|Which piece of equipment did this goalie make popular in 1959?|le masque|the mask|yt:D73lg2abotU@0|les jambières=leg pads;le bâton courbé=the curved stick;la mitaine=the trapper glove
+2|N|oly|Quel pays cette gymnaste de 14 ans représentait-elle?|Which country did this 14-year-old gymnast represent?|la Roumanie|Romania|yt:adlaLvSYjs8@15
+3|H|cin|Quel compositeur italien a écrit la musique de ce western?|Which Italian composer wrote the music for this western?|Ennio Morricone|Ennio Morricone|yt:enuOArEfqGo@10|Nino Rota;Luis Bacalov;Riz Ortolani
+3|H|cin|Quel inspecteur maladroit mène l'enquête dans les films associés à ce thème?|Which clumsy inspector leads the case in the films linked to this theme?|l'inspecteur Clouseau|Inspector Clouseau|yt:3roQbeRyme4@15|Hercule Poirot;Columbo;Jules Maigret
+3|H|ser|Quel romancier a écrit les livres à l'origine de cette série?|Which novelist wrote the books this series is based on?|George R. R. Martin|George R. R. Martin|yt:s7L2PVdrb_8@0|J. R. R. Tolkien;Andrzej Sapkowski;Robert Jordan
+3|H|blo|Quel acteur tient le rôle principal du film de 2010 d'où vient ce morceau?|Which actor stars in the 2010 film this piece comes from?|Leonardo DiCaprio|Leonardo DiCaprio|yt:c56t7upa8Bk@60|Christian Bale;Matthew McConaughey;Tom Hardy
+3|H|cin|Quel compositeur a créé le fameux thème à deux notes de ce film de 1975?|Which composer created this 1975 film's famous two-note theme?|John Williams|John Williams|yt:nmxiHwAPwIg@10|Jerry Goldsmith;Bernard Herrmann;James Horner
+3|A|cin|Quel dinosaure à long cou les visiteurs voient-ils d'abord dans cette scène?|Which long-necked dinosaur do the visitors see first in this scene?|un brachiosaure|a Brachiosaurus|yt:PJlmYh27MHg@30|un diplodocus=a Diplodocus;un tricératops=a Triceratops;un stégosaure=a Stegosaurus
+3|M|esp|Quel petit hélicoptère voyageait avec ce robot vers Mars?|Which small helicopter travelled to Mars with this rover?|Ingenuity|Ingenuity|yt:4czjS9h4Fpg@60|Curiosity;Sojourner;Discovery
+3|L|can|Le soldat a nommé cette ourse d'après quelle ville canadienne?|The soldier named this bear after which Canadian city?|Winnipeg|Winnipeg|yt:02i4ZeeH9Ag@0|Toronto;Halifax;Saskatoon
+4|H|cin|Quel compositeur italien a écrit la musique de cette saga de la mafia?|Which Italian composer wrote the music for this Mafia saga?|Nino Rota|Nino Rota|yt:X-jdl9hcCeg@20|Ennio Morricone;Luis Bacalov;Riz Ortolani
+4|H|cin|Le premier voyageur temporel est un chien. Comment s'appelle-t-il?|The first time traveller is a dog. What is his name?|Einstein|Einstein|yt:FWG3Dfss3Jc@120|Newton;Copernic=Copernicus;Galilée=Galileo
+4|M|ser|Une des chansons jouées ici célèbre la victoire de quelle famille au lion?|One of the songs played here celebrates which lion family's victory?|les Lannister|the Lannisters|yt:3pCGU3bIPEc@120|les Stark=the Starks;les Targaryen=the Targaryens;les Baratheon=the Baratheons
+4|L|bdm|Le dessinateur Joe Shuster, qu'on voit ici, est né dans quelle ville canadienne?|Artist Joe Shuster, seen here, was born in which Canadian city?|Toronto|Toronto|yt:ScFwRoLhR2s@0|Montréal=Montreal;Vancouver;Winnipeg
+5|H|jvi|Quel compositeur japonais a écrit cet air pour Nintendo?|Which Japanese composer wrote this tune for Nintendo?|Koji Kondo|Koji Kondo|yt:IVxXW3p7Cbg@60|Nobuo Uematsu;Shigeru Miyamoto;Joe Hisaishi
+5|H|cin|Quel compositeur est officiellement crédité pour ce thème d'espion?|Which composer is officially credited with this spy theme?|Monty Norman|Monty Norman|yt:Xu2tpBrY6GI@40|John Barry;John Williams;Lalo Schifrin
+5|H|cin|Quel compositeur américain a écrit ce thème au saxophone en 1963?|Which American composer wrote this saxophone theme in 1963?|Henry Mancini|Henry Mancini|yt:3roQbeRyme4@5|John Barry;Quincy Jones;Burt Bacharach
+5|H|ser|Quel compositeur germano-iranien a signé la musique de ce générique?|Which German-Iranian composer wrote the music for these opening credits?|Ramin Djawadi|Ramin Djawadi|yt:s7L2PVdrb_8@0|Hans Zimmer;Bear McCreary;Nicholas Britell

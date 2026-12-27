@@ -2,13 +2,14 @@
 export const GROUPES = {
   geo: ['Géographie', 'Geography'], his: ['Histoire', 'History'], sci: ['Sciences et nature', 'Science & Nature'],
   spo: ['Sports', 'Sports'], cin: ['Écrans', 'Screens'], mus: ['Musique', 'Music'], art: ['Arts et culture', 'Arts & Culture'],
-  vie: ['Vie et loisirs', 'Life & Leisure'], moi: ['Mes questions', 'My Questions'],
+  vie: ['Vie et loisirs', 'Life & Leisure'], med: ['Images, sons et vidéos', 'Pictures, Sounds & Videos'], moi: ['Mes questions', 'My Questions'],
 };
 export const norm = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 const nu = s => s.replace(/\s*\([^)]*\)/g, '').trim();
 export const melange = (a, r = Math.random) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 
-export function lireBanque(sujets, textes) {
+// medias : { code de collection: texte }. Une question avec média appartient à la fois à sa collection (v) et à son sujet naturel (c).
+export function lireBanque(sujets, textes, medias = {}) {
   const parId = new Map(), parSujet = {};
   for (const [c] of sujets) {
     parSujet[c] = { 1: [], 2: [], 3: [], 4: [], 5: [], 6: [] };
@@ -19,15 +20,27 @@ export function lireBanque(sujets, textes) {
       parId.set(q.id, q); parSujet[c][q.n].push(q);
     });
   }
+  for (const v in medias) medias[v].split('\n').forEach((l, i) => {
+    if (!l.trim() || !parSujet[v]) return;
+    const [n, k, c, qf, qe, af, ae, media, autres] = l.split('|').map(x => x.trim()), [, m, x, t] = media.match(/^(\w+):(.*?)(?:@(\d+))?$/);
+    const q = { id: v + (i + 1), c, v, n: +n, k, qf, qe, af, ae, m, x, t: +t || 0 };
+    if (autres) q.leurres = autres.split(';').map(z => { const [f, e] = z.split('='); return { f: f.trim(), e: (e ?? f).trim() }; });
+    parId.set(q.id, q); parSujet[v][q.n].push(q); parSujet[c]?.[q.n].push(q);
+  });
   return { sujets, parId, parSujet };
 }
 
 // Tirage : d'abord les questions jamais vues (au hasard), ensuite la plus anciennement vue.
-export function piger(banque, c, n, { vues = {}, cachees = new Set(), pris = new Set() } = {}, r = Math.random) {
-  const libres = (banque.parSujet[c]?.[n] || []).filter(q => !cachees.has(q.id) && !pris.has(q.id));
+// Médias : écartés si le joueur n'en veut pas, si l'appareil est hors ligne (sauf drapeaux et cartes, inclus dans le jeu) ou si le mode n'a pas le temps d'un extrait.
+export const LOCAUX = ['drap', 'carte'], LECTURE = ['yt', 'son'];
+export const jouable = (q, { medias = true, enLigne = true, lecture = true } = {}) => !q.m || medias && (enLigne || LOCAUX.includes(q.m)) && (lecture || !LECTURE.includes(q.m));
+const PART_MEDIAS = .4; // chance qu'une case d'un sujet ordinaire sorte une question en image, en musique ou en vidéo, s'il en reste
+export function piger(banque, c, n, ctx = {}, r = Math.random) {
+  const { vues = {}, cachees = new Set(), pris = new Set() } = ctx;
+  const libres = (banque.parSujet[c]?.[n] || []).filter(q => !cachees.has(q.id) && !pris.has(q.id) && jouable(q, ctx));
   if (!libres.length) return null;
   const neuves = libres.filter(q => !vues[q.id]);
-  if (neuves.length) return neuves[Math.floor(r() * neuves.length)];
+  if (neuves.length) { const av = neuves.filter(q => q.m), sans = neuves.filter(q => !q.m), choix = av.length && (!sans.length || r() < PART_MEDIAS) ? av : sans; return choix[Math.floor(r() * choix.length)]; }
   return libres.reduce((a, b) => (vues[a.id] <= vues[b.id] ? a : b));
 }
 export function pigerParmi(banque, cs, n, ctx, r = Math.random) { // le même tirage, sur plusieurs sujets
@@ -38,9 +51,10 @@ export function pigerParmi(banque, cs, n, ctx, r = Math.random) { // le même ti
 }
 
 // Sujets d'une manche : ceux que le joueur a choisis d'abord, puis les moins joués, au plus deux par grande famille.
-export function tirerSujets(banque, n, { vues = {}, choisis = [], permis = [], exclus = [] } = {}, r = Math.random) {
+export function tirerSujets(banque, n, { vues = {}, choisis = [], permis = [], exclus = [], ctx = {} } = {}, r = Math.random) {
+  const epuise = c => [1, 2, 3, 4, 5].some(k => !(banque.parSujet[c]?.[k] || []).some(q => !vues[q.id] && jouable(q, ctx))) ? 1e4 : 0;
   const vu = c => [1, 2, 3, 4, 5].reduce((s, k) => s + (banque.parSujet[c]?.[k] || []).filter(q => vues[q.id]).length, 0);
-  const frais = l => melange(l, r).map(c => [c, vu(c)]).sort((a, b) => a[1] - b[1]).map(x => x[0]);
+  const frais = l => melange(l, r).map(c => [c, vu(c) + epuise(c)]).sort((a, b) => a[1] - b[1]).map(x => x[0]);
   const out = frais(choisis.filter(c => !exclus.includes(c))).slice(0, n), fam = c => banque.sujets.find(s => s[0] === c)?.[4], reste = frais(permis.filter(c => !exclus.includes(c) && !out.includes(c)));
   for (const max of [2, 99]) for (const c of reste) { if (out.length >= n) break; if (!out.includes(c) && out.filter(x => fam(x) === fam(c)).length < max) out.push(c); }
   return melange(out, r);
@@ -58,6 +72,7 @@ export function choix(banque, q, r = Math.random) {
     if ([...pris].some(p => p.length > 3 && k.length > 3 && (p.includes(k) || k.includes(p)))) return;
     pris.add(k); pris.add(f); out.push(x);
   };
+  for (const x of q.leurres || []) if (out.length < 4) ajoute(x);
   if (q.k === 'D') {
     const m = q.af.replace(/(\d)[\s\u00a0\u202f](?=\d{3})/g, '$1').match(/^\D*(\d+)/), v = m ? +m[1] : NaN;
     if (/^\d+$/.test(nu(q.af).replace(/[\s\u00a0\u202f]/g, '')) && v < 1e5) {
@@ -71,17 +86,17 @@ export function choix(banque, q, r = Math.random) {
     }
   }
   const fem = x => /^(la|une) /i.test(x), plu = x => /^(les|des) /i.test(x);
-  const g = banque.sujets.find(s => s[0] === q.c)?.[4];
-  const memeSujet = Object.values(banque.parSujet[q.c]).flat();
+  const g = banque.sujets.find(s => s[0] === q.c)?.[4], naturel = () => Object.values(banque.parSujet[q.c]).flat();
+  const memeSujet = Object.values(banque.parSujet[q.v || q.c]).flat();
   const memeGroupe = () => banque.sujets.filter(s => s[4] === g && s[0] !== q.c && s[0] !== 'ori').flatMap(s => Object.values(banque.parSujet[s[0]]).flat());
-  const tous = () => banque.sujets.filter(s => s[0] !== 'ori').flatMap(s => Object.values(banque.parSujet[s[0]]).flat());
+  const tous = () => banque.sujets.filter(s => s[0] !== 'ori' && s[4] !== 'med').flatMap(s => Object.values(banque.parSujet[s[0]]).flat());
   // « cette langue », « cet instrument » : les leurres qui répondent au même mot passent en premier
-  const mots = z => new Set([...norm(z.qf).matchAll(/\b(?:ce|cet|cette|ces) (?:(?:petit|petite|grand|grande|celebre|vieux|vieille|ancien|ancienne|jeune|premier|premiere) )?([a-z]{4,})/g)].map(m => m[1].replace(/s$/, '')).filter(m => !/^(petite?|grande?|celebre|vieux|vieille|ancien|ancienne|jeune|premiere?|nombre|annee|drole|enorme|etrange)$/.test(m)));
+  const mots = z => new Set([...norm(z.qf).matchAll(q.m ? /\b(?:ce|cet|cette|ces|quel|quelle|quels|quelles) (?:(?:petit|petite|grand|grande|celebre|vieux|vieille|ancien|ancienne|jeune|futur|premier|premiere) )?([a-z]{4,})/g : /\b(?:ce|cet|cette|ces) (?:(?:petit|petite|grand|grande|celebre|vieux|vieille|ancien|ancienne|jeune|premier|premiere) )?([a-z]{4,})/g)].map(m => m[1].replace(/s$/, '')).filter(m => !/^(petite?|grande?|celebre|vieux|vieille|ancien|ancienne|jeune|premiere?|nombre|annee|drole|enorme|etrange)$/.test(m)));
   const mq = mots(q), meme = x => x.k === q.k && x.n !== 6 && [...mots(x)].some(m => mq.has(m));
   for (const [src, filtre] of [
-    ...(q.k === 'D' || 'HW'.includes(q.k) ? [] : [[() => memeSujet, meme], [memeGroupe, meme]]),
+    ...(q.k === 'D' || 'HW'.includes(q.k) ? [] : [[() => memeSujet, meme], ...(q.m ? [[naturel, meme]] : []), [memeGroupe, meme]]),
     [() => memeSujet, x => x.k === q.k && plu(x.af) === plu(q.af) && fem(x.af) === fem(q.af)],
-    [() => memeSujet, x => x.k === q.k], [memeGroupe, x => x.k === q.k], [tous, x => x.k === q.k], [tous, () => true],
+    [() => memeSujet, x => x.k === q.k], ...(q.m ? [[naturel, x => x.k === q.k]] : []), [memeGroupe, x => x.k === q.k], [tous, x => x.k === q.k], [tous, () => true],
   ]) {
     if (out.length >= 4) break;
     // les leurres de niveau voisin d'abord, pour que la bonne réponse ne se démarque pas
@@ -96,7 +111,7 @@ export function choix(banque, q, r = Math.random) {
 export function enQuestion(q, langue) {
   const a = langue === 'fr' ? q.af : q.ae, m = a.match(/^(.*?)(\s*\([^)]*\))?$/), x = m[1], par = m[2] || '';
   if (langue === 'fr') {
-    if (/^«/.test(x)) return a;
+    if (/^«|^(il|elle|de) /i.test(x)) return a;
     const plu = /^(les|des) /i.test(x);
     if ('HW'.includes(q.k)) return `Qui est ${x}\u00a0?${par}`;
     if (q.k === 'G') return `${plu ? 'Qui sont' : 'Qui est'} ${x}\u00a0?${par}`;
@@ -116,7 +131,9 @@ export function enQuestion(q, langue) {
 export function nouveauPlateau(banque, cats, rangs, valeurBase, nbDoubles, ctx, r = Math.random) {
   const plateau = cats.map(c => ({ c, cases: Array.from({ length: rangs }, (_, i) => {
     const n = rangs === 5 ? i + 1 : rangs === 3 ? [1, 3, 5][i] : rangs === 4 ? [1, 2, 4, 5][i] : i + 1;
-    const q = piger(banque, c, n, ctx, r); if (q) ctx.pris.add(q.id);
+    let q = piger(banque, c, n, ctx, r);
+    if (q && ctx.vues?.[q.id]) q = [n - 1, n + 1].filter(m => m > 0 && m < 6).map(m => piger(banque, c, m, ctx, r)).find(x => x && !ctx.vues[x.id]) || q; // niveau épuisé : une nouvelle du niveau voisin plutôt qu'une reprise
+    if (q) ctx.pris.add(q.id);
     return { id: q?.id || null, val: valeurBase * (i + 1), fait: !q, dd: false };
   }) }));
   const dispo = plateau.flatMap((k, i) => k.cases.map((x, j) => ({ i, j, x }))).filter(o => o.x.id && o.j > 0);

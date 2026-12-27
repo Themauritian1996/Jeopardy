@@ -1,4 +1,4 @@
-import { GROUPES, lireBanque, piger, pigerParmi, tirerSujets, choix, enQuestion, nouveauPlateau, miseMax, pointsPour, melange } from './moteur.js';
+import { GROUPES, lireBanque, piger, pigerParmi, tirerSujets, choix, enQuestion, nouveauPlateau, miseMax, pointsPour, melange, jouable, LECTURE } from './moteur.js';
 import { T } from './textes.js';
 
 const $ = (s, r = document) => r.querySelector(s), app = $('#app');
@@ -15,7 +15,7 @@ const EMO = ['🦊', '🐻', '🦉', '🐙', '🦁', '🐸', '🦄', '🐧', '�
 const TOUCHES = ['A', 'G', 'L', 'P', 'X', 'M'];
 let reg = { lang: 'fr', deux: true, theme: 'systeme', son: true, ...lit('reglages', {}) };
 let vues = lit('vues', {}), modifs = lit('modifs', {}), cachees = new Set(lit('cachees', [])), miens = lit('miens', []), records = lit('records', {});
-let prefs = { equipes: [{ nom: '', emo: '🦊' }, { nom: '', emo: '🐻' }], sujets: [], reponse: 'voix', chrono: 30, penalite: true, replique: 'plein', doubles: true, finale: true, manches: 2, nbCats: 6, rangs: 5, base: 100, forme: true, duree: 120, niveaux: [1, 2, 3, 4, 5], ...lit('prefs', {}) };
+let prefs = { equipes: [{ nom: '', emo: '🦊' }, { nom: '', emo: '🐻' }], sujets: [], reponse: 'voix', chrono: 30, penalite: true, replique: 'plein', doubles: true, finale: true, medias: true, manches: 2, nbCats: 6, rangs: 5, base: 100, forme: true, duree: 120, niveaux: [1, 2, 3, 4, 5], ...lit('prefs', {}) };
 let G = lit('partie', null), S = null, ecran = 'accueil', modeChoisi = null, editeur = null, confirme = null;
 let banque;
 
@@ -27,8 +27,9 @@ const bi = (f, e) => { const [a, b, la, lb] = reg.lang === 'fr' ? [f, e, 'fr', '
 
 function chargerBanque() {
   const D = window.__BANQUE__;
-  const sujets = D.sujets.concat(miens.map(m => [m.id, '⭐', m.titre, m.titre, 'moi']));
-  banque = lireBanque(sujets, D.textes);
+  const sujets = D.sujets.concat((D.collections || []).map(c => [...c, 'med']), miens.map(m => [m.id, '⭐', m.titre, m.titre, 'moi']));
+  banque = lireBanque(sujets, D.textes, D.medias);
+  for (const q of banque.parId.values()) if (q.m === 'son' && D.sons[q.x]) { q.src = q.x; q.x = D.sons[q.x]; }
   for (const m of miens) for (const [n, q] of Object.entries(m.qs)) {
     if (!q.qf || !q.af) continue;
     const o = { id: m.id + '_' + n, c: m.id, n: +n, k: 'M', qf: q.qf, qe: q.qe || q.qf, af: q.af, ae: q.ae || q.af, img: q.img };
@@ -38,8 +39,11 @@ function chargerBanque() {
 }
 const sujet = c => banque.sujets.find(s => s[0] === c) || [c, '⭐', c, c, 'moi'];
 const nomSujet = c => { const s = sujet(c); return s[1] + ' ' + (reg.lang === 'fr' ? s[2] : s[3]); };
-const ordinaires = () => banque.sujets.filter(s => s[4] !== 'moi' && s[0] !== 'ori').map(s => s[0]);
-const ctx = (pris = new Set()) => ({ vues, cachees, pris });
+// Un sujet est proposé s'il lui reste de quoi jouer : les collections d'images et de sons disparaissent hors ligne ou si l'option est à Non
+const modeJeu = () => ecran === 'solo' && S ? S.mode : ecran === 'partie' && G ? G.mode : modeChoisi;
+const offert = s => s[4] !== 'med' || [1, 3, 5].every(n => banque.parSujet[s[0]][n].some(q => jouable(q, ctx())));
+const ordinaires = () => banque.sujets.filter(s => s[4] !== 'moi' && s[0] !== 'ori' && offert(s)).map(s => s[0]);
+const ctx = (pris = new Set()) => ({ vues, cachees, pris, medias: prefs.medias, enLigne: navigator.onLine !== false, lecture: modeJeu() !== 'chrono' });
 const voir = id => { vues[id] = Date.now(); ecrit('vues', vues); };
 const totalQ = () => [...banque.parId.values()].filter(q => sujet(q.c)[4] !== 'moi').length;
 const nomEq = i => { i = +i; const e = G.equipes[i]; return `${e.emo} ${e.nom || t('equipe') + ' ' + (i + 1)}`; };
@@ -59,7 +63,7 @@ function lireVoix(q) {
   try { speechSynthesis.cancel(); const lire = (txt, l) => { const u = new SpeechSynthesisUtterance(txt); u.lang = l === 'fr' ? 'fr-CA' : 'en-CA'; speechSynthesis.speak(u); };
     lire(reg.lang === 'fr' ? q.qf : q.qe, reg.lang); if (reg.deux && q.qf !== q.qe) lire(reg.lang === 'fr' ? q.qe : q.qf, reg.lang === 'fr' ? 'en' : 'fr'); } catch {}
 }
-const taire = () => { try { speechSynthesis.cancel(); } catch {} };
+const taire = () => { arreterMedia(); try { speechSynthesis.cancel(); } catch {} };
 let verrou; const eveille = async on => { try { if (on) verrou ||= await navigator.wakeLock.request('screen'); else { await verrou?.release(); verrou = null; } } catch {} };
 
 // --- Chrono ---
@@ -71,6 +75,51 @@ function arreterChrono() { clearInterval(tic); tic = null; }
 function majChrono() { const e = $('#chrono'); if (e) { const n = Math.ceil(chrono.reste); if (e.dataset.n !== String(n)) { e.dataset.n = n; $('b', e).textContent = n; e.classList.toggle('presse', n <= 5); } e.style.setProperty('--p', chrono.reste / (chrono.total || 1)); } }
 const htmlChrono = () => tic ? `<div id="chrono" class="chrono" data-n="" style="--p:${chrono.reste / chrono.total}" role="timer"><b>${Math.ceil(chrono.reste)}</b></div>` : '';
 
+// --- Images, sons et vidéos dans la question ---
+// Le lecteur YouTube est l'original, visible et complet; il ne s'ouvre qu'au toucher, pour ne pas montrer le titre trop tôt.
+let audio = null, lecteur = null;
+const commons = (f, w) => `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(f)}${w ? '?width=' + w : ''}`;
+const enCours = () => banque.parId.get(ecran === 'solo' ? S?.q : G?.phase === 'finale' ? G.f?.id : G?.q?.id);
+function vMedia(q) {
+  if (!q.m) return '';
+  if (q.m === 'drap' || q.m === 'carte' || q.m === 'img') return `<figure class="media"><img class="photo ${q.m}" data-photo src="${esc(q.m === 'img' ? commons(q.x, 960) : `./medias/${q.m === 'drap' ? 'drapeaux' : 'cartes'}/${q.x}.svg`)}" alt="${t('imageQ')}"></figure>`;
+  const son = q.m === 'son';
+  return `<figure class="media" id="media"><button class="lire" data-a="jouerMedia"><i>▶</i><span>${t(son ? 'ecouter' : 'regarder')}</span></button>${son ? '<progress id="avance" max="1" value="0"></progress>' : ''}</figure>`;
+}
+function panneMedia() { // jamais de cul-de-sac : on peut changer de question ou répondre quand même
+  const e = $('.media'); if (!e || e.classList.contains('panne')) return; audio?.pause(); audio = lecteur = null; e.classList.add('panne');
+  e.innerHTML = `<p>${t(navigator.onLine === false ? 'horsLigne' : 'panne')}</p>${(ecran === 'solo' ? S.rep == null && !S.montre : ['buzz', 'repond'].includes(G?.q?.etape)) ? btn('changerQ', '↻ ' + t('autreQ'), 'doux petit') : ''}`;
+}
+function jouerMedia() {
+  const q = enCours(), e = $('#media'); if (!q || !e) return; try { speechSynthesis.cancel(); } catch {}
+  if (q.m === 'son') {
+    if (!audio) { audio = new Audio(q.x); audio.dataset.id = q.id; if (q.t) audio.currentTime = q.t;
+      const etat = () => { const i = $('.lire i'), s = $('.lire span'); if (i && audio) { i.textContent = audio.paused ? '▶' : '❚❚'; s.textContent = t(audio.paused ? 'ecouter' : 'pause'); } };
+      for (const x of ['play', 'pause', 'ended']) audio.addEventListener(x, etat); audio.addEventListener('error', panneMedia);
+      audio.addEventListener('timeupdate', () => { const p = $('#avance'), d = audio?.duration; if (p && d) { const fin = Math.min(d, q.t + 60); p.value = Math.min(1, (audio.currentTime - q.t) / (fin - q.t)); if (audio.currentTime >= fin) { audio.pause(); audio.currentTime = q.t; } } }); }
+    audio.paused ? audio.play().catch(x => { if (x.name !== 'AbortError') panneMedia(); }) : audio.pause();
+  } else {
+    if (navigator.onLine === false) return panneMedia();
+    e.innerHTML = `<iframe class="video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" title="${t('regarder')}" src="https://www.youtube-nocookie.com/embed/${q.x}?autoplay=1&playsinline=1&rel=0&start=${q.t}&hl=${reg.lang}&enablejsapi=1&origin=${encodeURIComponent(location.origin)}"></iframe>`;
+    lecteur = $('iframe', e); lecteur.addEventListener('load', () => lecteur?.contentWindow.postMessage('{"event":"listening","id":1,"channel":"widget"}', '*'));
+  }
+  demarrerApresLecture();
+}
+window.addEventListener('message', e => { if (!lecteur || e.source !== lecteur.contentWindow || !/^https:\/\/www\.youtube(-nocookie)?\.com$/.test(e.origin)) return; try { const d = JSON.parse(e.data); if (d.event === 'onError') panneMedia(); } catch {} });
+document.addEventListener('error', e => { const i = e.target; if (!i.matches?.('[data-photo]')) return; if (i.dataset.photo) return panneMedia(); i.dataset.photo = '1'; setTimeout(() => { if (i.isConnected) i.src += (i.src.includes('?') ? '&' : '?') + 'r=1'; }, 1200); }, true);
+function arreterMedia() { if (audio) { audio.pause(); audio = null; } if (lecteur) { lecteur.remove(); lecteur = null; } }
+// Le chrono d'un extrait ne part qu'au moment où on le fait jouer
+const attendLecture = q => q && LECTURE.includes(q.m);
+function demarrerApresLecture() {
+  if (tic) return;
+  if (ecran === 'partie' && G?.q && !G.q.joue && ['buzz', 'repond'].includes(G.q.etape)) { G.q.joue = true; sauve(); if (G.q.vu) return; departChrono(); }
+  else if (ecran === 'solo' && S?.mode === 'survie' && S.rep == null && !S.joue) { S.joue = true; lancerChrono(35, () => repondreSolo(-1)); } else return;
+  if (!$('#chrono') && tic) { $('.fiche .etiq')?.insertAdjacentHTML('afterend', htmlChrono()); majChrono(); }
+}
+const credit = q => { if (!q.m || q.m === 'drap' || q.m === 'carte') return ''; const c = window.__BANQUE__.credits?.[q.src || q.x] || [], u = q.m === 'yt' ? 'https://www.youtube.com/watch?v=' + q.x : 'https://commons.wikimedia.org/wiki/File:' + encodeURIComponent((q.src || q.x).replace(/ /g, '_'));
+  return `<p class="credit"><a href="${esc(u)}" target="_blank" rel="noopener">${esc(q.m === 'yt' ? t('surYT') : [c[0], c[1], 'Wikimedia Commons'].filter(Boolean).join(' · '))}</a></p>`; };
+const vRevoir = q => attendLecture(q) || q.m ? vMedia(q) : '';
+
 // --- Rendu ---
 const seg = (nom, val, opts) => `<div class="seg" role="group">${opts.map(([v, l]) => `<button data-a="${nom}" data-v="${v}" aria-pressed="${String(v) === String(val)}">${esc(l)}</button>`).join('')}</div>`;
 const ligne = (l, c, aide = '') => `<div class="ligne"><span>${esc(l)}${aide ? `<small>${esc(aide)}</small>` : ''}</span>${c}</div>`;
@@ -78,6 +127,7 @@ const btn = (a, l, cls = '', extra = '') => `<button class="btn ${cls}" data-a="
 const langue = () => reg.deux ? 'deux' : reg.lang;
 
 function rendre(garde) {
+  arreterMedia();
   if (!garde) document.querySelectorAll('.confettis').forEach(e => e.remove());
   const y = window.scrollY;
   document.documentElement.lang = reg.lang; document.title = t('titre');
@@ -131,10 +181,11 @@ function vPreparer() {
     if (m === 'chrono') h += ligne(t('duree'), seg('p_duree', prefs.duree, [[60, '1 min'], [120, '2 min'], [180, '3 min']]));
     if (m === 'libre') h += ligne(t('reponse'), seg('p_reponse', prefs.reponse, [['voix', t('voix')], ['choix', t('choix')]])) + ligne(t('niveaux'), `<div class="seg multi" role="group">${[1, 2, 3, 4, 5].map(n => `<button data-a="niveau" data-v="${n}" aria-pressed="${prefs.niveaux.includes(n)}">${n * 100}</button>`).join('')}</div>`);
   }
+  h += ligne(t(m === 'chrono' ? 'images' : 'medias'), seg('p_medias', prefs.medias, oui));
   if (!moi || m === 'libre') h += ligne(t('forme'), seg('p_forme', prefs.forme, oui));
   h += `</section></div><section class="carte sujets"><div class="titre"><div><h2>${t('sujets')}</h2><p>${esc(moi ? t('choisisSujets', prefs.sujets.length) : t('besoin', prefs.sujets.length, besoinSujets()))}</p></div><div class="rang">${prefs.sujets.length ? btn('sAucun', t('aucun'), 'doux petit') : ''}${btn('sHasard', '🎲 ' + t('hasard'), 'doux petit')}</div></div>`;
   for (const [g, [f, e]] of Object.entries(GROUPES)) {
-    const ss = banque.sujets.filter(s => s[4] === g && !(moi && ['moi'].includes(g)) && !(s[0] === 'ori' && moi && m !== 'libre')); if (!ss.length) continue;
+    const ss = banque.sujets.filter(s => s[4] === g && offert(s) && !(moi && ['moi'].includes(g)) && !(s[0] === 'ori' && moi && m !== 'libre')); if (!ss.length) continue;
     const tous = ss.every(s => prefs.sujets.includes(s[0]));
     h += `<div class="groupe g-${g}"><button class="gt" data-a="groupe" data-v="${g}" aria-pressed="${tous}">${esc(reg.lang === 'fr' ? f : e)}</button><div class="puces">${ss.map(s => { const qs = Object.values(banque.parSujet[s[0]]).flat(), v = qs.filter(q => vues[q.id]).length;
       return `<button class="puce" data-a="sujet" data-v="${s[0]}" aria-pressed="${prefs.sujets.includes(s[0])}"><i>${s[1]}</i>${esc(reg.lang === 'fr' ? s[2] : s[3])}${v ? `<em style="--v:${v / qs.length}" title="${esc(t('vues', v, qs.length))}"></em>` : ''}</button>`; }).join('')}</div></div>`;
@@ -152,7 +203,7 @@ function commencer() {
 }
 function mancheSuivante() {
   G.manche++; G.phase = 'plateau'; G.q = null;
-  const cats = tirerSujets(banque, G.cfg.nbCats, { vues, choisis: G.cfg.sujets.filter(c => G.cfg.reponse !== 'choix' || c !== 'ori'), permis: ordinaires(), exclus: G.cats }); G.cats.push(...cats);
+  const cats = tirerSujets(banque, G.cfg.nbCats, { vues, choisis: G.cfg.sujets.filter(c => offert(sujet(c)) && (G.cfg.reponse !== 'choix' || c !== 'ori')), permis: ordinaires(), exclus: G.cats, ctx: ctx() }); G.cats.push(...cats);
   G.plateau = nouveauPlateau(banque, cats, G.cfg.rangs, G.cfg.base * G.manche, G.cfg.doubles ? G.manche : 0, ctx());
   if (G.manche > 1) G.main = G.equipes.reduce((b, e, i) => e.score < G.equipes[b].score ? i : b, 0);
   sauve();
@@ -177,12 +228,13 @@ function ouvrirCase(i, j) {
   sauve(); rendre(true);
 }
 function montrer() { const q = banque.parId.get(G.q.id); voir(q.id); son('ouvre'); if (G.cfg.reponse === 'choix' && !q.img && !G.q.ch) G.q.ch = choix(banque, q); departChrono(); }
-function departChrono() { lancerChrono(G.cfg.chrono, () => { son('fin'); if (G.q && G.q.etape === 'repond' && G.q.ch) juger(false, null); else if (G.q) { G.q.etape = G.q.etape === 'buzz' ? 'fin' : G.q.etape; G.q.temps = true; sauve(); rendre(true); } }); }
+function departChrono() { if (attendLecture(banque.parId.get(G.q.id)) && !G.q.joue) return; lancerChrono(G.q.joue && G.cfg.chrono ? Math.max(30, G.cfg.chrono) : G.cfg.chrono, () => { son('fin'); if (G.q && G.q.etape === 'repond' && G.q.ch) juger(false, null); else if (G.q) { G.q.etape = G.q.etape === 'buzz' ? 'fin' : G.q.etape; G.q.temps = true; sauve(); rendre(true); } }); }
 function buzzer(i) { if (!G?.q || G.q.etape !== 'buzz' || G.q.bloques.includes(i) || !G.equipes[i]) return; G.q.eq = i; G.q.etape = 'repond'; G.q.temps = false; arreterChrono(); son('buzz'); if (G.q.ch) lancerChrono(G.cfg.chrono ? 15 : 0, () => { son('fin'); juger(false, null); }); sauve(); rendre(true); }
 function juger(ok, k) {
   const q = G.q; if (!q || q.etape !== 'repond') return; arreterChrono(); taire();
   const pts = pointsPour(q.dd ? q.mise : q.val, ok, { ...G.cfg, estReplique: q.bloques.length > 0, mise: q.dd });
   G.equipes[q.eq].score += pts; q.res[q.eq] = pts; if (k != null) q.elimines.push(k);
+  if (q.vu) { if (ok) G.main = q.eq; son(ok ? 'juste' : 'faux'); return fermerQuestion(); } // la réponse est déjà à l'écran : retour direct au plateau
   if (ok) { G.main = q.eq; q.gagnant = q.eq; q.etape = 'fin'; son('juste'); }
   else { son('faux'); q.bloques.push(q.eq); const reste = G.equipes.length - q.bloques.length;
     if (q.dd || G.cfg.replique === 'non' || !reste) q.etape = 'fin'; else { q.etape = 'buzz'; q.eq = null; departChrono(); } }
@@ -192,26 +244,27 @@ function fermerQuestion() { arreterChrono(); taire(); const q = G.q; if (!q) ret
 
 const outilsQ = q => `<div class="outilsq"><button class="rond" data-a="lire" title="${t('lire')}" aria-label="${t('lire')}">${ico.son}</button><button class="rond" data-a="corriger" data-v="${q.id}" title="${t('corriger')}" aria-label="${t('corriger')}">${ico.crayon}</button><button class="rond" data-a="masquer" data-v="${q.id}" title="${t('masquer')}" aria-label="${t('masquer')}">${ico.cache}</button></div>`;
 const repTexte = (q, forme) => forme && q.c !== 'ori' && sujet(q.c)[4] !== 'moi' ? bi(enQuestion(q, 'fr'), enQuestion(q, 'en')) : bi(q.af, q.ae);
-const indice = q => `${q.img ? `<img class="photo" src="${q.img}" alt="">` : ''}<p class="indice ${(q.qf.length + (reg.deux ? q.qe.length : 0)) > 230 ? 'long' : ''}">${bi(q.qf, q.qe)}</p>`;
+const indice = q => `${vMedia(q)}${q.img ? `<img class="photo" src="${q.img}" alt="">` : ''}<p class="indice ${(q.qf.length + (reg.deux ? q.qe.length : 0)) > 230 ? 'long' : ''}">${bi(q.qf, q.qe)}</p>`;
 const lesChoix = (ch, actif, elim, montre) => `<div class="choix">${ch.map((c, k) => `<button data-a="repondre" data-v="${k}" ${!actif || elim.includes(k) ? 'disabled' : ''} class="${montre && c.ok ? 'bon' : ''} ${elim.includes(k) ? 'rate' : ''}"><i>${'ABCD'[k]}</i><span>${bi(c.f, c.e)}</span></button>`).join('')}</div>`;
 
+const laReponse = q => `<div class="reponse"><small>${t('laReponse')}</small><p>${repTexte(q, G.cfg.forme)}</p></div>${credit(q)}`;
 function vQuestion() {
   const Q = G.q, q = banque.parId.get(Q.id); if (!q) { Q.etape = 'fin'; return ''; }
-  const entete = `<div class="qtete"><span class="etiq g-${sujet(q.c)[4]}">${esc(nomSujet(q.c))}</span>${htmlChrono()}<b class="val">${montant(Q.dd && Q.mise != null ? Q.mise : Q.val)}</b></div>`;
+  const col = G.plateau[Q.i].c, entete = `<div class="qtete"><span class="etiq g-${sujet(col)[4]}">${esc(nomSujet(col))}</span>${htmlChrono()}<b class="val">${montant(Q.dd && Q.mise != null ? Q.mise : Q.val)}</b></div>`;
   if (Q.etape === 'mise') { const max = miseMax(G.equipes[Q.eq].score, G.plateau);
     return dialogue(`<div class="double"><i>💰</i><h2>${t('miseDouble')}</h2><p><b style="--c:${COUL[Q.eq]}">${esc(nomEq(Q.eq))}</b>, ${montant(G.equipes[Q.eq].score)}</p><p>${t('miseTexte')}</p>${champMise(max, 'miser')}</div>`, q); }
   let h = entete + indice(q);
   const fini = Q.etape === 'fin';
   if (Q.ch) h += lesChoix(Q.ch, Q.etape === 'repond', Q.elimines, fini);
   if (fini) {
-    h += `<div class="reponse"><small>${Q.temps ? t('temps') : t('laReponse')}</small><p>${repTexte(q, G.cfg.forme)}</p></div>`;
+    h += `<div class="reponse"><small>${Q.temps ? t('temps') : t('laReponse')}</small><p>${repTexte(q, G.cfg.forme)}</p></div>${credit(q)}`;
     const r = Object.entries(Q.res); if (r.length) h += `<p class="bilan">${r.map(([i, p]) => `<span style="--c:${COUL[i]}">${esc(nomEq(i))} <b>${p > 0 ? '+' : ''}${montant(p)}</b></span>`).join('')}</p>`;
     h += `<div class="actions">${outilsQ(q)}${btn('fermerQ', t('retourPlateau'), 'or', 'id="defaut"')}</div>`;
   } else if (Q.etape === 'buzz') {
     h += `<p class="consigne">${Q.bloques.length ? t('enReplique') + (G.cfg.replique === 'demi' ? ` (${montant(Q.val / 2)})` : '') + '. ' : ''}${t('buzzez')}</p><div class="buzz" style="--n:${G.equipes.length}">${G.equipes.map((e, i) => `<button data-a="buzz" data-v="${i}" style="--c:${COUL[i]}" ${Q.bloques.includes(i) ? 'disabled' : ''}><b>${esc(nomEq(i))}</b><small>${t('touche')} ${TOUCHES[i]}</small></button>`).join('')}</div><div class="actions">${outilsQ(q)}${btn('personne', t('personne'), 'doux')}</div>`;
   } else {
     h += `<p class="consigne">${Q.temps ? `${t('temps')}. ` : ''}<b style="--c:${COUL[Q.eq]}">${esc(nomEq(Q.eq))}</b> ${t('repond')}</p>`;
-    if (!Q.ch) h += `<div class="peek" hidden><p>${bi(q.af, q.ae)}</p></div><button class="btn doux large" data-peek>${ico.oeil} ${t('coup')}</button><div class="juge">${btn('juste', '✓ ' + t('juste'), 'vert')}${btn('faux', '✗ ' + t('faux'), 'rouge')}</div>`;
+    if (!Q.ch) h += `${Q.vu ? laReponse(q) : `<button class="btn or large" data-a="voirRep">${ico.oeil} ${t('reveler')}</button>`}<div class="juge">${btn('juste', '✓ ' + t('juste'), 'vert')}${btn('faux', '✗ ' + t('faux'), 'rouge')}</div>`;
     h += `<div class="actions">${outilsQ(q)}</div>`;
   }
   return dialogue(h, q);
@@ -236,7 +289,7 @@ function vFinale() {
     h += `<div class="qtete"><span class="etiq">${esc(nomSujet(q.c))}</span>${htmlChrono()}</div>${indice(q)}`;
     if (F.ch) h += lesChoix(F.ch, F.etape === 'question', F.elim || [], F.etape === 'juger');
     if (F.etape === 'question') h += `${F.ch ? '' : `<p class="consigne">${F.temps ? t('temps') : G.equipes.length > 1 ? t('ecrivez') : ''}</p>`}<div class="actions">${outilsQ(q)}${F.ch ? '' : btn('fReveler', t('reveler'), 'or')}</div>`;
-    else h += `<div class="reponse"><small>${t('laReponse')}</small><p>${repTexte(q, G.cfg.forme)}</p></div>${F.ch ? '' : `<p class="consigne">${t('jugez')}</p>`}<div class="jugesf">${G.equipes.map((e, i) => `<div style="--c:${COUL[i]}"><span>${esc(nomEq(i))}<small>${t('mise')} ${montant(F.mises[i])}</small></span>${F.ch ? '' : `<div class="seg" role="group"><button data-a="fJuge" data-v="${i},1" aria-pressed="${F.res[i] === 1}">✓</button><button data-a="fJuge" data-v="${i},0" aria-pressed="${F.res[i] === 0}">✗</button></div>`}</div>`).join('')}</div>${btn('fFin', t('voirResultat'), 'or grand', G.equipes.some((_, i) => F.res[i] == null) ? 'disabled' : '')}`;
+    else h += `<div class="reponse"><small>${t('laReponse')}</small><p>${repTexte(q, G.cfg.forme)}</p></div>${credit(q)}${F.ch ? '' : `<p class="consigne">${t('jugez')}</p>`}<div class="jugesf">${G.equipes.map((e, i) => `<div style="--c:${COUL[i]}"><span>${esc(nomEq(i))}<small>${t('mise')} ${montant(F.mises[i])}</small></span>${F.ch ? '' : `<div class="seg" role="group"><button data-a="fJuge" data-v="${i},1" aria-pressed="${F.res[i] === 1}">✓</button><button data-a="fJuge" data-v="${i},0" aria-pressed="${F.res[i] === 0}">✗</button></div>`}</div>`).join('')}</div>${btn('fFin', t('voirResultat'), 'or grand', G.equipes.some((_, i) => F.res[i] == null) ? 'disabled' : '')}`;
   }
   return h + '</div>' + (F.etape === 'sujet' ? tableau() : '');
 }
@@ -249,18 +302,21 @@ function vFin() {
 
 // --- Modes solo ---
 function commencerSolo(p) {
-  let pool = prefs.sujets.filter(c => sujet(c)[4] !== 'moi' && (p.mode === 'libre' || c !== 'ori') && banque.sujets.some(s => s[0] === c)); if (!pool.length) pool = ordinaires();
+  let pool = prefs.sujets.filter(c => sujet(c)[4] !== 'moi' && (p.mode === 'libre' || c !== 'ori') && banque.sujets.some(s => s[0] === c && offert(s))); if (!pool.length) pool = ordinaires();
   S = { mode: p.mode, pool, pts: 0, bons: 0, n: 0, serie: 0, maxSerie: 0, vies: 3, duree: p.duree, ch: null, q: null, pris: new Set(), rep: null, reponse: p.mode === 'libre' ? p.reponse : 'choix', forme: p.forme, niveaux: p.niveaux, fini: false };
   ecran = 'solo'; suivanteSolo(); if (S.mode === 'chrono') lancerChrono(S.duree, finSolo); rendre();
 }
+const cachesPanne = new Set(); // médias qui n'ont pas joué pendant cette visite
 function suivanteSolo() {
   clearTimeout(S.att);
   const niv = S.mode === 'libre' ? melange(S.niveaux) : S.mode === 'survie' ? [Math.min(5, 1 + Math.floor(S.bons / 5))] : [Math.min(5, 1 + Math.floor(S.n / 4) % 5)];
-  let q = null; for (const n of [...niv, 1, 2, 3, 4, 5]) { if (S.mode === 'libre' && !S.niveaux.includes(n)) continue; q = pigerParmi(banque, S.pool, n, ctx(S.pris)); if (q) break; }
+  let q = null; const cx = ctx(S.pris); if (cachesPanne.size) cx.cachees = new Set([...cachees, ...cachesPanne]);
+  for (const n of [...niv, 1, 2, 3, 4, 5]) { if (S.mode === 'libre' && !S.niveaux.includes(n)) continue; q = pigerParmi(banque, S.pool, n, cx); if (q) break; }
   if (!q) { if (S.pris.size) { S.pris = new Set(); return suivanteSolo(); } S.vide = true; S.fini = true; return; }
-  S.q = q.id; S.pris.add(q.id); S.rep = null; S.montre = false; S.ch = S.reponse === 'choix' && q.c !== 'ori' ? choix(banque, q) : null; voir(q.id);
-  if (S.mode === 'survie') lancerChrono(20, () => repondreSolo(-1));
+  S.q = q.id; S.pris.add(q.id); S.rep = null; S.montre = false; arreterChronoSurvie(); S.ch = S.reponse === 'choix' && q.c !== 'ori' ? choix(banque, q) : null; voir(q.id);
+  S.joue = false; if (S.mode === 'survie' && !attendLecture(q)) lancerChrono(20, () => repondreSolo(-1));
 }
+const arreterChronoSurvie = () => { if (S.mode === 'survie') arreterChrono(); };
 function repondreSolo(k) {
   if (S.rep != null || S.fini) return; taire(); S.rep = k; S.montre = true; S.n++; const q = banque.parId.get(S.q), ok = k >= 0 && S.ch[k].ok; S.ok = ok;
   if (ok) { S.bons++; S.pts += q.n * 100; S.serie++; S.maxSerie = Math.max(S.maxSerie, S.serie); son('juste'); } else { S.serie = 0; son('faux'); if (S.mode === 'survie') S.vies--; }
@@ -279,7 +335,7 @@ function vSolo() {
   let h = `<div class="etat"><p>${S.mode === 'survie' ? `<span class="vies" aria-label="${t('vies')} ${S.vies}">${'❤️'.repeat(S.vies)}<s>${'❤️'.repeat(3 - S.vies)}</s></span>` : libre ? t('bonnes', S.bons, S.n) : `<b class="or">${montant(S.pts)}</b>`}</p>${libre ? '' : `<span>${t('serie')} ${S.serie}</span>`}${btn('arreter', t('arreter'), 'doux petit')}</div>`;
   h += `<div class="fiche solo g-${sujet(q.c)[4]}"><div class="qtete"><span class="etiq g-${sujet(q.c)[4]}">${esc(nomSujet(q.c))}</span>${htmlChrono()}<b class="val">${q.n === 6 ? '★' : montant(q.n * 100)}</b></div>${indice(q)}`;
   if (S.ch) h += lesChoix(S.ch, S.rep == null, S.rep != null && S.rep >= 0 && !S.ok ? [S.rep] : [], S.montre);
-  if (S.montre && (!S.ch || S.mode !== 'chrono')) h += `<div class="reponse"><small>${t('laReponse')}</small><p>${repTexte(q, S.forme)}</p></div>`;
+  if (S.montre && (!S.ch || S.mode !== 'chrono')) h += `<div class="reponse"><small>${t('laReponse')}</small><p>${repTexte(q, S.forme)}</p></div>${credit(q)}`;
   if (!S.ch && S.montre && S.rep == null) h += `<div class="juge">${btn('su', '✓ ' + t('savais'), 'vert')}${btn('pasSu', '✗ ' + t('savaisPas'), 'rouge')}</div>`;
   h += `<div class="actions">${outilsQ(q)}${!S.ch && !S.montre ? btn('montrerSolo', t('reveler'), 'or') : S.ch && S.rep != null && S.mode !== 'chrono' ? btn('suivante', S.vies <= 0 ? t('voirResultat') : t('suivante'), 'or') : ''}</div></div>`;
   return h;
@@ -334,6 +390,13 @@ const A = {
   lancer: () => commencer(), case: v => ouvrirCase(...paire(v)), buzz: v => buzzer(+v), juste: () => juger(true), faux: () => juger(false),
   personne: () => { arreterChrono(); taire(); G.q.etape = 'fin'; son('fin'); sauve(); rendre(true); }, fermerQ: fermerQuestion,
   repondre: v => { v = +v; if (ecran === 'solo') return repondreSolo(v); if (G.phase === 'finale') { const F = G.f; arreterChrono(); const ok = F.ch[v].ok; F.res = [ok ? 1 : 0]; F.elim = ok ? [] : [v]; F.etape = 'juger'; son(ok ? 'juste' : 'faux'); sauve(); return rendre(true); } juger(G.q.ch[v].ok, G.q.ch[v].ok ? null : v); },
+  voirRep: () => { const Q = G?.q; if (!Q || Q.etape !== 'repond' || Q.ch || Q.vu) return; arreterChrono(); $('#chrono')?.remove(); Q.vu = true; sauve(); const b = $('[data-a=voirRep]'); b.insertAdjacentHTML('beforebegin', laReponse(banque.parId.get(Q.id))); b.remove(); $('.reponse').scrollIntoView({ block: 'nearest', behavior: 'smooth' }); }, // sans tout redessiner : la musique continue
+  jouerMedia,
+  changerQ: () => { // remplace la question par une question écrite du même sujet et du même niveau, sans pénalité
+    arreterChrono(); const q = enCours();
+    if (ecran === 'solo') { cachesPanne.add(q.id); suivanteSolo(); return rendre(true); }
+    const Q = G.q, pris = new Set(G.plateau.flatMap(k => k.cases.map(x => x.id))), y = piger(banque, q.c, q.n, { ...ctx(pris), medias: false }); if (!y) return;
+    delete vues[q.id]; ecrit('vues', vues); Object.assign(Q, { id: y.id, ch: null, vu: false, joue: false, temps: false, elimines: [] }); G.plateau[Q.i].cases[Q.j].id = y.id; montrer(); sauve(); rendre(true); },
   lire: () => lireVoix(banque.parId.get(ecran === 'solo' ? S.q : G.phase === 'finale' ? G.f.id : G.q.id)),
   masquer: v => { cachees.add(v); ecrit('cachees', [...cachees]); avis(t('masquee')); },
   corriger: v => { const q = banque.parId.get(v); feuille({ type: 'edit', id: v, titre: t('corriger'), d: { qf: q.qf, qe: q.qe, af: q.af, ae: q.ae } }); },
@@ -371,22 +434,17 @@ document.addEventListener('submit', e => { e.preventDefault(); const f = e.targe
     if (a.mien) { const [x, n] = a.mien; const avant = miens[x].qs[n]; miens[x].qs[n] = d; if (!sauveMiens()) { miens[x].qs[n] = avant; sauveMiens(); return; } }
     else { const q = { qf: d.qf, af: d.af, qe: d.qe || d.qf, ae: d.ae || d.af }; if (a.id.startsWith('moi')) { const [m, n] = a.id.split('_'), mm = miens.find(x => x.id === m); Object.assign(mm.qs[n], q); sauveMiens(); } else { modifs[a.id] = q; ecrit('modifs', modifs); chargerBanque(); } avis(t('corrigee')); }
     feuille(null); rendre(true); } });
-// Coup d'œil : la réponse reste visible tant qu'on tient le bouton
-const peek = on => { const p = $('.peek'); if (p) p.hidden = !on; };
-document.addEventListener('pointerdown', e => { if (e.target.closest('[data-peek]')) { e.preventDefault(); peek(true); } }); for (const x of ['pointerup', 'pointercancel', 'blur']) window.addEventListener(x, () => peek(false));
-document.addEventListener('contextmenu', e => { if (e.target.closest('[data-peek]')) e.preventDefault(); });
 document.addEventListener('keydown', e => {
   if (e.key === 'Escape' && !$('#feuille').hidden) return feuille(null);
   if (/^(INPUT|TEXTAREA)$/.test(e.target.tagName) || e.ctrlKey || e.metaKey || e.altKey || !$('#feuille').hidden) return;
-  if ((e.key === ' ' || e.key === 'Enter') && e.target.matches?.('[data-peek]')) { e.preventDefault(); return peek(true); }
   const k = e.key.toUpperCase();
   if (ecran === 'partie' && G?.q) { const Q = G.q;
     if (Q.etape === 'buzz') { const i = TOUCHES.indexOf(k) >= 0 ? TOUCHES.indexOf(k) : /^[1-6]$/.test(k) ? +k - 1 : -1; if (i >= 0) { e.preventDefault(); return buzzer(i); } }
     if (Q.etape === 'repond' && Q.ch) { const i = 'ABCD'.indexOf(k); if (i >= 0 && k && !Q.elimines.includes(i)) return A.repondre(i); }
+    if (Q.etape === 'repond' && !Q.ch && !Q.vu && e.key === 'Enter' && e.target === document.body) return A.voirRep();
     if (Q.etape === 'fin' && e.key === 'Enter' && e.target === document.body) return fermerQuestion(); }
   if (ecran === 'solo' && S && !S.fini && S.ch) { const i = /^[1-4]$/.test(k) ? +k - 1 : 'ABCD'.indexOf(k); if (k && i >= 0 && S.rep == null) return repondreSolo(i); if (e.key === 'Enter' && S.rep != null && S.mode !== 'chrono' && e.target === document.body) A.suivante(); }
 });
-document.addEventListener('keyup', () => peek(false));
 // Clavier du téléphone : la hauteur utile suit le clavier et le champ actif reste visible
 const vv = window.visualViewport;
 const taille = () => { const r = document.documentElement.style; r.setProperty('--vh', (vv ? vv.height : innerHeight) + 'px'); r.setProperty('--vt', (vv ? vv.offsetTop : 0) + 'px'); };
