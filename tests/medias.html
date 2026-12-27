@@ -11,6 +11,7 @@ for(const u of (p.get('av')||'').split('|').filter(Boolean)){const n=k++;reste++
 const ids=(p.get('yt')||'').split(',').filter(Boolean);
 if(ids.length){reste+=ids.length;window.onYouTubeIframeAPIReady=()=>{ids.forEach((id,x)=>{const n=k+x,d=document.createElement('div');document.getElementById('y').append(d);let ok=0;const f=t=>{if(!ok){ok=1;dit(n,`${id} ${t}`);fini()}};
 const j=new YT.Player(d,{host:'https://www.youtube-nocookie.com',videoId:id,playerVars:{playsinline:1},events:{onReady:()=>{const v=j.getVideoData();setTimeout(()=>f(`PRET ${j.getDuration()}s | ${v.title}`),p.get('joue')?0:2500);if(p.get('joue')){j.mute();j.playVideo()}},onStateChange:e=>{if(e.data===1){const v=j.getVideoData();dit(n,`${id} JOUE ${j.getDuration()}s | ${v.author} | ${v.title}`)}},onError:e=>{if(ok)return;ok=1;dit(n,`${id} ERREUR ${e.data}`);fini()}}});setTimeout(()=>f('SANS REPONSE'),15000)})};
+const noms={};ids.forEach(id=>fetch('https://www.youtube.com/oembed?format=json&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D'+id).then(x=>x.json()).then(d=>{noms[id]=d.author_name}).catch(()=>{noms[id]='?'}));setInterval(()=>{out.forEach((t,i)=>{const id=(t||'').slice(0,11);if(noms[id]&&!t.includes(' @ '))dit(i,t+' @ '+noms[id])})},500);
 const s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';document.head.append(s)}
 if(!reste)document.getElementById('e').textContent='RIEN';
 </script></html>
