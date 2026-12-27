@@ -37,11 +37,11 @@
 3|M|roc|Quel nom d'insecte le bassiste de ce groupe porte-t-il comme surnom?|What insect name is this band's bassist known by?|Flea (la puce)|Flea|yt:GLvohMXgcBo@15|Moustique=Mosquito;Criquet=Cricket;Papillon=Butterfly
 3|M|roc|Cette chanson de 2004 se trouve sur quel opéra rock?|This 2004 song is on which rock opera album?|American Idiot|American Idiot|yt:Soa3gO7tL-c@10|The Wall;Tommy;Dookie
 3|H|roc|Quel guitariste a composé et joué le solo de cette chanson de 1971?|Which guitarist wrote and played the solo in this 1971 song?|Jimmy Page|Jimmy Page|yt:QkF3oxziUI4@354|Eric Clapton;Jeff Beck;Ritchie Blackmore
-3|W|roc|Quelle chanteuse du groupe a écrit ce succès de 1977?|Which singer in the band wrote this 1977 hit?|Stevie Nicks|Stevie Nicks|yt:mrZRURcb1cM@10|Christine McVie;Pat Benatar;Linda Ronstadt
+3|N|pop|Cinq personnes sur une seule guitare : de quel pays vient ce groupe?|Five people on one guitar: which country is this band from?|le Canada|Canada|yt:d9NF2edxy-M@10|l'Australie=Australia;l'Irlande=Ireland;les États-Unis=the United States
 3|H|pop|Quel chanteur country a repris ce classique de 1988 en 2023?|Which country singer covered this 1988 classic in 2023?|Luke Combs|Luke Combs|yt:AIOAlaACuv4@10|Chris Stapleton;Morgan Wallen;Garth Brooks
 3|L|can|De quelle ville canadienne vient cette chanteuse?|Which Canadian city is this singer from?|Ottawa|Ottawa|yt:Jne9t8sHpUc@15|Toronto;Vancouver;Halifax
 3|M|pop|Cette chanson furieuse se trouve sur quel album de 1995?|This furious song is on which 1995 album?|Jagged Little Pill|Jagged Little Pill|yt:NPcyTyilmYY@10|Tapestry;Tragic Kingdom;Surfacing
-3|L|pop|De quelle ville du Minnesota venait ce musicien?|Which Minnesota city was this musician from?|Minneapolis|Minneapolis|yt:TvnYmWpD_T8@20|Saint Paul;Duluth;Rochester
+3|L|pop|De quelle ville du Minnesota venait ce musicien?|Which Minnesota city was this musician from?|Minneapolis|Minneapolis|yt:UG3VcCAlUgE@20|Saint Paul;Duluth;Rochester
 3|H|roc|Comment s'appelle le chanteur de ce groupe anglais?|What is the name of this English band's singer?|Thom Yorke|Thom Yorke|yt:XFkzRNyygfk@15|Chris Martin;Damon Albarn;Jarvis Cocker
 3|L|roc|Dans quelle ville coupée par un mur cette chanson a-t-elle été enregistrée en 1977?|This song was recorded in 1977 in which city divided by a wall?|Berlin|Berlin|yt:lXgkuM2NhYI@10|Vienne=Vienna;Munich;Prague
 3|W|lit|Quelle romancière anglaise a écrit le livre qui a inspiré cette chanson?|Which English novelist wrote the book that inspired this song?|Emily Brontë|Emily Brontë|yt:-1pMMIe4hb4@10|Jane Austen;Charlotte Brontë;Mary Shelley
