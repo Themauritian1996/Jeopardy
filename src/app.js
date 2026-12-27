@@ -101,11 +101,21 @@ function jouerMedia() {
   } else {
     if (navigator.onLine === false) return panneMedia();
     e.innerHTML = `<iframe class="video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" title="${t('regarder')}" src="https://www.youtube-nocookie.com/embed/${q.x}?autoplay=1&playsinline=1&rel=0&start=${q.t}&hl=${reg.lang}&enablejsapi=1&origin=${encodeURIComponent(location.origin)}"></iframe>`;
-    lecteur = $('iframe', e); lecteur.addEventListener('load', () => lecteur?.contentWindow.postMessage('{"event":"listening","id":1,"channel":"widget"}', '*'));
+    lecteur = $('iframe', e); ecouteLecteur(lecteur);
+    if (ecran === 'solo' ? S.rep == null && !S.montre : ['buzz', 'repond'].includes(G?.q?.etape)) e.insertAdjacentHTML('beforeend', btn('changerQ', t('jouePas'), 'lien'));
   }
   demarrerApresLecture();
 }
-window.addEventListener('message', e => { if (!lecteur || e.source !== lecteur.contentWindow || !/^https:\/\/www\.youtube(-nocookie)?\.com$/.test(e.origin)) return; try { const d = JSON.parse(e.data); if (d.event === 'onError') panneMedia(); } catch {} });
+// Le lecteur ne signale ses erreurs qu'à qui s'est présenté : on se présente jusqu'à ce qu'il réponde.
+function ecouteLecteur(f) {
+  let n = 0; const dit = o => { try { f.contentWindow.postMessage(JSON.stringify({ id: 1, channel: 'widget', ...o }), '*'); } catch {} };
+  const id = setInterval(() => { if (lecteur !== f || !f.isConnected || f.repond || ++n > 60) return clearInterval(id); dit({ event: 'listening' }); dit({ event: 'command', func: 'addEventListener', args: ['onError'] }); }, 250);
+}
+window.addEventListener('message', e => {
+  if (!lecteur || e.source !== lecteur.contentWindow || !/^https:\/\/www\.youtube(-nocookie)?\.com$/.test(e.origin)) return;
+  try { const d = JSON.parse(e.data); if (d.event === 'onReady' || d.event === 'initialDelivery') { lecteur.contentWindow.postMessage('{"event":"command","func":"addEventListener","args":["onError"],"id":1,"channel":"widget"}', '*'); lecteur.repond = true; }
+    if (d.event === 'onError' || d.info?.videoData?.errorCode) panneMedia(); } catch {}
+});
 document.addEventListener('error', e => { const i = e.target; if (!i.matches?.('[data-photo]')) return; if (i.dataset.photo) return panneMedia(); i.dataset.photo = '1'; setTimeout(() => { if (i.isConnected) i.src += (i.src.includes('?') ? '&' : '?') + 'r=1'; }, 1200); }, true);
 function arreterMedia() { if (audio) { audio.pause(); audio = null; } if (lecteur) { lecteur.remove(); lecteur = null; } }
 // Le chrono d'un extrait ne part qu'au moment où on le fait jouer
