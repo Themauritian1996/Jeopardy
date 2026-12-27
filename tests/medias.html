@@ -3,12 +3,14 @@
 <h1>Vérification des médias</h1><p id="e">en cours</p><pre id="r"></pre><div id="g"></div><div id="y"></div>
 <script>
 // Outil de contrôle : ?yt=ID,ID  ?img=Fichier|Fichier  ?av=url|url  (rien n'est envoyé nulle part)
-(async()=>{const p=new URLSearchParams(location.search);const bq=p.get('banque');let bl=[];if(bq){const [a,z]=(p.get('l')||'0-999').split('-').map(Number);bl=(await (await fetch('../banque/'+bq+'.txt',{cache:'no-store'})).text()).trim().split('\n').slice(a,z).map(x=>x.split('|'));const pr=c=>bl.map(x=>x[7]).filter(x=>x&&x.startsWith(c)).map(x=>x.slice(c.length));p.set('img',pr('img:').join('|'));p.set('credits',p.get('img'));p.set('yt',pr('yt:').map(x=>x.slice(0,11)).join(','))}
+(async()=>{const p=new URLSearchParams(location.search);const bq=p.get('banque');let bl=[];if(bq){const [a,z]=(p.get('l')||'0-999').split('-').map(Number);bl=(await (await fetch('../banque/'+bq+'.txt',{cache:'no-store'})).text()).trim().split('\n').slice(a,z).map(x=>x.split('|'));const pr=c=>bl.map(x=>x[7]).filter(x=>x&&x.startsWith(c)).map(x=>x.slice(c.length));p.set('img',pr('img:').join('|'));if(p.get('cr'))p.set('credits',p.get('img'));p.set('yt',pr('yt:').map(x=>x.slice(0,11)).join(','))}
 const rep=f=>{const x=bl.find(x=>x[7]==='img:'+f);return x?x[5]:f}
 const r=document.getElementById('r'),g=document.getElementById('g'),out=[];let reste=0;
 const dit=(k,t)=>{out[k]=t;r.textContent=out.filter(Boolean).join('\n')},fini=()=>{if(--reste<=0){document.getElementById('e').textContent='TERMINE';if(!p.get('garde'))document.getElementById('y').remove()}};
 let k=0;
-for(const f of (p.get('img')||'').split('|').filter(Boolean)){const n=k++;reste++;const o=document.createElement('figure'),i=new Image();i.referrerPolicy='no-referrer';i.src='https://commons.wikimedia.org/wiki/Special:FilePath/'+encodeURIComponent(f)+'?width=500';i.onload=()=>{dit(n,`${n} OK ${i.naturalWidth}x${i.naturalHeight} ${f}`);fini()};i.onerror=()=>{dit(n,`${n} ERREUR ${f}`);fini()};o.append(i,n+' '+rep(f));g.append(o)}
+const im=(p.get('img')||'').split('|').filter(Boolean),k0=k;k+=im.length;reste+=im.length;const larg=+(p.get('larg')||500);
+(async()=>{for(let j=0;j<im.length;j++){const f=im[j],n=k0+j,o=document.createElement('figure'),i=new Image();o.append(i,n+' '+rep(f));g.append(o);let ok=false;for(let e=0;e<3&&!ok;e++){ok=await new Promise(z=>{i.onload=()=>z(true);i.onerror=()=>z(false);i.src='https://commons.wikimedia.org/wiki/Special:FilePath/'+encodeURIComponent(f)+'?width='+larg+(e?'&r='+e:'')});if(!ok)await new Promise(z=>setTimeout(z,1500))}
+dit(n,ok?(p.get('banque')?'':`${n} OK ${i.naturalWidth}x${i.naturalHeight} ${f}`):`${n} ERREUR ${f}`);fini()}})();
 for(const u of (p.get('av')||'').split('|').filter(Boolean)){const n=k++;reste++;const v=document.createElement(/\.(webm|ogv|mp4)$/.test(u)?'video':'audio');v.preload='metadata';v.src=u;v.controls=true;v.onloadedmetadata=()=>{dit(n,`${n} OK ${v.duration.toFixed(1)}s ${u}`);fini()};v.onerror=()=>{dit(n,`${n} ERREUR ${v.error&&v.error.code} ${u}`);fini()};g.append(v)}
 const ids=(p.get('yt')||'').split(',').filter(Boolean);
 if(ids.length){reste+=ids.length;window.onYouTubeIframeAPIReady=()=>{ids.forEach((id,x)=>{const n=k+x,d=document.createElement('div');document.getElementById('y').append(d);let ok=0;const f=t=>{if(!ok){ok=1;dit(n,`${id} ${t}`);fini()}};
