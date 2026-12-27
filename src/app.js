@@ -88,7 +88,7 @@ function vMedia(q) {
 }
 function panneMedia() { // jamais de cul-de-sac : on peut changer de question ou répondre quand même
   const e = $('.media'); if (!e || e.classList.contains('panne')) return; audio?.pause(); audio = lecteur = null; e.classList.add('panne');
-  e.innerHTML = `<p>${t(navigator.onLine === false ? 'horsLigne' : 'panne')}</p>${(ecran === 'solo' ? S.rep == null && !S.montre : ['buzz', 'repond'].includes(G?.q?.etape)) ? btn('changerQ', '↻ ' + t('autreQ'), 'doux petit') : ''}`;
+  e.innerHTML = `<p>${t(navigator.onLine === false ? 'horsLigne' : 'panne')}</p>${btn('reMedia', t('reessayer'), 'doux petit')}${(ecran === 'solo' ? S.rep == null && !S.montre : ['buzz', 'repond'].includes(G?.q?.etape)) ? btn('changerQ', '↻ ' + t('autreQ'), 'doux petit') : ''}`;
 }
 function jouerMedia() {
   const q = enCours(), e = $('#media'); if (!q || !e) return; try { speechSynthesis.cancel(); } catch {}
@@ -391,7 +391,7 @@ const A = {
   personne: () => { arreterChrono(); taire(); G.q.etape = 'fin'; son('fin'); sauve(); rendre(true); }, fermerQ: fermerQuestion,
   repondre: v => { v = +v; if (ecran === 'solo') return repondreSolo(v); if (G.phase === 'finale') { const F = G.f; arreterChrono(); const ok = F.ch[v].ok; F.res = [ok ? 1 : 0]; F.elim = ok ? [] : [v]; F.etape = 'juger'; son(ok ? 'juste' : 'faux'); sauve(); return rendre(true); } juger(G.q.ch[v].ok, G.q.ch[v].ok ? null : v); },
   voirRep: () => { const Q = G?.q; if (!Q || Q.etape !== 'repond' || Q.ch || Q.vu) return; arreterChrono(); $('#chrono')?.remove(); Q.vu = true; sauve(); const b = $('[data-a=voirRep]'); b.insertAdjacentHTML('beforebegin', laReponse(banque.parId.get(Q.id))); b.remove(); $('.reponse').scrollIntoView({ block: 'nearest', behavior: 'smooth' }); }, // sans tout redessiner : la musique continue
-  jouerMedia,
+  jouerMedia, reMedia: () => { const q = enCours(), e = $('.media'); if (!q || !e) return; e.outerHTML = vMedia(q); if (attendLecture(q)) jouerMedia(); },
   changerQ: () => { // remplace la question par une question écrite du même sujet et du même niveau, sans pénalité
     arreterChrono(); const q = enCours();
     if (ecran === 'solo') { cachesPanne.add(q.id); suivanteSolo(); return rendre(true); }
