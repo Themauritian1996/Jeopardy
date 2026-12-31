@@ -76,3 +76,28 @@
 F|V|Cette capitale européenne est la seule au monde dont le territoire touche à deux pays étrangers à la fois : l'Autriche et la Hongrie.|This European capital is the only one in the world whose city limits touch two foreign countries at once: Austria and Hungary.|Bratislava|Bratislava
 F|V|Un seul fleuve sépare deux capitales qui se font face en Afrique centrale. L'une est Kinshasa; l'autre porte le nom d'un explorateur français.|Two capitals face each other across a river in Central Africa. One is Kinshasa; the other is named after a French explorer.|Brazzaville|Brazzaville
 F|V|Parce que cette mégapole de l'île de Java s'enfonce dans le sol, son pays a lancé la construction d'une nouvelle capitale à Bornéo.|Because this megacity on Java is sinking, its country began building a brand-new capital on the island of Borneo.|Jakarta|Jakarta
+1|V|Dans quelle ville se trouve le quartier de Shibuya ?|Which city is home to the district of Shibuya?|Tokyo|Tokyo
+2|V|Dans quelle ville se trouve le quartier de Brooklyn ?|Which city is home to the district of Brooklyn?|New York|New York
+3|V|Dans quelle ville se trouve le quartier de Trastevere ?|Which city is home to the district of Trastevere?|Rome|Rome
+4|V|Dans quelle ville se trouve le quartier de Kreuzberg ?|Which city is home to the district of Kreuzberg?|Berlin|Berlin
+5|V|Dans quelle ville se trouve le quartier d’Alfama ?|Which city is home to the district of Alfama?|Lisbonne|Lisbon
+1|V|Dans quelle ville atterris-tu si ton billet indique Heathrow ?|Which city is your destination if your ticket says Heathrow?|Londres|London
+2|V|Dans quelle ville atterris-tu si ton billet indique Orly ?|Which city is your destination if your ticket says Orly?|Paris|Paris
+3|V|Dans quelle ville atterris-tu si ton billet indique Schiphol ?|Which city is your destination if your ticket says Schiphol?|Amsterdam|Amsterdam
+4|V|Dans quelle ville atterris-tu si ton billet indique Barajas ?|Which city is your destination if your ticket says Barajas?|Madrid|Madrid
+5|V|Dans quelle ville atterris-tu si ton billet indique Ezeiza ?|Which city is your destination if your ticket says Ezeiza?|Buenos Aires|Buenos Aires
+1|V|Quelle ville canadienne abrite le Stade olympique ?|Which Canadian city is home to the Olympic Stadium?|Montréal|Montreal
+2|V|Quelle ville canadienne abrite la patinoire des Oilers ?|Which Canadian city is home to the Oilers’ home rink?|Edmonton|Edmonton
+3|V|Quelle ville canadienne abrite le parc Stanley ?|Which Canadian city is home to Stanley Park?|Vancouver|Vancouver
+4|V|Quelle ville canadienne abrite la tour de la Paix ?|Which Canadian city is home to the Peace Tower?|Ottawa|Ottawa
+5|V|Quelle ville canadienne abrite le Musée canadien pour les droits de la personne ?|Which Canadian city is home to the Canadian Museum for Human Rights?|Winnipeg|Winnipeg
+1|V|Quelle capitale européenne se trouve en Irlande ?|Which European capital is in Ireland?|Dublin|Dublin
+2|V|Quelle capitale européenne se trouve en Finlande ?|Which European capital is in Finland?|Helsinki|Helsinki
+3|V|Quelle capitale européenne se trouve en Croatie ?|Which European capital is in Croatia?|Zagreb|Zagreb
+4|V|Quelle capitale européenne se trouve en Lettonie ?|Which European capital is in Latvia?|Riga|Riga
+5|V|Quelle capitale européenne se trouve en Moldavie ?|Which European capital is in Moldova?|Chișinău|Chișinău
+1|V|Quelle ville associes-tu à ces deux indices géographiques, Floride et parcs Disney près de Kissimmee ?|Which city matches both geographic clues, Florida and Disney parks near Kissimmee?|Orlando|Orlando
+2|V|Quelle ville associes-tu à ces deux indices géographiques, Australie et fleuve Yarra ?|Which city matches both geographic clues, Australia and the Yarra River?|Melbourne|Melbourne
+3|V|Quelle ville associes-tu à ces deux indices géographiques, Italie et fleuve Arno, berceau de la Renaissance ?|Which city matches both geographic clues, Italy and the Arno, birthplace of the Renaissance?|Florence|Florence
+4|V|Quelle ville associes-tu à ces deux indices géographiques, Égypte et bibliothèque antique ?|Which city matches both geographic clues, Egypt and an ancient library?|Alexandrie|Alexandria
+5|V|Quelle ville associes-tu à ces deux indices géographiques, Mali et mosquée de Sankoré ?|Which city matches both geographic clues, Mali and the Sankore Mosque?|Tombouctou|Timbuktu

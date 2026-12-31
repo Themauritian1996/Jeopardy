@@ -76,3 +76,28 @@
 F|H|Le règlement interdit de gagner le Goncourt deux fois, mais ce Français y est parvenu en se cachant derrière le nom d'Émile Ajar.|The rules forbid winning the Prix Goncourt twice, but this Frenchman managed it by hiding behind the name Émile Ajar.|Romain Gary|Romain Gary
 F|W|Été 1816, au bord du lac Léman : il pleut sans arrêt, Lord Byron lance un concours d'histoires de peur, et elle invente un savant.|Summer 1816, on Lake Geneva: it won't stop raining, Lord Byron proposes a ghost-story contest, and she dreams up a scientist.|Mary Shelley|Mary Shelley
 F|O|Ce roman de Ray Bradbury porte un titre qui correspond à la température où le papier s'enflammerait, selon son auteur.|This Ray Bradbury novel takes its title from the temperature at which paper supposedly catches fire, according to its author.|Fahrenheit 451|Fahrenheit 451
+1|H|Qui a écrit le roman « Les Misérables » ?|Who wrote the novel “Les Misérables”?|Victor Hugo|Victor Hugo
+2|H|Qui a écrit le roman « Orgueil et Préjugés » ?|Who wrote the novel “Pride and Prejudice”?|Jane Austen|Jane Austen
+3|H|Qui a écrit le roman « Cent ans de solitude » ?|Who wrote the novel “One Hundred Years of Solitude”?|Gabriel García Márquez|Gabriel García Márquez
+4|H|Qui a écrit le roman « Le Nom de la rose » ?|Who wrote the novel “The Name of the Rose”?|Umberto Eco|Umberto Eco
+5|H|Qui a écrit le roman « La Peste » ?|Who wrote the novel “The Plague”?|Albert Camus|Albert Camus
+1|O|Dans quel roman fait-on connaissance avec Dorothy Gale au pays des Munchkins ?|Which novel introduces Dorothy Gale in Munchkin Country?|Le Magicien d’Oz|The Wonderful Wizard of Oz
+2|O|Dans quel roman fait-on connaissance avec Winston Smith ?|Which novel introduces Winston Smith?|1984|1984
+3|O|Dans quel roman fait-on connaissance avec le capitaine Achab ?|Which novel introduces Captain Ahab?|Moby Dick|Moby Dick
+4|O|Dans quel roman fait-on connaissance avec Raskolnikov ?|Which novel introduces Raskolnikov?|Crime et Châtiment|Crime and Punishment
+5|O|Dans quel roman fait-on connaissance avec Humbert Humbert ?|Which novel introduces Humbert Humbert?|Lolita|Lolita
+1|H|Quel écrivain a créé le détective Sherlock Holmes ?|Which writer created detective Sherlock Holmes?|Arthur Conan Doyle|Arthur Conan Doyle
+2|H|Quel écrivain a créé le détective Hercule Poirot ?|Which writer created detective Hercule Poirot?|Agatha Christie|Agatha Christie
+3|H|Quel écrivain a créé le détective Jules Maigret ?|Which writer created detective Jules Maigret?|Georges Simenon|Georges Simenon
+4|H|Quel écrivain a créé le détective Philip Marlowe ?|Which writer created detective Philip Marlowe?|Raymond Chandler|Raymond Chandler
+5|H|Quel écrivain a créé le détective Kurt Wallander ?|Which writer created detective Kurt Wallander?|Henning Mankell|Henning Mankell
+1|M|Dans quelle langue a été écrit « Le Petit Prince » à l’origine ?|What was the original language of “The Little Prince”?|français|French
+2|M|Dans quelle langue a été écrit « Don Quichotte » à l’origine ?|What was the original language of “Don Quixote”?|espagnol|Spanish
+3|M|Dans quelle langue a été écrit « Guerre et Paix, langue principale » à l’origine ?|What was the original language of “War and Peace, main language”?|russe|Russian
+4|M|Dans quelle langue a été écrit « La Métamorphose de Kafka » à l’origine ?|What was the original language of “Kafka’s Metamorphosis”?|allemand|German
+5|M|Dans quelle langue a été écrit « Le Dit du Genji » à l’origine ?|What was the original language of “The Tale of Genji”?|japonais|Japanese
+1|H|À qui doit-on la pièce « Cyrano de Bergerac » ?|Who wrote the play “Cyrano de Bergerac”?|Edmond Rostand|Edmond Rostand
+2|H|À qui doit-on la pièce « Le Mariage de Figaro, pièce française » ?|Who wrote the play “The Marriage of Figaro, French play”?|Beaumarchais|Beaumarchais
+3|H|À qui doit-on la pièce « En attendant Godot » ?|Who wrote the play “Waiting for Godot”?|Samuel Beckett|Samuel Beckett
+4|H|À qui doit-on la pièce « Un tramway nommé Désir » ?|Who wrote the play “A Streetcar Named Desire”?|Tennessee Williams|Tennessee Williams
+5|H|À qui doit-on la pièce « Une maison de poupée » ?|Who wrote the play “A Doll’s House”?|Henrik Ibsen|Henrik Ibsen

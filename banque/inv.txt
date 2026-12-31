@@ -76,3 +76,28 @@
 F|M|Conçue par l'ingénieur Nils Bohlin en 1959, cette invention sauve des vies parce que Volvo a laissé tous ses concurrents l'utiliser.|Developed by Nils Bohlin in 1959, this invention has saved countless lives because Volvo let all its competitors use it.|la ceinture de sécurité à trois points|the three-point seat belt
 F|M|En 1957, deux inventeurs ont voulu créer un revêtement mural en relief; leur échec amuse depuis tous ceux qui déballent un colis.|In 1957, two inventors tried to create textured wallpaper; their failure has delighted people unwrapping packages ever since.|le papier bulle|bubble wrap
 F|H|Il est le seul à avoir reçu deux prix Nobel sans les partager : celui de chimie en 1954, puis celui de la paix.|He is the only person to win two Nobel Prizes without sharing either: Chemistry in 1954, then Peace.|Linus Pauling|Linus Pauling
+1|H|À qui doit-on la découverte de la pénicilline ?|Who discovered penicillin?|Alexander Fleming|Alexander Fleming
+2|H|À qui doit-on la découverte de la radioactivité naturelle de l’uranium ?|Who discovered natural uranium radioactivity?|Henri Becquerel|Henri Becquerel
+3|H|À qui doit-on la découverte des rayons X ?|Who discovered X-rays?|Wilhelm Röntgen|Wilhelm Röntgen
+4|H|À qui doit-on la découverte de la particule appelée électron ?|Who discovered the electron?|J. J. Thomson|J. J. Thomson
+5|H|Qui a découvert le positron en 1932 en observant des rayons cosmiques ?|Who discovered the positron in 1932 while studying cosmic rays?|Carl Anderson|Carl Anderson
+1|N|Dans quel pays actuel a eu lieu le vol des frères Wright à Kitty Hawk ?|In which modern country did this happen, the Wright brothers’ flight near Kitty Hawk?|États-Unis|United States
+2|N|Dans quel pays actuel a eu lieu le premier vol humain en montgolfière à Paris ?|In which modern country did this happen, the first manned hot-air balloon flight in Paris?|France|France
+3|N|Dans quel pays actuel a eu lieu la naissance du Web au CERN près de Genève ?|In which modern country did this happen, the birth of the Web at CERN near Geneva?|Suisse|Switzerland
+4|N|Dans quel pays actuel a eu lieu la découverte des rayons X à Wurtzbourg ?|In which modern country did this happen, the discovery of X-rays in Würzburg?|Allemagne|Germany
+5|N|Dans quelle nation du Royaume-Uni a eu lieu le clonage de Dolly près d’Édimbourg ?|In which modern country did this happen, the cloning of Dolly near Edinburgh?|Écosse|Scotland
+1|M|Quelle invention associe-t-on à Rudolf Diesel ?|Which invention is associated with Rudolf Diesel?|moteur à allumage par compression|compression ignition engine
+2|M|Quelle invention associe-t-on à George de Mestral ?|Which invention is associated with George de Mestral?|Velcro|Velcro
+3|M|Quelle invention associe-t-on à Alessandro Volta ?|Which invention is associated with Alessandro Volta?|pile électrique|electric battery
+4|M|Quelle invention associe-t-on à James Naismith ?|Which invention is associated with James Naismith?|basketball|basketball
+5|M|Quelle invention associe-t-on à Josephine Cochrane ?|Which invention is associated with Josephine Cochrane?|lave-vaisselle|dishwasher
+1|H|Quelle personne associe-t-on à cette innovation, le vaccin antirabique administré à Joseph Meister ?|Who is associated with this innovation, the study of rabies vaccination in France?|Louis Pasteur|Louis Pasteur
+2|H|Quelle personne associe-t-on à cette innovation, le paratonnerre ?|Who is associated with this innovation, the lightning rod?|Benjamin Franklin|Benjamin Franklin
+3|H|Quelle personne associe-t-on à cette innovation, le World Wide Web ?|Who is associated with this innovation, the World Wide Web?|Tim Berners-Lee|Tim Berners-Lee
+4|H|Quelle personne associe-t-on à cette innovation, la machine analytique du XIXe siècle ?|Who is associated with this innovation, the nineteenth-century Analytical Engine?|Charles Babbage|Charles Babbage
+5|H|Quelle personne associe-t-on à cette innovation, l’alphabet tactile à six points ?|Who is associated with this innovation, the six-dot tactile alphabet?|Louis Braille|Louis Braille
+1|D|En quelle année a eu lieu la présentation du premier iPhone ?|In which year did this happen, the first iPhone unveiling?|2007|2007
+2|D|En quelle année a eu lieu le lancement de Wikipédia ?|In which year did this happen, the launch of Wikipedia?|2001|2001
+3|D|En quelle année a eu lieu le premier vol motorisé des frères Wright ?|In which year did this happen, the Wright brothers’ first powered flight?|1903|1903
+4|D|En quelle année a eu lieu le dépôt du brevet américain du téléphone par Bell ?|In which year did this happen, Bell's US telephone patent filing?|1876|1876
+5|D|En quelle année a eu lieu la première projection publique payante des Lumière à Paris ?|In which year did this happen, the Lumières’ first paid public Paris screening?|1895|1895

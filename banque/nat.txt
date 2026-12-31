@@ -76,3 +76,28 @@
 F|L|Mesuré depuis sa base au fond de l'océan, ce volcan hawaïen dépasse l'Everest. Des télescopes géants occupent son sommet.|Measured from its base on the ocean floor, this Hawaiian volcano is taller than Everest. Giant telescopes sit on its summit.|le Mauna Kea|Mauna Kea
 F|L|L'éruption de ce volcan indonésien en 1815 a provoqué en 1816 une « année sans été », pendant laquelle Mary Shelley imagina Frankenstein.|This Indonesian volcano's 1815 eruption caused the 1816 "Year Without a Summer," during which Mary Shelley dreamed up Frankenstein.|le Tambora|Mount Tambora
 F|L|Partagé entre l'Ouganda, le Kenya et la Tanzanie, le plus grand lac d'Afrique porte le nom d'une reine qui ne l'a jamais vu.|Shared by Uganda, Kenya and Tanzania, Africa's largest body of fresh water is named after a queen who never saw it.|le lac Victoria|Lake Victoria
+1|N|Dans quel pays peut-on admirer le mont Blanc depuis Chamonix ?|In which country can you see Mont Blanc from Chamonix?|France|France
+2|N|Dans quel pays peut-on admirer le lac Louise ?|In which country can you see Lake Louise?|Canada|Canada
+3|N|Dans quel pays peut-on admirer le désert d’Atacama autour de San Pedro ?|In which country can you see the Atacama around San Pedro?|Chili|Chile
+4|N|Dans quel pays peut-on admirer le fjord de Geiranger ?|In which country can you see Geirangerfjord?|Norvège|Norway
+5|N|Dans quel pays peut-on admirer les collines de chocolat de Bohol ?|In which country can you see the Chocolate Hills of Bohol?|Philippines|Philippines
+1|L|Quel fleuve traverse la ville de Londres ?|Which river flows through London?|Tamise|Thames
+2|L|Quel fleuve traverse la ville de Budapest ?|Which river flows through Budapest?|Danube|Danube
+3|L|Quel fleuve traverse la ville de Bagdad ?|Which river flows through Baghdad?|Tigre|Tigris
+4|L|Quel fleuve traverse la ville de Séoul ?|Which river flows through Seoul?|Han|Han
+5|L|Quel fleuve traverse la ville de Prague ?|Which river flows through Prague?|Vltava|Vltava
+1|L|À quelle chaîne de montagnes appartient le mont Everest ?|Which mountain range includes Mount Everest?|Himalaya|Himalayas
+2|L|À quelle chaîne de montagnes appartient le pic d’Aneto ?|Which mountain range includes Aneto?|Pyrénées|Pyrenees
+3|L|À quelle chaîne de montagnes appartient l’Aconcagua ?|Which mountain range includes Aconcagua?|Andes|Andes
+4|L|À quelle chaîne de montagnes appartient le mont Elbrouz ?|Which mountain range includes Mount Elbrus?|Caucase|Caucasus
+5|L|À quelle chaîne de montagnes appartient le mont Mitchell en Caroline du Nord ?|Which mountain range includes Mount Mitchell in North Carolina?|Appalaches|Appalachians
+1|L|Quel volcan domine le paysage près de Naples en Italie ?|Which volcano towers near Naples in Italy?|Vésuve|Vesuvius
+2|L|Quel volcan domine le paysage près de Catane en Sicile ?|Which volcano towers near Catania in Sicily?|Etna|Etna
+3|L|Quel volcan domine le paysage près du nord de la Martinique, près de Saint-Pierre ?|Which volcano towers near Saint-Pierre in northern Martinique?|montagne Pelée|Mount Pelée
+4|L|Quel volcan domine le paysage près de Seattle, sur les plaques de l’État de Washington ?|Which volcano towers near Seattle, on Washington licence plates?|Rainier|Rainier
+5|L|Quel volcan domine le paysage près de Moshi en Tanzanie ?|Which volcano towers near Moshi in Tanzania?|Kilimandjaro|Kilimanjaro
+1|L|Quelle étendue d’eau borde à la fois la Floride à Miami et le Portugal ?|Which body of water borders both Miami in Florida and Portugal?|Atlantique|Atlantic Ocean
+2|L|Quelle étendue d’eau borde à la fois Nice et Alger ?|Which body of water borders both Nice and Algiers?|Méditerranée|Mediterranean Sea
+3|L|Quelle étendue d’eau borde à la fois Duluth et Thunder Bay ?|Which body of water borders both Duluth and Thunder Bay?|lac Supérieur|Lake Superior
+4|L|Quelle étendue d’eau borde à la fois Bakou et le nord de l’Iran ?|Which body of water borders both Baku and northern Iran?|mer Caspienne|Caspian Sea
+5|L|Quelle étendue d’eau borde à la fois Odessa et la côte nord de la Turquie ?|Which body of water borders both Odesa and northern Turkey?|mer Noire|Black Sea

@@ -76,3 +76,28 @@
 F|N|Une princesse étrangère naquit à Ottawa en 1943. En remerciement, ce royaume envoie depuis des milliers de tulipes à la capitale.|A foreign princess was born in Ottawa in 1943. As a thank-you, this kingdom has been sending thousands of tulips ever since.|les Pays-Bas|Netherlands
 F|V|Un soldat canadien nomma son ourse d'après cette ville. Au zoo de Londres, elle charma un petit garçon appelé Christopher Robin.|A Canadian soldier named his pet bear after this city. At the London Zoo, she charmed a little boy named Christopher Robin.|Winnipeg|Winnipeg
 F|V|Le 11 septembre 2001, une quarantaine d'avions déroutés s'y posèrent. Cette petite ville de Terre-Neuve accueillit plus de 6 000 voyageurs, une histoire devenue comédie musicale.|On September 11, 2001, some forty rerouted planes landed here. This small Newfoundland town took in more than 6,000 people, a story later told in a musical.|Gander|Gander
+1|V|Quelle ville est la capitale de cette province ou de ce territoire, Ontario ?|What is the capital of Ontario?|Toronto|Toronto
+2|V|Quelle ville est la capitale de cette province ou de ce territoire, Alberta ?|What is the capital of Alberta?|Edmonton|Edmonton
+3|V|Quelle ville est la capitale de cette province ou de ce territoire, Saskatchewan ?|What is the capital of Saskatchewan?|Regina|Regina
+4|V|Quelle ville est la capitale de cette province ou de ce territoire, Nouveau-Brunswick ?|What is the capital of New Brunswick?|Fredericton|Fredericton
+5|V|Quelle ville est la capitale de cette province ou de ce territoire, Yukon ?|What is the capital of Yukon?|Whitehorse|Whitehorse
+1|V|Quelle ville canadienne dessert principalement l’aéroport portant le code YUL ?|Which Canadian city is primarily served by airport code YUL?|Montréal|Montreal
+2|V|Quelle ville canadienne dessert principalement l’aéroport portant le code YVR ?|Which Canadian city is primarily served by airport code YVR?|Vancouver|Vancouver
+3|V|Quelle ville canadienne dessert principalement l’aéroport portant le code YYC ?|Which Canadian city is primarily served by airport code YYC?|Calgary|Calgary
+4|V|Quelle ville canadienne dessert principalement l’aéroport portant le code YOW ?|Which Canadian city is primarily served by airport code YOW?|Ottawa|Ottawa
+5|V|Quelle ville canadienne dessert principalement l’aéroport portant le code YHZ ?|Which Canadian city is primarily served by airport code YHZ?|Halifax|Halifax
+1|L|Dans quelle province canadienne se trouve le parc national de Jasper ?|Which Canadian province contains Jasper National Park?|Alberta|Alberta
+2|L|Dans quelle province canadienne se trouve le parc national de la Mauricie ?|Which Canadian province contains La Mauricie National Park?|Québec|Quebec
+3|L|Dans quelle province canadienne se trouve le parc national du Gros-Morne ?|Which Canadian province contains Gros Morne National Park?|Terre-Neuve-et-Labrador|Newfoundland and Labrador
+4|L|Dans quelle province canadienne se trouve le parc national du Mont-Riding ?|Which Canadian province contains Riding Mountain National Park?|Manitoba|Manitoba
+5|L|Dans quelle province canadienne se trouve le parc national Kejimkujik ?|Which Canadian province contains Kejimkujik National Park?|Nouvelle-Écosse|Nova Scotia
+1|H|Qui était premier ministre du Canada en 2019 ?|Who was Canada’s prime minister in 2019?|Justin Trudeau|Justin Trudeau
+2|H|Qui était premier ministre du Canada en 2010 ?|Who was Canada’s prime minister in 2010?|Stephen Harper|Stephen Harper
+3|H|Qui était premier ministre du Canada en 1998 ?|Who was Canada’s prime minister in 1998?|Jean Chrétien|Jean Chrétien
+4|H|Qui était premier ministre du Canada en 1988 ?|Who was Canada’s prime minister in 1988?|Brian Mulroney|Brian Mulroney
+5|H|Qui était premier ministre du Canada en 1965 ?|Who was Canada’s prime minister in 1965?|Lester Pearson|Lester Pearson
+1|L|Dans quelle province canadienne se trouvent Kingston et Windsor ?|Which Canadian province contains both Kingston and Windsor?|Ontario|Ontario
+2|L|Dans quelle province canadienne se trouvent Kelowna et Kamloops ?|Which Canadian province contains both Kelowna and Kamloops?|Colombie-Britannique|British Columbia
+3|L|Dans quelle province canadienne se trouvent Moose Jaw et Saskatoon ?|Which Canadian province contains both Moose Jaw and Saskatoon?|Saskatchewan|Saskatchewan
+4|L|Dans quelle province canadienne se trouvent Moncton et Dieppe ?|Which Canadian province contains both Moncton and Dieppe?|Nouveau-Brunswick|New Brunswick
+5|L|Dans quelle province canadienne se trouvent Summerside et Charlottetown ?|Which Canadian province contains both Summerside and Charlottetown?|Île-du-Prince-Édouard|Prince Edward Island

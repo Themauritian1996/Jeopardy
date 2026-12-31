@@ -68,3 +68,33 @@
 5|N|pay|Quel pays d'Asie du Sud-Est, sans accès à la mer, a cette forme? Vientiane est sa capitale.|Which landlocked Southeast Asian country has this shape? Vientiane is its capital.|le Laos|Laos|carte:la
 5|N|pay|Quel pays d'Afrique, face à Madagascar, a cette forme de Y? Maputo est sa capitale.|Which Y-shaped African country faces Madagascar? Maputo is its capital.|le Mozambique|Mozambique|carte:mz
 5|N|pay|Quel petit pays d'Europe centrale a cette silhouette de poule? Ljubljana est sa capitale.|Which small Central European country has this chicken-shaped outline? Ljubljana is its capital.|la Slovénie|Slovenia|carte:si
+1|V|cap|Quelle est la capitale du pays illustré ici ?|What is the capital of the country shown here?|Tokyo|Tokyo|drap:jp
+2|V|cap|Quelle est la capitale du pays illustré ici ?|What is the capital of the country shown here?|Rome|Rome|drap:it
+3|V|cap|Quelle est la capitale du pays illustré ici ?|What is the capital of the country shown here?|Brasilia|Brasília|drap:br
+4|V|cap|Quelle est la capitale du pays illustré ici ?|What is the capital of the country shown here?|Stockholm|Stockholm|drap:se
+5|V|cap|Quelle est la capitale du pays illustré ici ?|What is the capital of the country shown here?|Ankara|Ankara|drap:tr
+1|V|cap|Quelle est la capitale du pays illustré ici ?|What is the capital of the country shown here?|Ottawa|Ottawa|carte:ca
+2|V|cap|Quelle est la capitale du pays illustré ici ?|What is the capital of the country shown here?|Paris|Paris|carte:fr
+3|V|cap|Quelle est la capitale du pays illustré ici ?|What is the capital of the country shown here?|Séoul|Seoul|drap:kr
+4|V|cap|Quelle est la capitale du pays illustré ici ?|What is the capital of the country shown here?|Copenhague|Copenhagen|drap:dk
+5|V|cap|Quelle est la capitale du pays illustré ici ?|What is the capital of the country shown here?|New Delhi|New Delhi|drap:in
+1|V|cap|Quelle est la capitale du pays illustré ici ?|What is the capital of the country shown here?|Londres|London|drap:gb
+2|V|cap|Quelle est la capitale du pays illustré ici ?|What is the capital of the country shown here?|Bruxelles|Brussels|drap:be
+3|V|cap|Quelle est la capitale du pays illustré ici ?|What is the capital of the country shown here?|Athènes|Athens|drap:gr
+4|V|cap|Quelle est la capitale du pays illustré ici ?|What is the capital of the country shown here?|Santiago|Santiago|carte:cl
+5|V|cap|Quelle est la capitale du pays illustré ici ?|What is the capital of the country shown here?|Reykjavik|Reykjavik|carte:is
+1|V|cap|Quelle est la capitale du pays illustré ici ?|What is the capital of the country shown here?|Washington|Washington|drap:us
+2|V|cap|Quelle est la capitale du pays illustré ici ?|What is the capital of the country shown here?|Dublin|Dublin|drap:ie
+3|V|cap|Quelle est la capitale du pays illustré ici ?|What is the capital of the country shown here?|La Havane|Havana|drap:cu
+4|V|cap|Quelle est la capitale du pays illustré ici ?|What is the capital of the country shown here?|Hanoï|Hanoi|drap:vn
+5|V|cap|Quelle est la capitale du pays illustré ici ?|What is the capital of the country shown here?|Wellington|Wellington|carte:nz
+1|V|cap|Quelle est la capitale du pays illustré ici ?|What is the capital of the country shown here?|Canberra|Canberra|carte:au
+2|V|cap|Quelle est la capitale du pays illustré ici ?|What is the capital of the country shown here?|Mexico|Mexico City|carte:mx
+3|V|cap|Quelle est la capitale du pays illustré ici ?|What is the capital of the country shown here?|Bogotá|Bogotá|drap:co
+4|V|cap|Quelle est la capitale du pays illustré ici ?|What is the capital of the country shown here?|Addis-Abeba|Addis Ababa|drap:et
+5|V|cap|Quelle est la capitale du pays illustré ici ?|What is the capital of the country shown here?|Nairobi|Nairobi|drap:ke
+1|V|cap|Quelle est la capitale du pays illustré ici ?|What is the capital of the country shown here?|Kingston|Kingston|drap:jm
+2|V|cap|Quelle est la capitale du pays illustré ici ?|What is the capital of the country shown here?|Oslo|Oslo|carte:no
+3|V|cap|Quelle est la capitale du pays illustré ici ?|What is the capital of the country shown here?|Lisbonne|Lisbon|carte:pt
+4|V|cap|Quelle est la capitale du pays illustré ici ?|What is the capital of the country shown here?|Zagreb|Zagreb|carte:hr
+5|V|cap|Quelle est la capitale du pays illustré ici ?|What is the capital of the country shown here?|Port-Louis|Port Louis|drap:mu

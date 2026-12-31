@@ -76,3 +76,28 @@
 F|M|Craignant la peste, Venise isolait les navires suspects pendant une période dont la durée a donné ce mot.|Fearing the plague, Venice kept suspicious ships isolated for a period whose length gave us this word.|la quarantaine|quarantine
 F|M|Les anciens Grecs trouvaient que ce petit os au bas de la colonne ressemblait au bec d'un oiseau, le coucou, d'où son nom.|The ancient Greeks thought this little bone at the base of the spine looked like a cuckoo's beak, hence its name.|le coccyx|the coccyx (tailbone)
 F|M|Parce qu'elle porte toute la tête, la première vertèbre du cou a reçu le nom de ce Titan condamné à soutenir le ciel.|Because it holds up the whole head, the first neck vertebra was named after this Titan condemned to hold up the sky.|Atlas|Atlas
+1|M|Quel os correspond à cette description, celui situé à l’avant du thorax où se rejoignent les clavicules via des articulations ?|Which bone matches this description, the flat chest bone articulating with both collarbones?|sternum|sternum
+2|M|Quel os correspond à cette description, celui du bras entre épaule et coude ?|Which bone matches this description, upper arm bone?|humérus|humerus
+3|M|Quel os correspond à cette description, celui de l’avant-bras du côté du pouce ?|Which bone matches this description, forearm bone on the thumb side?|radius|radius
+4|M|Quel os correspond à cette description, celui de la jambe du côté du petit orteil ?|Which bone matches this description, lateral lower leg bone?|fibula|fibula
+5|M|Quel os correspond à cette description, celui du carpe au fond de la tabatière anatomique ?|Which bone matches this description, carpal bone in the floor of the anatomical snuffbox?|scaphoïde|scaphoid
+1|M|Quelle spécialité médicale étudie principalement le cœur ?|Which medical specialty focuses on the heart?|cardiologie|cardiology
+2|M|Quelle spécialité médicale étudie principalement la peau ?|Which medical specialty focuses on the skin?|dermatologie|dermatology
+3|M|Quelle spécialité médicale étudie principalement les reins ?|Which medical specialty focuses on the kidneys?|néphrologie|nephrology
+4|M|Quelle spécialité médicale étudie principalement le système hormonal ?|Which medical specialty focuses on the hormonal system?|endocrinologie|endocrinology
+5|M|Quelle spécialité médicale étudie principalement la réadaptation fonctionnelle en médecine physique ?|Which medical specialty focuses on physical medicine and rehabilitation?|physiatrie|physiatry
+1|M|Quel est le nom courant de cette structure, la patella ?|What is the common name for the patella?|rotule|kneecap
+2|M|Quel est le nom courant de cette structure, la scapula ?|What is the common name for the scapula?|omoplate|shoulder blade
+3|M|Quel est le nom courant de cette structure, la mandibule ?|What is the common name for the mandible?|mâchoire inférieure|lower jaw
+4|M|Quel est le nom courant de cette structure, le calcanéus ?|What is the common name for the calcaneus?|os du talon|heel bone
+5|M|Quel est le nom courant de cette structure, le hallux ?|What is the common name for the hallux?|gros orteil|big toe
+1|M|Quel muscle ou groupe musculaire assure principalement l’extension du genou ?|Which muscle or muscle group is a prime mover for knee extension?|quadriceps|quadriceps
+2|M|Quel muscle ou groupe musculaire assure principalement un sourire en tirant les coins de la bouche vers le haut et l’extérieur ?|Which muscle or muscle group is a prime mover for pulling the corners of the mouth up and out?|grand zygomatique|zygomaticus major
+3|M|Quel muscle ou groupe musculaire assure principalement l’extension du coude ?|Which muscle or muscle group is a prime mover for elbow extension?|triceps brachial|triceps brachii
+4|M|Quel muscle ou groupe musculaire assure principalement la fermeture des paupières ?|Which muscle or muscle group is a prime mover for closing the eyelids?|orbiculaire de l’œil|orbicularis oculi
+5|M|Quel muscle ou groupe musculaire assure principalement la flexion de la hanche avec insertion au petit trochanter ?|Which muscle or muscle group is a prime mover for hip flexion with insertion on the lesser trochanter?|ilio-psoas|iliopsoas
+1|M|Quel sens ou quelle fonction explore-t-on avec une échelle de Snellen ?|What function is assessed with a Snellen chart?|acuité visuelle|visual acuity
+2|M|Quel sens ou quelle fonction explore-t-on avec un audiogramme ?|What function is assessed with an audiogram?|audition|hearing
+3|M|Quel sens ou quelle fonction explore-t-on avec un test d’identification des odeurs ?|What function is assessed with an odour identification test?|olfaction|smell
+4|M|Quel sens ou quelle fonction explore-t-on avec les planches d’Ishihara ?|What function is assessed with Ishihara plates?|vision des couleurs|colour vision
+5|M|Quel sens ou quelle fonction explore-t-on avec un diapason de 128 Hz sur une malléole ?|What function is assessed with a 128 Hz tuning fork on the ankle?|sensibilité vibratoire|vibration sense

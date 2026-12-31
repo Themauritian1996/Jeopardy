@@ -76,3 +76,28 @@
 F|M|En français, ce jour de la semaine honore Jupiter; en anglais, il honore Thor. Deux dieux du tonnerre, un seul jour.|In French, this day of the week honours Jupiter; in English, it honours Thor. Two thunder gods, one day.|jeudi|Thursday
 F|H|Avec un visage tourné vers le passé et l'autre vers l'avenir, ce dieu romain était tout désigné pour nommer le premier mois.|With one face looking to the past and the other to the future, this Roman god was the perfect namesake for the first month.|Janus|Janus
 F|W|Zeus, déguisé en taureau blanc, a enlevé cette princesse phénicienne; son nom figure maintenant sur toutes les cartes du monde.|Zeus, disguised as a white bull, carried off this Phoenician princess, whose name now appears on every map of the world.|Europe|Europa
+1|H|Quel dieu romain correspond au dieu grec Zeus ?|Which Roman god corresponds to the Greek god Zeus?|Jupiter|Jupiter
+2|H|Quel dieu romain correspond au dieu grec Poséidon ?|Which Roman god corresponds to the Greek god Poseidon?|Neptune|Neptune
+3|H|Quel dieu romain correspond au dieu grec Arès ?|Which Roman god corresponds to the Greek god Ares?|Mars|Mars
+4|H|Quel dieu romain correspond au dieu grec Hermès ?|Which Roman god corresponds to the Greek god Hermes?|Mercure|Mercury
+5|H|Quel dieu romain correspond au dieu grec Héphaïstos ?|Which Roman god corresponds to the Greek god Hephaestus?|Vulcain|Vulcan
+1|H|Quelle déesse grecque correspond à la déesse romaine Vénus ?|Which Greek goddess corresponds to the Roman goddess Venus?|Aphrodite|Aphrodite
+2|H|Quelle déesse grecque correspond à la déesse romaine Minerve ?|Which Greek goddess corresponds to the Roman goddess Minerva?|Athéna|Athena
+3|H|Quelle déesse grecque correspond à la déesse romaine Diane ?|Which Greek goddess corresponds to the Roman goddess Diana?|Artémis|Artemis
+4|H|Quelle déesse grecque correspond à la déesse romaine Junon ?|Which Greek goddess corresponds to the Roman goddess Juno?|Héra|Hera
+5|H|Quelle déesse grecque correspond à la déesse romaine Cérès ?|Which Greek goddess corresponds to the Roman goddess Ceres?|Déméter|Demeter
+1|H|Quel personnage mythologique a pour attribut un marteau nommé Mjöllnir ?|Which mythological figure carries a hammer named Mjolnir?|Thor|Thor
+2|H|Quel personnage mythologique a pour attribut une tête de chacal en Égypte ?|Which mythological figure carries a jackal head in Egypt?|Anubis|Anubis
+3|H|Quel personnage mythologique a pour attribut un arc qui rend amoureux dans la tradition romaine ?|Which mythological figure carries a bow that inspires love in Roman mythology?|Cupidon|Cupid
+4|H|Quel personnage mythologique a pour attribut une lance nommée Gungnir ?|Which mythological figure carries a spear named Gungnir?|Odin|Odin
+5|H|Quel personnage mythologique a pour attribut une tête d’éléphant dans la tradition hindoue ?|Which mythological figure carries an elephant head in Hindu tradition?|Ganesh|Ganesha
+1|H|Quel héros grec a accompli cet exploit, vaincre le Minotaure ?|Which Greek hero accomplished this feat, defeated the Minotaur?|Thésée|Theseus
+2|H|Quel héros grec a accompli cet exploit, terrasser le lion de Némée ?|Which Greek hero accomplished this feat, slew the Nemean lion?|Héraclès|Heracles
+3|H|Quel héros grec a accompli cet exploit, décapiter Méduse ?|Which Greek hero accomplished this feat, beheaded Medusa?|Persée|Perseus
+4|H|Quel héros grec a accompli cet exploit, résoudre l’énigme du Sphinx ?|Which Greek hero accomplished this feat, solved the Sphinx’s riddle?|Œdipe|Oedipus
+5|H|Quel héros grec a accompli cet exploit, tuer la Chimère en montant Pégase ?|Which Greek hero accomplished this feat, killed the Chimera riding Pegasus?|Bellérophon|Bellerophon
+1|H|Quel personnage grec tombe après avoir volé trop près du Soleil ?|Who met this fate in Greek mythology, fell after flying too close to the Sun?|Icare|Icarus
+2|H|Quelle nymphe devient un laurier pour échapper à Apollon ?|Who met this fate in Greek mythology, turned into a laurel to escape Apollo?|Daphné|Daphne
+3|H|Qui est condamné à pousser sans fin un rocher dans un mythe grec ?|Who met this fate in Greek mythology, endlessly pushed a rock?|Sisyphe|Sisyphus
+4|H|Quel Titan porte la voûte céleste sur ses épaules ?|Who met this fate in Greek mythology, held up the sky?|Atlas|Atlas
+5|H|Qui reste affamé et assoiffé malgré la proximité des fruits et de l’eau dans les Enfers grecs ?|Who met this fate in Greek mythology, remained hungry and thirsty near fruit and water?|Tantale|Tantalus

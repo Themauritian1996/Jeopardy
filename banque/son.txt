@@ -61,3 +61,40 @@
 5|H|lit|Quel dramaturge norvégien a écrit la pièce que cette musique de Grieg accompagne?|Which Norwegian playwright wrote the play this Grieg music was made for?|Henrik Ibsen|Henrik Ibsen|son:In the Hall of the Mountain King.ogg|August Strindberg;Knut Hamsun;Ludvig Holberg
 5|H|lit|Quel écrivain français a imaginé la gitane qui chante cet air?|Which French writer created the Romani woman who sings this aria?|Prosper Mérimée|Prosper Mérimée|son:Habanera (ISRC USUAN1100656).mp3|Victor Hugo;Alexandre Dumas;Théophile Gautier
 5|M|cla|De quel cycle de quatre opéras cette chevauchée de Wagner fait-elle partie?|Which cycle of four operas does this Wagner ride belong to?|L'Anneau du Nibelung|The Ring of the Nibelung (Ring cycle)|son:Richard Wagner - Ride of the Valkyries original.ogg|Tristan et Isolde=Tristan and Isolde;Parsifal;Lohengrin
+1|M|ani|Quel est le nom de ce cri ou de ce bruit animal ?|What is this animal sound called?|hurlement|howl|son:Wolf howls.ogg
+2|M|ani|Quel est le nom de ce cri ou de ce bruit animal ?|What is this animal sound called?|ronronnement|purr|son:Purring cat bertie.ogg
+3|M|ani|Quel est le nom de ce cri ou de ce bruit animal ?|What is this animal sound called?|braiment|bray|son:157763 felix-blume a-donkey-is-braying-in-his-enclosure-in-south-of-france.wav
+4|H|cla|À quel compositeur attribue-t-on cette œuvre ?|Which composer is credited with this work?|Antonio Vivaldi|Antonio Vivaldi|son:Vivaldi - Four Seasons 1 Spring mvt 1 Allegro - John Harrison violin.oga
+5|H|cla|À quel compositeur attribue-t-on cette œuvre ?|Which composer is credited with this work?|Ludwig van Beethoven|Ludwig van Beethoven|son:For Elise (Für Elise) Beethoven JMC Han.ogg
+1|H|cla|À quel compositeur attribue-t-on cette œuvre ?|Which composer is credited with this work?|Piotr Ilitch Tchaïkovski|Pyotr Ilyich Tchaikovsky|son:Tchaikovsky - Dance of the Sugar Plum Fairy - The Nutcracker.ogg
+2|H|tra|À quel compositeur attribue-t-on cette œuvre ?|Which composer is credited with this work?|Felix Mendelssohn|Felix Mendelssohn|son:A Midsummer Night's Dream Op. 61 Wedding March (Mendelssohn) European Archive.ogg
+3|H|cla|À quel compositeur attribue-t-on cette œuvre ?|Which composer is credited with this work?|Jacques Offenbach|Jacques Offenbach|son:Offenbach - Orpheus in the Underworld - Overture, Can Can section.ogg
+4|H|nat|À quel compositeur attribue-t-on cette œuvre ?|Which composer is credited with this work?|Johann Strauss fils|Johann Strauss II|son:Strauss, An der schönen blauen Donau.ogg
+5|H|cla|À quel compositeur attribue-t-on cette œuvre ?|Which composer is credited with this work?|Georges Bizet|Georges Bizet|son:Habanera (ISRC USUAN1100656).mp3
+1|H|cla|À quel compositeur attribue-t-on cette œuvre ?|Which composer is credited with this work?|Nikolaï Rimski-Korsakov|Nikolai Rimsky-Korsakov|son:Rimsky-Korsakov - flight of the bumblebee.oga
+2|H|cla|À quel compositeur attribue-t-on cette œuvre ?|Which composer is credited with this work?|Jean-Sébastien Bach|Johann Sebastian Bach|son:Toccata and Fugue in D Minor (ISRC USUAN1100350).mp3
+3|H|cin|À quel compositeur attribue-t-on cette œuvre ?|Which composer is credited with this work?|Richard Wagner|Richard Wagner|son:Richard Wagner - Ride of the Valkyries.ogg
+4|H|cla|À quel compositeur attribue-t-on cette œuvre ?|Which composer is credited with this work?|Wolfgang Amadeus Mozart|Wolfgang Amadeus Mozart|son:W. A. Mozart - Die Zauberflöte - 18. Der Hölle Rache kocht in meinem Herzen (Ferenc Fricsay, 1953).ogg
+5|H|cla|À quel compositeur attribue-t-on cette œuvre ?|Which composer is credited with this work?|George Gershwin|George Gershwin|son:US Marine Band Rhapsody in Blue.oga
+1|H|cla|À quel compositeur attribue-t-on cette œuvre ?|Which composer is credited with this work?|Giuseppe Verdi|Giuseppe Verdi|son:La Donna E Mobile Rigoletto.ogg
+2|H|cin|À quel compositeur attribue-t-on cette œuvre ?|Which composer is credited with this work?|Richard Strauss|Richard Strauss|son:Sascha Ende - Also Sprach Zarathustra (feat. Richard Strauss) (cc-by) (filmmusic).mp3
+3|H|myt|À quel compositeur attribue-t-on cette œuvre ?|Which composer is credited with this work?|Gioachino Rossini|Gioachino Rossini|son:Gioachino Rossini, William Tell Overture (military band version, 2000).ogg@545
+4|M|can|Quel est le titre de l’hymne que tu entends ?|What is the title of this anthem?|Ô Canada|O Canada|son:O Canada instrumental 1916.ogg
+5|M|pay|Quel est le titre de l’hymne que tu entends ?|What is the title of this anthem?|The Star-Spangled Banner|The Star-Spangled Banner|son:Star Spangled Banner instrumental.ogg
+1|M|pay|Quel est le titre de l’hymne que tu entends ?|What is the title of this anthem?|La Marseillaise|La Marseillaise|son:Francia.ogg
+2|M|tec|À quoi correspond ce son, appareil de connexion téléphonique ?|What matches this sound, dial-up device?|modem|modem|son:Dial up modem noises.ogg
+3|M|cla|À quoi correspond ce son, nation britannique associée à cet instrument ?|What matches this sound, UK nation linked to this instrument?|Écosse|Scotland|son:Scotland the Brave - United States Air Force Pipe Band.oga
+4|M|inv|À quoi correspond ce son, système de communication ?|What matches this sound, communication system?|morse|Morse code|son:SOS morse code.ogg
+5|M|can|À quoi correspond ce son, valeur de la pièce canadienne ornée de cet oiseau ?|What matches this sound, value of the Canadian coin showing this bird?|un dollar|one dollar|son:Loon call.ogg
+1|M|esp|À quoi correspond ce son, nom de la mission ?|What matches this sound, mission name?|Apollo 11|Apollo 11|son:Armstrong Small Step.ogg
+2|M|esp|À quoi correspond ce son, ville texane interpellée ?|What matches this sound, Texas city addressed?|Houston|Houston|son:Apollo13-wehaveaproblem edit 1.ogg
+3|M|xxe|À quoi correspond ce son, ville du discours ?|What matches this sound, city of the speech?|Berlin|Berlin|son:JFK Ich bin ein Berliner 2nd time.ogg
+4|M|esp|À quoi correspond ce son, nom du robot qui enregistre ?|What matches this sound, recording rover’s name?|Perseverance|Perseverance|son:NASA's Perseverance Rover Microphone Captures Sounds from Mars.ogg
+5|M|cla|À quoi correspond ce son, pays d’origine de cet instrument ?|What matches this sound, instrument's country of origin?|Australie|Australia|son:Hidden Tribe - Didgeridoo 1 Live.ogg
+1|M|cla|À quoi correspond ce son, instrument à clavier de cette version ?|What matches this sound, keyboard instrument of this version?|piano|piano|son:Rondo Alla Turka.ogg
+2|M|ani|À quoi correspond ce son, classe zoologique de cet animal ?|What matches this sound, this animal's class?|insectes|insects|son:Florida Cicada Song.ogg
+3|M|inv|À quoi correspond ce son, dispositif maritime émetteur ?|What matches this sound, maritime signalling device?|corne de brume|foghorn|son:WWS Foghorn.ogg
+4|M|ani|À quoi correspond ce son, classe zoologique de cet animal ?|What matches this sound, this animal's class?|mammifères|mammals|son:Humpback-Whale-Song-and-Foraging-Behavior-on-an-Antarctic-Feeding-Ground-pone.0051214.s001.oga
+5|M|cla|À quoi correspond ce son, pays d’origine de cet instrument ?|What matches this sound, country of origin of this instrument?|Inde|India|son:Sitar sample yaman.ogg
+1|M|cla|À quoi correspond ce son, titre de l’oratorio contenant ce chœur ?|What matches this sound, title of the oratorio with this chorus?|Le Messie|Messiah|son:Messiah Hallelujah Chorus 1916.ogg
+2|M|cla|À quoi correspond ce son, titre de l’œuvre de Ravel ?|What matches this sound, title of this work by Ravel?|Boléro|Boléro|son:Boléro de Ravel, Orchestre de l'Association des Concerts Lamoureux, 1935, 1.mp3

@@ -76,3 +76,28 @@
 F|H|En 2012, on retrouva sous un stationnement de Leicester les restes de ce roi d'Angleterre, mort au combat en 1485.|In 2012, the remains of this English king, killed in battle in 1485, were found under a parking lot in Leicester.|Richard III|Richard III
 F|M|En octobre 1582, l'Italie et l'Espagne passèrent directement du 4 au 15 pour adopter cette réforme qui porte le nom d'un pape.|In October 1582, Italy and Spain jumped straight from the 4th to the 15th to adopt this reform named after a pope.|le calendrier grégorien|Gregorian calendar
 F|H|Son chef étant mort en route, ce navigateur basque ramena en Espagne, en 1522, le premier équipage à avoir fait le tour du monde.|After his commander died along the way, this Basque sailor brought home to Spain, in 1522, the first crew to circle the globe.|Juan Sebastián Elcano|Juan Sebastián Elcano
+1|D|En quelle année a eu lieu le premier voyage de Colomb vers les Amériques ?|In what year did Columbus's first voyage to the Americas take place?|1492|1492
+2|D|En quelle année a eu lieu la bataille d’Hastings ?|In what year did the Battle of Hastings take place?|1066|1066
+3|D|En quelle année a eu lieu la chute de Constantinople aux mains des Ottomans ?|In what year did the Ottoman capture of Constantinople take place?|1453|1453
+4|D|En quelle année a eu lieu la signature de la Grande Charte anglaise ?|In what year did the sealing of Magna Carta take place?|1215|1215
+5|D|En quelle année a eu lieu la bataille d’Azincourt ?|In what year did the Battle of Agincourt take place?|1415|1415
+1|H|Qui a écrit cette œuvre avant 1600, « Roméo et Juliette » ?|Who wrote this work before 1600, “Romeo and Juliet”?|William Shakespeare|William Shakespeare
+2|H|Qui a écrit cette œuvre avant 1600, « La Divine Comédie » ?|Who wrote this work before 1600, “The Divine Comedy”?|Dante Alighieri|Dante Alighieri
+3|H|Qui a écrit cette œuvre avant 1600, « Le Prince » ?|Who wrote this work before 1600, “The Prince”?|Nicolas Machiavel|Niccolò Machiavelli
+4|H|Qui a écrit cette œuvre avant 1600, « Éloge de la folie » ?|Who wrote this work before 1600, “In Praise of Folly”?|Érasme|Erasmus
+5|H|Qui a écrit cette œuvre avant 1600, « Le Décaméron » ?|Who wrote this work before 1600, “The Decameron”?|Boccace|Boccaccio
+1|V|Dans quelle ville pouvait-on voir la Bastille avant sa destruction ?|In which city could one see the Bastille before its destruction?|Paris|Paris
+2|V|Dans quelle ville pouvait-on voir le théâtre du Globe de Shakespeare ?|In which city could one see Shakespeare’s Globe Theatre?|Londres|London
+3|V|Dans quelle ville pouvait-on voir les Médicis au palais Pitti ?|In which city could one see the Medici at the Pitti Palace?|Florence|Florence
+4|V|Dans quelle ville pouvait-on voir la cour des Nasrides à l’Alhambra ?|In which city could one see the Nasrid court at the Alhambra?|Grenade|Granada
+5|V|Dans quelle ville pouvait-on voir la presse de Gutenberg vers 1450 ?|In which city could one see Gutenberg’s press around 1450?|Mayence|Mainz
+1|H|Quel souverain portait le surnom « Cœur de Lion, roi anglais » ?|Which ruler was nicknamed “the Lionheart, first name only”?|Richard Ier|Richard I
+2|H|Quel souverain portait le surnom « le Conquérant, roi anglais dès 1066 » ?|Which ruler was nicknamed “the Conqueror, English king from 1066”?|Guillaume Ier|William I
+3|H|Quel souverain portait le surnom « le Terrible, tsar de Russie » ?|Which ruler was nicknamed “the Terrible, tsar of Russia”?|Ivan IV|Ivan IV
+4|H|Quel souverain portait le surnom « le Magnifique, sultan ottoman » ?|Which ruler was nicknamed “the Magnificent, Ottoman sultan”?|Soliman Ier|Suleiman I
+5|H|Quel souverain portait le surnom « le Bel, roi de France de 1285 à 1314 » ?|Which ruler was nicknamed “the Fair, king of France from 1285 to 1314”?|Philippe IV|Philip IV
+1|N|Dans quel pays actuel se dresse le château de Windsor ?|Which modern country is home to the castle of Windsor?|Angleterre|England
+2|N|Dans quel pays actuel se dresse le château de Chambord ?|Which modern country is home to the castle of Chambord?|France|France
+3|N|Dans quel pays actuel se dresse le château de Himeji ?|Which modern country is home to the castle of Himeji?|Japon|Japan
+4|N|Dans quel pays actuel se dresse le château de Bran en Transylvanie ?|Which modern country is home to the castle of Bran in Transylvania?|Roumanie|Romania
+5|N|Dans quel pays actuel se dresse le château de Malbork sur la Nogat ?|Which modern country is home to the castle of Malbork on the Nogat?|Pologne|Poland

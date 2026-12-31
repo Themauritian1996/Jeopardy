@@ -76,3 +76,28 @@
 F|M|Ce genre télévisuel doit son nom anglais aux fabricants de lessive qui commanditaient les feuilletons radio des années 1930.|This TV genre owes its name to the makers of cleaning products who sponsored radio serials in the 1930s.|le soap opera (le roman-savon)|the soap opera
 F|H|Il a un ami nommé Wilson, une dépendance et l'adresse 221B : le Dr House est un clin d'œil à ce personnage.|He has a friend named Wilson, an addiction and an apartment numbered 221B: Dr. House is a nod to this character.|Sherlock Holmes|Sherlock Holmes
 F|M|Breaking Bad et Better Call Saul se déroulent dans cette ville, où une propriétaire a dû clôturer sa maison contre les lanceurs de pizza.|Breaking Bad and Better Call Saul are set in this city, where a homeowner put up a fence to stop fans from throwing pizzas.|Albuquerque|Albuquerque
+1|O|Dans quelle série travaille-t-on chez Dunder Mifflin ?|Which series features employees of Dunder Mifflin?|The Office|The Office
+2|O|Dans quelle série travaille-t-on chez Central Perk ?|Which series features employees of Central Perk?|Friends|Friends
+3|O|Dans quelle série travaille-t-on chez Los Pollos Hermanos, avec Walter White ?|Which series features employees of Los Pollos Hermanos alongside Walter White?|Breaking Bad|Breaking Bad
+4|O|Dans quelle série travaille-t-on chez Sterling Cooper ?|Which series features employees of Sterling Cooper?|Mad Men|Mad Men
+5|O|Dans quelle série travaille-t-on chez Lumon Industries ?|Which series features employees of Lumon Industries?|Severance|Severance
+1|V|Dans quelle ville se déroule principalement la série « Friends » ?|Which city is the main setting of “Friends”?|New York|New York
+2|V|Dans quelle ville se déroule principalement la série « Grey’s Anatomy » ?|Which city is the main setting of “Grey’s Anatomy”?|Seattle|Seattle
+3|V|Dans quelle ville se déroule principalement la série « Dexter, série originale » ?|Which city is the main setting of “the original Dexter”?|Miami|Miami
+4|V|Dans quelle ville se déroule principalement la série « The Wire » ?|Which city is the main setting of “The Wire”?|Baltimore|Baltimore
+5|V|Dans quelle ville se déroule principalement la série « The Bear » ?|Which city is the main setting of “The Bear”?|Chicago|Chicago
+1|H|Qui joue le personnage de Mercredi dans la série de 2022 ?|Who plays the character Wednesday in the 2022 series?|Jenna Ortega|Jenna Ortega
+2|H|Qui joue le personnage de Michael Scott ?|Who plays the character Michael Scott?|Steve Carell|Steve Carell
+3|H|Qui joue le personnage de Jon Snow ?|Who plays the character Jon Snow?|Kit Harington|Kit Harington
+4|H|Qui joue le personnage de Villanelle dans Killing Eve ?|Who plays the character Villanelle in Killing Eve?|Jodie Comer|Jodie Comer
+5|H|Qui joue le personnage de Logan Roy dans Succession ?|Who plays the character Logan Roy in Succession?|Brian Cox|Brian Cox
+1|O|Dans quelle série suit-on la famille Dunphy ?|Which series follows the Dunphy clan?|Modern Family|Modern Family
+2|O|Dans quelle série Dwight exploite-t-il une ferme de betteraves en plus de vendre du papier ?|In which series does Dwight run a beet farm as well as sell paper?|The Office|The Office
+3|O|Dans quelle série suit-on la famille Roy, à la tête de Waystar ?|Which series follows the Roy of Waystar clan?|Succession|Succession
+4|O|Dans quelle série suit-on la famille Rose après la perte de sa fortune ?|Which series follows the Rose after losing its fortune clan?|Schitt’s Creek|Schitt’s Creek
+5|O|Dans quelle série suit-on la famille Byrde, mêlée au blanchiment d’argent ?|Which series follows the Byrde, involved in money laundering clan?|Ozark|Ozark
+1|N|Quel est le pays d’origine de la série « Squid Game » ?|Which country produced the original series “Squid Game”?|Corée du Sud|South Korea
+2|N|Quel est le pays d’origine de la série « La Casa de papel » ?|Which country produced the original series “Money Heist”?|Espagne|Spain
+3|N|Quel est le pays d’origine de la série « Dark » ?|Which country produced the original series “Dark”?|Allemagne|Germany
+4|N|Quel est le pays d’origine de la série « Borgen » ?|Which country produced the original series “Borgen”?|Danemark|Denmark
+5|N|Quel est le pays d’origine de la série « Fauda » ?|Which country produced the original series “Fauda”?|Israël|Israel

@@ -76,3 +76,28 @@
 F|A|Il n'a rien à voir avec la ferme : son nom évoque l'Asie en français et l'Afrique en anglais, mais ce rongeur vient des Andes.|It has nothing to do with the farm: its name points to Asia in French and Africa in English, but this rodent comes from the Andes.|le cochon d'Inde (cobaye)|the guinea pig
 F|A|Cousin du pigeon, cet oiseau de l'île Maurice a disparu au XVIIe siècle, moins de cent ans après l'arrivée des Hollandais.|A cousin of the pigeon, this bird from Mauritius vanished in the 17th century, less than a hundred years after the Dutch arrived.|le dodo|the dodo
 F|A|Son nom grec le compare à un cheval, il a l'air d'un gros cochon, mais ses plus proches parents vivants sont les baleines.|Its Greek name compares it to a horse and it looks like a huge pig, but its closest living relatives are whales.|l'hippopotame|the hippopotamus
+1|A|Quel animal est la forme adulte de la chenille du monarque ?|What adult animal does a monarch caterpillar develop into?|papillon|butterfly
+2|A|Quel animal est la forme adulte de ce têtard qui deviendra un anoure sauteur à peau lisse ?|What adult animal does a tadpole of a smooth-skinned jumping anuran develop into?|grenouille|frog
+3|A|Quel animal est la forme adulte de la civelle ?|What adult animal does a glass eel develop into?|anguille|eel
+4|A|Quel animal est la forme adulte de la larve du genre Melolontha appelée ver blanc ?|What adult animal does a European white grub of the genus Melolontha develop into?|hanneton|cockchafer
+5|A|Quel animal est la forme adulte de la larve de l’ordre des trichoptères qui fabrique un fourreau ?|What adult animal does a case-building larva of the order Trichoptera develop into?|phrygane|caddisfly
+1|A|Quel animal porte ce nom scientifique, Canis lupus ?|Which animal has the scientific name Canis lupus?|loup|wolf
+2|A|Quel animal porte ce nom scientifique, Panthera leo ?|Which animal has the scientific name Panthera leo?|lion|lion
+3|A|Quel animal porte ce nom scientifique, Ursus maritimus ?|Which animal has the scientific name Ursus maritimus?|ours polaire|polar bear
+4|A|Quel animal porte ce nom scientifique, Orcinus orca ?|Which animal has the scientific name Orcinus orca?|épaulard|killer whale
+5|A|Quel animal porte ce nom scientifique, Balaenoptera musculus ?|Which animal has the scientific name Balaenoptera musculus?|baleine bleue|blue whale
+1|G|Sur quel continent vit naturellement le manchot empereur ?|On which continent is the emperor penguin native to the wild?|Antarctique|Antarctica
+2|G|Sur quel continent vit naturellement le gorille des montagnes ?|On which continent is the mountain gorilla native to the wild?|Afrique|Africa
+3|G|Sur quel continent vit naturellement le panda roux ?|On which continent is the red panda native to the wild?|Asie|Asia
+4|G|Sur quel continent vit naturellement le capybara sauvage des Andes orientales ?|On which continent is the capybara east of the Andes native to the wild?|Amérique du Sud|South America
+5|G|Sur quel continent vit naturellement le pronghorn ?|On which continent is the pronghorn native to the wild?|Amérique du Nord|North America
+1|A|Quel animal retrouve son père dans le film où Nemo vit sur un récif, espèce du héros ?|What kind of fish is Nemo in the animated film set on a reef?|poisson-clown|clownfish
+2|A|Quel animal est représenté par Baloo dans Le Livre de la jungle ?|Which animal is represented by Baloo in The Jungle Book?|ours|bear
+3|A|Quel animal est représenté par Pumbaa dans Le Roi lion ?|Which animal is represented by Pumbaa in The Lion King?|phacochère|warthog
+4|A|Quel animal est représenté par Timon dans Le Roi lion ?|Which animal is represented by Timon in The Lion King?|suricate|meerkat
+5|A|Quel animal est représenté par Perry dans Phinéas et Ferb ?|Which animal is represented by Perry in Phineas and Ferb?|ornithorynque|platypus
+1|A|Quel animal construit habituellement un barrage avec des branches ?|Which animal typically builds a dam out of branches?|castor|beaver
+2|A|Quel animal construit habituellement une toile de soie pour piéger les mouches ?|Which animal typically builds a silk web to catch flies?|araignée|spider
+3|A|Quel animal construit habituellement un nid de boue sous les toits, avec une queue fourchue ?|Which animal typically builds a mud nest under eaves and has a forked tail?|hirondelle rustique|barn swallow
+4|A|Quel animal construit habituellement une tour de terre ventilée dans la savane, insecte social ?|Which animal typically builds a ventilated earthen tower in the savanna as a social insect?|termite|termite
+5|A|Quel animal construit habituellement une tonnelle décorée d’objets bleus pour séduire une femelle ?|Which animal typically builds a courtship bower decorated with blue objects?|jardinier satiné|satin bowerbird

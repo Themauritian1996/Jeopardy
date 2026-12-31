@@ -76,3 +76,28 @@
 F|O|Meilleur film aux Oscars de 2022, cette adaptation de La Famille Bélier porte un sigle anglais désignant les enfants de parents sourds.|Best picture at the 2022 Oscars, this remake of a French comedy has an acronym for a title, meaning children of deaf adults.|CODA|CODA
 F|O|Selon son réalisateur, Apple refuse que les méchants aient un iPhone à l'écran, un indice pour résoudre ce meurtre de 2019 avec Daniel Craig.|Its director says Apple won't let movie villains use iPhones, a clue to solving this 2019 whodunit starring Daniel Craig.|À couteaux tirés (Knives Out)|Knives Out
 F|H|Petit compagnon d'Indiana Jones en 1984, il a quitté le métier d'acteur pendant des années avant de gagner un Oscar en 2023.|Indiana Jones's young sidekick in 1984, he gave up acting for years before winning an Oscar in 2023.|Ke Huy Quan|Ke Huy Quan
+1|H|Qui signe la réalisation du film « Barbie en 2023 » ?|Who directed the film “Barbie in 2023”?|Greta Gerwig|Greta Gerwig
+2|H|Qui signe la réalisation du film « Dune en 2021 » ?|Who directed the film “Dune in 2021”?|Denis Villeneuve|Denis Villeneuve
+3|H|Qui signe la réalisation du film « Get Out » ?|Who directed the film “Get Out”?|Jordan Peele|Jordan Peele
+4|H|Qui signe la réalisation du film « Parasite » ?|Who directed the film “Parasite”?|Bong Joon-ho|Bong Joon-ho
+5|H|Qui signe la réalisation du film « Lost in Translation » ?|Who directed the film “Lost in Translation”?|Sofia Coppola|Sofia Coppola
+1|H|Quelle actrice tient le rôle de Bella Swan dans Twilight ?|Which actress plays Bella Swan in Twilight?|Kristen Stewart|Kristen Stewart
+2|H|Quelle actrice tient le rôle de Katniss Everdeen ?|Which actress plays Katniss Everdeen?|Jennifer Lawrence|Jennifer Lawrence
+3|H|Quelle actrice tient le rôle de Furiosa dans Fury Road ?|Which actress plays Furiosa in Fury Road?|Charlize Theron|Charlize Theron
+4|H|Quelle actrice tient le rôle de Mia dans La La Land ?|Which actress plays Mia in La La Land?|Emma Stone|Emma Stone
+5|H|Quelle actrice tient le rôle de Lydia dans Tár ?|Which actress plays Lydia in Tár?|Cate Blanchett|Cate Blanchett
+1|H|Quel acteur joue le rôle de Tony Stark dans Avengers ?|Which actor plays Tony Stark in The Avengers?|Robert Downey Jr.|Robert Downey Jr.
+2|H|Quel acteur joue le rôle du Joker en 2019 ?|Which actor plays the Joker in 2019?|Joaquin Phoenix|Joaquin Phoenix
+3|H|Quel acteur joue le rôle d’Oppenheimer chez Nolan ?|Which actor plays Oppenheimer in Nolan’s film?|Cillian Murphy|Cillian Murphy
+4|H|Quel acteur joue le rôle de Maximus dans Gladiator ?|Which actor plays Maximus in Gladiator?|Russell Crowe|Russell Crowe
+5|H|Quel acteur joue le rôle de Chigurh dans No Country for Old Men ?|Which actor plays Chigurh in No Country for Old Men?|Javier Bardem|Javier Bardem
+1|O|Quel film a gagné l’Oscar du meilleur film à la cérémonie de 2024 ?|Which film won Best Picture at the 2024 Oscars?|Oppenheimer|Oppenheimer
+2|O|Quel film a gagné l’Oscar du meilleur film à la cérémonie de 2023 ?|Which film won Best Picture at the 2023 Oscars?|Everything Everywhere All at Once|Everything Everywhere All at Once
+3|O|Quel film a gagné l’Oscar du meilleur film à la cérémonie de 2017 ?|Which film won Best Picture at the 2017 Oscars?|Moonlight|Moonlight
+4|O|Quel film a gagné l’Oscar du meilleur film à la cérémonie de 2012 ?|Which film won Best Picture at the 2012 Oscars?|The Artist|The Artist
+5|O|Quel film a gagné l’Oscar du meilleur film à la cérémonie de 2009 ?|Which film won Best Picture at the 2009 Oscars?|Slumdog Millionaire|Slumdog Millionaire
+1|V|Dans quelle ville se déroule principalement « Le Fabuleux Destin d’Amélie Poulain » ?|Which city is the main setting of “Amélie”?|Paris|Paris
+2|V|Dans quelle ville se déroule principalement « La La Land » ?|Which city is the main setting of “La La Land”?|Los Angeles|Los Angeles
+3|V|Dans quelle ville se déroule principalement « Lost in Translation » ?|Which city is the main setting of “Lost in Translation”?|Tokyo|Tokyo
+4|V|Dans quelle ville se déroule principalement « Slumdog Millionaire » ?|Which city is the main setting of “Slumdog Millionaire”?|Mumbai|Mumbai
+5|V|Dans quelle ville se déroule principalement « La Cité de Dieu, au Brésil » ?|Which city is the main setting of “City of God, in Brazil”?|Rio de Janeiro|Rio de Janeiro

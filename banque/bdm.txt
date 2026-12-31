@@ -76,3 +76,28 @@
 F|O|Le sourire figé de l'acteur Conrad Veidt, dans l'adaptation muette de ce roman de Victor Hugo, a inspiré le visage du Joker.|Conrad Veidt's frozen grin in the silent film version of this Victor Hugo novel inspired the Joker's face.|L'Homme qui rit|The Man Who Laughs
 F|M|Le créateur de Wonder Woman, un psychologue, a contribué par ses recherches à cette machine, qui a le même but que le lasso de l'héroïne.|Wonder Woman's creator, a psychologist, did research that led to this machine, which has the same purpose as the heroine's lasso.|le détecteur de mensonges (polygraphe)|the lie detector (polygraph)
 F|O|Cet album de Tintin de 1954 a devancé Neil Armstrong de quinze ans.|Published in 1954, this Tintin album beat Neil Armstrong by fifteen years.|On a marché sur la Lune|Explorers on the Moon
+1|H|Quel mangaka a créé « Dragon Ball » ?|Who created the manga “Dragon Ball”?|Akira Toriyama|Akira Toriyama
+2|H|Quel mangaka a créé « One Piece » ?|Who created the manga “One Piece”?|Eiichirō Oda|Eiichirō Oda
+3|H|Quel mangaka a créé « Naruto » ?|Who created the manga “Naruto”?|Masashi Kishimoto|Masashi Kishimoto
+4|H|Quel mangaka a créé « L’Attaque des Titans » ?|Who created the manga “Attack on Titan”?|Hajime Isayama|Hajime Isayama
+5|H|Quel mangaka a créé « Monster » ?|Who created the manga “Monster”?|Naoki Urasawa|Naoki Urasawa
+1|H|Quelle identité civile se cache derrière Batman ?|What is the civilian identity of Batman?|Bruce Wayne|Bruce Wayne
+2|H|Quelle identité civile se cache derrière Spider-Man dans sa première apparition ?|What is the civilian identity of the original Spider-Man?|Peter Parker|Peter Parker
+3|H|Quelle identité civile se cache derrière Iron Man dans les premiers comics ?|What is the civilian identity of the original Iron Man?|Tony Stark|Tony Stark
+4|H|Quelle identité civile se cache derrière Daredevil ?|What is the civilian identity of Daredevil?|Matt Murdock|Matt Murdock
+5|H|Quelle identité civile se cache derrière Batgirl, fille du commissaire de Gotham ?|What is the civilian identity of Batgirl, daughter of Commissioner James G.?|Barbara Gordon|Barbara Gordon
+1|O|Dans quelle série de BD apparaît le capitaine Haddock ?|Which comic series features Captain Haddock?|Tintin|Tintin
+2|O|Dans quelle série de BD apparaît le druide Panoramix ?|Which comic series features the druid Getafix?|Astérix|Asterix
+3|O|Dans quelle série de BD apparaît Jolly Jumper ?|Which comic series features Jolly Jumper?|Lucky Luke|Lucky Luke
+4|O|Dans quelle série de BD apparaît le comte de Champignac ?|Which comic series features the Count of Champignac?|Spirou et Fantasio|Spirou and Fantasio
+5|O|Dans quelle série de BD apparaît le colonel Olrik ?|Which comic series features Colonel Olrik?|Blake et Mortimer|Blake and Mortimer
+1|H|Quel dessinateur a créé ou cocréé Tintin ?|Which cartoonist created or co-created Tintin?|Hergé|Hergé
+2|H|Quel dessinateur a créé ou cocréé Les Schtroumpfs ?|Which cartoonist created or co-created The Smurfs?|Peyo|Peyo
+3|H|Quel dessinateur a créé ou cocréé Garfield ?|Which cartoonist created or co-created Garfield?|Jim Davis|Jim Davis
+4|H|Quel dessinateur a créé ou cocréé Calvin et Hobbes ?|Which cartoonist created or co-created Calvin and Hobbes?|Bill Watterson|Bill Watterson
+5|H|Quel dessinateur a créé ou cocréé Corto Maltese ?|Which cartoonist created or co-created Corto Maltese?|Hugo Pratt|Hugo Pratt
+1|O|Dans quel manga apparaît Pikachu dans la série La Grande Aventure, franchise ?|Which manga features Pikachu in the Adventures series, franchise?|Pokémon|Pokémon
+2|O|Dans quel manga apparaît Edward Elric ?|Which manga features Edward Elric?|Fullmetal Alchemist|Fullmetal Alchemist
+3|O|Dans quel manga apparaît Tanjiro Kamado ?|Which manga features Tanjiro Kamado?|Demon Slayer|Demon Slayer
+4|O|Dans quel manga apparaît Gon Freecss ?|Which manga features Gon Freecss?|Hunter × Hunter|Hunter × Hunter
+5|O|Dans quel manga apparaît Guts et Griffith ?|Which manga features Guts and Griffith?|Berserk|Berserk

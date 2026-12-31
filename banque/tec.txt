@@ -76,3 +76,28 @@
 F|M|En 1947, à Harvard, des techniciens ont scotché cet insecte dans un journal de bord : il avait bloqué l'ordinateur.|At Harvard in 1947, technicians taped this insect into a logbook: it had jammed the computer.|un papillon de nuit (mite)|a moth
 F|M|Des comiques britanniques répétaient sans arrêt le nom de cette viande en conserve, qui désigne maintenant des courriels indésirables.|British comedians kept repeating the name of this canned meat, which now refers to unwanted emails.|le spam (pourriel)|spam
 F|M|La première webcam, à l'Université de Cambridge, servait à éviter aux chercheurs un déplacement inutile vers cet appareil vide.|The first webcam, at the University of Cambridge, spared researchers a wasted trip to this appliance when it was empty.|la cafetière|the coffee pot (coffee maker)
+1|M|Quel langage créé par James Gosling utilise la JVM et des fichiers .class ?|Which language created by James Gosling uses the JVM and .class files?|Java|Java
+2|M|Quel langage informatique reconnaît-on à ses requêtes SELECT et WHERE ?|Which computing language is recognizable by its SELECT and WHERE queries?|SQL|SQL
+3|M|Quel langage informatique reconnaît-on à ses feuilles de style avec color et padding ?|Which computing language is recognizable by its style sheets with color and padding?|CSS|CSS
+4|M|Quel langage informatique reconnaît-on à ses fichiers .py ?|Which computing language is recognizable by its .py files?|Python|Python
+5|M|Quel langage informatique reconnaît-on à ses fichiers .rs et sa macro println! ?|Which computing language is recognizable by its .rs files and println! macro?|Rust|Rust
+1|M|Quelle action effectue normalement le raccourci Windows Ctrl+C ?|What is the usual Windows action for Ctrl+C?|copier|copy
+2|M|Quelle action effectue normalement le raccourci Windows Ctrl+Z ?|What is the usual Windows action for Ctrl+Z?|annuler|undo
+3|M|Quelle action effectue normalement le raccourci Windows Ctrl+X ?|What is the usual Windows action for Ctrl+X?|couper|cut
+4|M|Quelle action effectue normalement le raccourci Windows Alt+Tab ?|What is the usual Windows action for Alt+Tab?|changer de fenêtre|switch applications
+5|M|Quelle action effectue normalement le raccourci Windows Windows+L ?|What is the usual Windows action for Windows+L?|verrouiller la session|lock the session
+1|H|Quelle personne a créé le langage Python ?|Who created the programming language Python?|Guido van Rossum|Guido van Rossum
+2|H|Quelle personne a créé le langage JavaScript ?|Who created the programming language JavaScript?|Brendan Eich|Brendan Eich
+3|H|Quelle personne a créé le langage Swift chez Apple, initiateur du projet ?|Who created the programming language Swift at Apple, original project initiator?|Chris Lattner|Chris Lattner
+4|H|Quelle personne a créé le langage C++ ?|Who created the programming language C++?|Bjarne Stroustrup|Bjarne Stroustrup
+5|H|Quelle personne a créé le langage Ruby ?|Who created the programming language Ruby?|Yukihiro Matsumoto|Yukihiro Matsumoto
+1|M|Quel protocole sert principalement à transmettre des pages Web sans chiffrement ?|Which protocol is mainly used to transfer unencrypted web pages?|HTTP|HTTP
+2|M|Quel protocole sert principalement à expédier du courrier électronique ?|Which protocol is mainly used to send email?|SMTP|SMTP
+3|M|Quel protocole sert principalement à résoudre les noms de domaine ?|Which protocol is mainly used to resolve domain names?|DNS|DNS
+4|M|Quel protocole sert principalement à synchroniser les horloges réseau ?|Which protocol is mainly used to synchronize network clocks?|NTP|NTP
+5|M|Quel protocole sert principalement à attribuer automatiquement des adresses IP sur un réseau local ?|Which protocol is mainly used to automatically assign local IP addresses?|DHCP|DHCP
+1|D|Combien de bits comporte deux octets ?|How many bits are in two bytes?|16|16
+2|D|Combien de bits comporte un kilo-octet décimal ?|How many bits are in a decimal kilobyte?|8000|8000
+3|D|Combien de bits comporte un chiffre hexadécimal ?|How many bits are in one hexadecimal digit?|4|4
+4|D|Combien de bits comporte une adresse IPv6 ?|How many bits are in an IPv6 address?|128|128
+5|D|Combien de bits comporte une adresse MAC Ethernet classique ?|How many bits are in a standard Ethernet MAC address?|48|48

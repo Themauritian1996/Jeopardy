@@ -76,3 +76,28 @@
 F|M|En finale du Mondial 1930, l'Argentine et l'Uruguay n'ont pu s'entendre sur cet objet; on en a donc changé à la mi-temps.|In the 1930 World Cup final, Argentina and Uruguay could not agree on this object, so a different one was used in each half.|le ballon|the ball
 F|H|Après Mário Zagallo et Franz Beckenbauer, il est devenu en 2018 le troisième homme champion du monde comme joueur et comme entraîneur.|In 2018, he joined Mário Zagallo and Franz Beckenbauer as the only men to win the World Cup as both player and coach.|Didier Deschamps|Didier Deschamps
 F|N|De 1930 à 2022, une seule nation a participé à toutes les phases finales de la Coupe du monde masculine sans en manquer une.|From 1930 to 2022, only one nation took part in every single men's World Cup finals without missing any.|le Brésil|Brazil
+1|N|Quel pays a remporté la Coupe du monde masculine de soccer en 1966 ?|Which country won the men's World Cup in 1966?|Angleterre|England
+2|N|Quel pays a organisé la Coupe du monde masculine de soccer en 2010 ?|Which country hosted the 2010 men’s World Cup?|Afrique du Sud|South Africa
+3|N|Quel pays a atteint la finale du Mondial masculin pour la première fois en 2018 ?|Which country reached its first men’s World Cup final in 2018?|Croatie|Croatia
+4|N|Quel pays a remporté la Coupe du monde masculine de soccer en 1982 ?|Which country won the men's World Cup in 1982?|Italie|Italy
+5|N|Quel pays a remporté la Coupe du monde masculine de soccer en 1974 ?|Which country won the men's World Cup in 1974?|Allemagne de l’Ouest|West Germany
+1|G|Avec quel club Lionel Messi a-t-il remporté la Ligue des champions en 2015 ?|With which club did Lionel Messi win the Champions League in 2015?|FC Barcelone|FC Barcelona
+2|G|Avec quel club Cristiano Ronaldo a-t-il remporté la Ligue des champions en 2008 ?|With which club did Cristiano Ronaldo win the Champions League in 2008?|Manchester United|Manchester United
+3|G|Avec quel club Didier Drogba a-t-il remporté la Ligue des champions en 2012 ?|With which club did Didier Drogba win the Champions League in 2012?|Chelsea|Chelsea
+4|G|Avec quel club Steven Gerrard a-t-il remporté la Ligue des champions en 2005 ?|With which club did Steven Gerrard win the Champions League in 2005?|Liverpool|Liverpool
+5|G|Quel club José Mourinho a-t-il mené au titre en Ligue des champions en 2004 ?|Which club did José Mourinho lead to the 2004 Champions League title?|FC Porto|FC Porto
+1|V|Dans quelle ville se trouve le stade Wembley ?|Which city is home to the Wembley stadium?|Londres|London
+2|V|Dans quelle ville se trouve le stade Santiago Bernabéu ?|Which city is home to the Santiago Bernabéu stadium?|Madrid|Madrid
+3|V|Dans quelle ville se trouve le stade San Siro ?|Which city is home to the San Siro stadium?|Milan|Milan
+4|V|Dans quelle ville se trouve le stade Maracanã ?|Which city is home to the Maracanã stadium?|Rio de Janeiro|Rio de Janeiro
+5|V|Dans quelle ville se trouve le stade La Bombonera ?|Which city is home to the La Bombonera stadium?|Buenos Aires|Buenos Aires
+1|H|Qui a remporté le Ballon d’or masculin en 2023 ?|Who won the men's Ballon d’Or in 2023?|Lionel Messi|Lionel Messi
+2|H|Qui a remporté le Ballon d’or masculin en 2022 ?|Who won the men's Ballon d’Or in 2022?|Karim Benzema|Karim Benzema
+3|H|Qui a remporté le Ballon d’or masculin en 2005 ?|Who won the men's Ballon d’Or in 2005?|Ronaldinho|Ronaldinho
+4|H|Qui a remporté le Ballon d’or masculin en 2007 ?|Who won the men's Ballon d’Or in 2007?|Kaká|Kaká
+5|H|Qui a remporté le Ballon d’or masculin en 2004 ?|Who won the men's Ballon d’Or in 2004?|Andriy Shevchenko|Andriy Shevchenko
+1|N|Quelle sélection nationale masculine surnomme-t-on « les Oranje » ?|Which men's national team is known as “Oranje”?|Pays-Bas|Netherlands
+2|N|Quelle sélection nationale masculine surnomme-t-on « la Roja en Europe » ?|Which men's national team is known as “La Roja in Europe”?|Espagne|Spain
+3|N|Quelle sélection nationale masculine surnomme-t-on « les Diables rouges en Europe » ?|Which men's national team is known as “the Red Devils in Europe”?|Belgique|Belgium
+4|N|Quelle sélection nationale masculine surnomme-t-on « les Lions indomptables » ?|Which men's national team is known as “the Indomitable Lions”?|Cameroun|Cameroon
+5|N|Quelle sélection nationale masculine surnomme-t-on « les Black Stars » ?|Which men's national team is known as “the Black Stars”?|Ghana|Ghana

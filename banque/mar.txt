@@ -76,3 +76,28 @@
 F|E|En 1969, Salvador Dalí a dessiné le logo en forme de marguerite de cette marque espagnole de sucettes.|In 1969, Salvador Dalí designed the daisy-shaped logo of this Spanish lollipop brand.|Chupa Chups|Chupa Chups
 F|E|Une flèche pointant vers la droite se cache entre deux lettres du logo violet et orange de cette entreprise de Memphis.|An arrow pointing right hides between two letters in the purple and orange logo of this Memphis company.|FedEx|FedEx
 F|E|Fondée à Kyoto en 1889 pour fabriquer des cartes à jouer, cette entreprise doit surtout sa fortune à un plombier.|Founded in Kyoto in 1889 to make playing cards, this company owes most of its fortune to a plumber.|Nintendo|Nintendo
+1|N|Dans quel pays la marque Toyota a-t-elle vu le jour ?|Where did the brand Toyota originate?|Japon|Japan
+2|N|Dans quel pays la marque LEGO a-t-elle vu le jour ?|Where did the brand LEGO originate?|Danemark|Denmark
+3|N|Dans quel pays la marque Nokia a-t-elle vu le jour ?|Where did the brand Nokia originate?|Finlande|Finland
+4|N|Dans quel pays la marque Spotify a-t-elle vu le jour ?|Where did the brand Spotify originate?|Suède|Sweden
+5|N|Dans quel État actuel se trouve Zlín, ville où la marque Bata est née en 1894 ?|Which modern country includes Zlín, the birthplace of Bata in 1894?|Tchéquie|Czechia
+1|M|Quel constructeur automobile produit le modèle Mustang ?|Which carmaker produces the Mustang?|Ford|Ford
+2|M|Quel constructeur automobile produit le modèle Corolla ?|Which carmaker produces the Corolla?|Toyota|Toyota
+3|M|Quel constructeur automobile produit le modèle Civic ?|Which carmaker produces the Civic?|Honda|Honda
+4|M|Quel constructeur automobile produit le modèle Tucson ?|Which carmaker produces the Tucson?|Hyundai|Hyundai
+5|M|Quel constructeur automobile produit le modèle Outback ?|Which carmaker produces the Outback?|Subaru|Subaru
+1|M|Quelle entreprise commercialise la gamme Galaxy ?|Which company markets the Galaxy line?|Samsung|Samsung
+2|M|Quelle entreprise commercialise la gamme Kindle ?|Which company markets the Kindle line?|Amazon|Amazon
+3|M|Quelle entreprise commercialise la gamme ThinkPad depuis 2005 ?|Which company markets the ThinkPad since 2005 line?|Lenovo|Lenovo
+4|M|Quelle entreprise commercialise la gamme Surface ?|Which company markets the Surface line?|Microsoft|Microsoft
+5|M|Quelle entreprise commercialise la gamme Walkman ?|Which company markets the Walkman line?|Sony|Sony
+1|H|Qui a cofondé cette entreprise, Apple, avec Wozniak et Ronald Wayne ?|Name a well-known co-founder of Apple with Wozniak and Ronald Wayne.|Steve Jobs|Steve Jobs
+2|H|Qui a cofondé cette entreprise, Microsoft avec Paul Allen ?|Name a well-known co-founder of Microsoft with Paul Allen.|Bill Gates|Bill Gates
+3|H|Qui a cofondé cette entreprise, Google avec Sergey Brin ?|Name a well-known co-founder of Google with Sergey Brin.|Larry Page|Larry Page
+4|H|Qui a cofondé cette entreprise, Nike avec Bill Bowerman ?|Name a well-known co-founder of Nike with Bill Bowerman.|Phil Knight|Phil Knight
+5|H|Qui a cofondé cette entreprise, Netflix avec Marc Randolph ?|Name a well-known co-founder of Netflix with Marc Randolph.|Reed Hastings|Reed Hastings
+1|M|Quelle marque utilise ce symbole dans son logo, un fantôme blanc sur fond jaune ?|Which brand uses this logo symbol, a white ghost on yellow?|Snapchat|Snapchat
+2|M|Quelle marque utilise ce symbole dans son logo, un chat noir aux tentacules sur une plateforme de code ?|Which brand uses this logo symbol, a black tentacled cat on a code platform?|GitHub|GitHub
+3|M|Quelle marque utilise ce symbole dans son logo, deux taureaux face à face sur une canette ?|Which brand uses this logo symbol, two charging cattle on a can?|Red Bull|Red Bull
+4|M|Quelle marque utilise ce symbole dans son logo, une couronne à cinq branches sur des montres suisses ?|Which brand uses this logo symbol, a five-point crown on Swiss watches?|Rolex|Rolex
+5|M|Quelle marque utilise ce symbole dans son logo, un paon multicolore à la télévision américaine ?|Which brand uses this logo symbol, a colourful peacock on US television?|NBC|NBC

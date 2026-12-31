@@ -76,3 +76,28 @@
 F|M|En additionnant les valeurs d'un paquet de 52 cartes (valet 11, dame 12, roi 13), on obtient 364, soit un de moins que la durée de ceci en jours.|Add up a 52-card deck, with jacks as 11, queens as 12 and kings as 13, and you get 364, one short of the number of days in this.|une année (un an)|a year
 F|M|Dans un jeu de cartes de modèle anglais, trois des rois ont une moustache; seul celui de cette couleur n'en porte pas.|In a standard English-pattern deck, three of the kings have moustaches; only the king of this suit does not.|le cœur|hearts
 F|D|Sur un dé ordinaire, les points de deux faces opposées donnent toujours ce total.|On an ordinary die, the dots on any two opposite sides always add up to this total.|sept|seven
+1|O|Quel jeu de société associe-t-on à une prison et la case Départ ?|Which tabletop game features jail and Go?|Monopoly|Monopoly
+2|O|Quel jeu de société associe-t-on à quatre maladies à guérir ensemble ?|Which tabletop game features four diseases to cure together?|Pandemic|Pandemic
+3|O|Quel jeu de société associe-t-on à des wagons et des billets de destination ?|Which tabletop game features plastic trains and route cards?|Les Aventuriers du rail|Ticket to Ride
+4|O|Quel jeu de société associe-t-on à des tuiles de paysage et des meeples médiévaux ?|Which tabletop game features landscape tiles and medieval meeples?|Carcassonne|Carcassonne
+5|O|Quel jeu de société associe-t-on à des oiseaux à attirer dans trois habitats ?|Which tabletop game features birds to attract to three habitats?|Wingspan|Wingspan
+1|D|Combien y a-t-il de pièces au total au début d’une partie d’échecs ?|How many total pieces at the start of chess are there?|32|32
+2|D|Combien y a-t-il de pions par camp au début d’une partie d’échecs ?|How many pawns per side at the start of chess are there?|8|8
+3|D|Combien y a-t-il de points au total sur un dé standard à six faces ?|How many total pips on a standard six-sided die are there?|21|21
+4|D|Combien y a-t-il de dominos dans un jeu double-six ?|How many tiles in a double-six domino set are there?|28|28
+5|D|Combien y a-t-il d’intersections sur un goban de 19 lignes par côté ?|How many intersections on a 19-by-19 Go board are there?|361|361
+1|H|Qui a conçu le jeu de société « Catan » ?|Who designed the board game “Catan”?|Klaus Teuber|Klaus Teuber
+2|H|Qui a conçu le jeu de société « Les Aventuriers du rail » ?|Who designed the board game “Ticket to Ride”?|Alan R. Moon|Alan R. Moon
+3|H|Qui a conçu le jeu de société « Pandemic » ?|Who designed the board game “Pandemic”?|Matt Leacock|Matt Leacock
+4|H|Qui a conçu le jeu de société « 7 Wonders » ?|Who designed the board game “7 Wonders”?|Antoine Bauza|Antoine Bauza
+5|H|Qui a conçu le jeu de société « Agricola » ?|Who designed the board game “Agricola”?|Uwe Rosenberg|Uwe Rosenberg
+1|D|Sur un échiquier, combien de cases blanches y a-t-il sur une seule rangée ?|How many white squares are in a single row on a chessboard?|4|4
+2|M|Quelle pièce d’échecs peut se déplacer uniquement en diagonale sans limite de distance ?|Which chess piece can move only diagonally with unlimited range?|fou|bishop
+3|M|Quelle pièce d’échecs peut être promue en arrivant au bout ?|Which chess piece can be promoted on reaching the last rank?|pion|pawn
+4|M|Quelle pièce d’échecs peut roquer en se déplaçant de deux cases vers une tour ?|Which chess piece can castle by moving two squares toward a rook?|roi|king
+5|M|Quelle pièce d’échecs peut contrôler jusqu’à 27 cases depuis le centre ?|Which chess piece can control up to 27 squares from the centre?|dame|queen
+1|O|Quel jeu reconnaît-on à cette règle, retirer un bloc et le poser au sommet sans faire tomber la tour ?|Which game has this rule, move a block to the top without toppling the tower?|Jenga|Jenga
+2|O|Quel jeu reconnaît-on à cette règle, annoncer un mot en italien quand il ne reste qu’une carte ?|Which game has this rule, say an Italian word with one card left?|Uno|Uno
+3|O|Quel jeu reconnaît-on à cette règle, trouver le seul symbole commun entre deux cartes rondes ?|Which game has this rule, find the only matching symbol on two round cards?|Dobble|Spot It!
+4|O|Quel jeu reconnaît-on à cette règle, placer des cartes numérotées en ordre croissant sans communiquer ?|Which game has this rule, play numbered cards in ascending order without communicating?|The Mind|The Mind
+5|O|Quel jeu reconnaît-on à cette règle, faire deviner un mot en supprimant les indices identiques des autres joueurs ?|Which game has this rule, guess a word after matching clues are removed?|Just One|Just One

@@ -76,3 +76,28 @@
 F|L|Sa structure s'est effondrée deux fois pendant sa construction, en 1907 et en 1916. Il détient toujours le record de portée des ouvrages cantilever.|It collapsed twice while being built, in 1907 and 1916, yet still holds the record for the longest cantilever span.|le pont de Québec|Quebec Bridge
 F|L|Le chocolatier français Henri Menier acheta en 1895 cette terre du golfe, plus grande que l'Île-du-Prince-Édouard, et y amena des cerfs.|In 1895, French chocolate maker Henri Menier bought this land in the Gulf, bigger than P.E.I., and brought in deer.|l'île d'Anticosti|Anticosti Island
 F|L|Le Grand Prix du Canada de F1 s'y est installé en 1978, mais ce lieu n'existait pas en 1960 : on l'a créé avec la terre du métro, entre autres, pour l'Expo 67.|Formula 1's Canadian Grand Prix moved here in 1978, yet it didn't exist in 1960: it was built for Expo 67, partly with rock dug out for the metro.|l'île Notre-Dame|Notre Dame Island
+1|V|Dans quelle ville du Québec se trouve le Biodôme ?|Which Quebec city is home to the Biodome?|Montréal|Montreal
+2|V|Dans quelle ville du Québec se trouve le pont Laviolette côté nord ?|Which Quebec city is home to the north end of Laviolette Bridge?|Trois-Rivières|Trois-Rivières
+3|V|Dans quelle ville du Québec se trouve le Cosmodôme ?|Which Quebec city is home to the Cosmodome?|Laval|Laval
+4|V|Dans quelle ville du Québec se trouve le fort de la rivière Richelieu qui porte le nom de saint Louis avant 1709 ?|Which Quebec city is home to the historic fort on the Richelieu, formerly Fort Saint-Louis?|Chambly|Chambly
+5|V|Dans quelle ville du Québec se trouve la Cité de l’énergie ?|Which Quebec city is home to the Cité de l’énergie?|Shawinigan|Shawinigan
+1|H|Qui était premier ministre du Québec en avril 2020 ?|Who was Quebec premier in April 2020?|François Legault|François Legault
+2|H|Qui était premier ministre du Québec en 2013 ?|Who was Quebec premier in 2013?|Pauline Marois|Pauline Marois
+3|H|Qui était premier ministre du Québec en 1980 ?|Who was Quebec premier in 1980?|René Lévesque|René Lévesque
+4|H|Qui était premier ministre du Québec en 1998 ?|Who was Quebec premier in 1998?|Lucien Bouchard|Lucien Bouchard
+5|H|Qui était premier ministre du Québec en 1938 ?|Who was Quebec premier in 1938?|Maurice Duplessis|Maurice Duplessis
+1|V|Dans quelle ville québécoise se tient le festival de montgolfières en Montérégie ?|Which Quebec city hosts the Montérégie hot-air balloon festival?|Saint-Jean-sur-Richelieu|Saint-Jean-sur-Richelieu
+2|V|Dans quelle ville québécoise se tient le festival REGARD à Chicoutimi, nom de la ville ?|Which Quebec city hosts the REGARD festival, borough of Chicoutimi?|Saguenay|Saguenay
+3|V|Dans quelle ville québécoise se tient le Festival western en Mauricie, célèbre pour son rodéo ?|Which Quebec city hosts the famous Mauricie western festival with a rodeo?|Saint-Tite|Saint-Tite
+4|V|Dans quelle ville québécoise se tient le Festival international de la chanson en Haute-Yamaska ?|Which Quebec city hosts the international song festival in Haute-Yamaska?|Granby|Granby
+5|V|Dans quelle ville québécoise se tient le Festival du cinéma international en Abitibi-Témiscamingue ?|Which Quebec city hosts the international film festival in Abitibi-Témiscamingue?|Rouyn-Noranda|Rouyn-Noranda
+1|D|En quelle année au Québec a eu lieu la crise du verglas de janvier à Montréal ?|In what year did Quebec see the major January ice storm in Montreal?|1998|1998
+2|D|En quelle année au Québec a eu lieu la tenue des Jeux olympiques à Montréal ?|In what year did Quebec see the Olympic Games in Montreal?|1976|1976
+3|D|En quelle année au Québec a eu lieu l’Exposition universelle organisée pour le centenaire du Canada ?|In what year did Quebec see the World Expo celebrating Canada's centennial?|1967|1967
+4|D|En quelle année au Québec a eu lieu l’adoption de la Charte de la langue française ?|In what year did Quebec see the adoption of the Charter of the French Language?|1977|1977
+5|D|En quelle année au Québec a eu lieu la création d’Hydro-Québec ?|In what year did Quebec see the creation of Hydro-Québec?|1944|1944
+1|H|Qui a écrit ce roman québécois, « Les Filles de Caleb » ?|Who wrote the Quebec novel “Les Filles de Caleb”?|Arlette Cousture|Arlette Cousture
+2|H|Qui a écrit ce roman québécois, « Bonheur d’occasion » ?|Who wrote the Quebec novel “The Tin Flute”?|Gabrielle Roy|Gabrielle Roy
+3|H|Qui a écrit ce roman québécois, « Ru » ?|Who wrote the Quebec novel “Ru”?|Kim Thúy|Kim Thúy
+4|H|Qui a écrit ce roman québécois, « L’Avalée des avalés » ?|Who wrote the Quebec novel “The Swallower Swallowed”?|Réjean Ducharme|Réjean Ducharme
+5|H|Qui a écrit ce roman québécois, « Kamouraska » ?|Who wrote the Quebec novel “Kamouraska”?|Anne Hébert|Anne Hébert

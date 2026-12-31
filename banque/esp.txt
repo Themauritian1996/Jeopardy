@@ -76,3 +76,28 @@
 F|M|En 1971, Alan Shepard a pratiqué ce sport sur la Lune, avec un fer bricolé et deux balles.|In 1971, Alan Shepard played this sport on the Moon using a makeshift iron and two balls.|le golf|golf
 F|H|Titania, Obéron, Miranda, Juliette : la plupart des lunes d'Uranus portent des noms de personnages créés par cet auteur.|Titania, Oberon, Miranda, Juliet: most of the moons of Uranus are named after characters created by this writer.|William Shakespeare|William Shakespeare
 F|L|Elle tourne si lentement sur elle-même que son jour dure plus longtemps que son année.|It spins so slowly that its day lasts longer than its year.|Vénus|Venus
+1|M|De quelle planète Phobos est-il un satellite naturel ?|Which planet does Phobos orbit?|Mars|Mars
+2|M|De quelle planète Titan est-il un satellite naturel ?|Which planet does Titan orbit?|Saturne|Saturn
+3|M|De quelle planète Ganymède est-il un satellite naturel ?|Which planet does Ganymede orbit?|Jupiter|Jupiter
+4|M|De quelle planète Triton est-il un satellite naturel ?|Which planet does Triton orbit?|Neptune|Neptune
+5|M|De quelle planète Obéron est-il un satellite naturel ?|Which planet does Oberon orbit?|Uranus|Uranus
+1|M|Dans quelle constellation trouve-t-on l’étoile Bételgeuse ?|In which constellation is Betelgeuse?|Orion|Orion
+2|M|Dans quelle constellation trouve-t-on l’étoile Polaire ?|In which constellation is Polaris?|Petite Ourse|Ursa Minor
+3|M|Dans quelle constellation trouve-t-on l’étoile Sirius ?|In which constellation is Sirius?|Grand Chien|Canis Major
+4|M|Dans quelle constellation trouve-t-on l’étoile Véga ?|In which constellation is Vega?|Lyre|Lyra
+5|M|Dans quelle constellation trouve-t-on l’étoile Aldébaran ?|In which constellation is Aldebaran?|Taureau|Taurus
+1|D|En quelle année a eu lieu le premier vol de Youri Gagarine ?|In which year did this happen, Gagarin’s first flight?|1961|1961
+2|D|En quelle année a eu lieu le lancement de Spoutnik 1 ?|In which year did this happen, the launch of Sputnik 1?|1957|1957
+3|D|En quelle année a eu lieu le lancement du télescope James-Webb ?|In which year did this happen, the James Webb telescope launch?|2021|2021
+4|D|En quelle année a eu lieu le lancement du télescope Hubble ?|In which year did this happen, the Hubble telescope launch?|1990|1990
+5|D|En quelle année a eu lieu le premier vol de la navette Columbia ?|In which year did this happen, the first flight of Columbia?|1981|1981
+1|H|Quel astronaute ou cosmonaute associe-t-on au commandement d’Apollo 13 ?|Which astronaut or cosmonaut is associated with commanding Apollo 13?|Jim Lovell|Jim Lovell
+2|H|Quel astronaute ou cosmonaute associe-t-on à la première femme à commander la Station spatiale internationale ?|Which astronaut or cosmonaut is associated with the first female ISS commander?|Peggy Whitson|Peggy Whitson
+3|H|Quel astronaute ou cosmonaute associe-t-on au premier Canadien à sortir dans l’espace en 2001 ?|Which astronaut or cosmonaut is associated with the first Canadian spacewalker?|Chris Hadfield|Chris Hadfield
+4|H|Quel astronaute ou cosmonaute associe-t-on à la première sortie extravéhiculaire humaine ?|Which astronaut or cosmonaut is associated with the first human spacewalk?|Alexeï Leonov|Alexei Leonov
+5|H|Quel astronaute ou cosmonaute associe-t-on à la dernière personne à marcher sur la Lune lors d’Apollo 17 ?|Which astronaut or cosmonaut is associated with the last person to walk on the Moon during Apollo 17?|Eugene Cernan|Eugene Cernan
+1|M|Quelle mission ou sonde spatiale a été la première mission habitée en orbite lunaire ?|Which mission or probe first carried humans into lunar orbit?|Apollo 8|Apollo 8
+2|M|Quelle mission ou sonde spatiale a largué Huygens vers Titan ?|Which mission or probe released Huygens toward Titan?|Cassini|Cassini
+3|M|Quelle mission ou sonde spatiale a été placée en orbite polaire autour de Jupiter en 2016 ?|Which mission or probe entered polar orbit around Jupiter in 2016?|Juno|Juno
+4|M|Quelle mission ou sonde spatiale a survolé Uranus puis Neptune ?|Which mission or probe flew by Uranus and Neptune?|Voyager 2|Voyager 2
+5|M|Quelle mission ou sonde spatiale a percuté Dimorphos en 2022 ?|Which mission or probe struck Dimorphos in 2022?|DART|DART

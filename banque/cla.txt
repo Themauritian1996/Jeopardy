@@ -76,3 +76,28 @@
 F|H|Professeur de Beethoven, de Schubert et de Liszt, ce compositeur italien doit pourtant sa renommée à une fausse histoire d'empoisonnement.|He taught Beethoven, Schubert and Liszt, yet this Italian composer owes his fame to a false story about a poisoning.|Antonio Salieri|Antonio Salieri
 F|O|D'abord dédiée à Napoléon, cette œuvre de Beethoven a perdu sa dédicace quand le général s'est proclamé empereur.|Originally dedicated to Napoleon, this Beethoven work lost its dedication when the general proclaimed himself emperor.|la Symphonie héroïque (la Troisième)|the Eroica Symphony (the Third)
 F|M|Dans une œuvre de John Cage datant de 1952, les musiciens n'ont que ceci à offrir pendant 4 minutes 33 secondes.|In a 1952 work by John Cage, this is all the musicians have to offer for 4 minutes and 33 seconds.|le silence|silence
+1|H|Qui a composé l’opéra « La Flûte enchantée » ?|Who composed the opera “The Magic Flute”?|Wolfgang Amadeus Mozart|Wolfgang Amadeus Mozart
+2|H|Qui a composé l’opéra « Carmen » ?|Who composed the opera “Carmen”?|Georges Bizet|Georges Bizet
+3|H|Qui a composé l’opéra « La Traviata » ?|Who composed the opera “La Traviata”?|Giuseppe Verdi|Giuseppe Verdi
+4|H|Qui a composé l’opéra « Tosca » ?|Who composed the opera “Tosca”?|Giacomo Puccini|Giacomo Puccini
+5|H|Qui a composé l’opéra « Wozzeck » ?|Who composed the opera “Wozzeck”?|Alban Berg|Alban Berg
+1|M|De quel instrument jouait principalement Louis Armstrong ?|What was the primary instrument of Louis Armstrong?|trompette|trumpet
+2|M|De quel instrument jouait principalement Itzhak Perlman ?|What was the primary instrument of Itzhak Perlman?|violon|violin
+3|M|De quel instrument jouait principalement John Coltrane ?|What was the primary instrument of John Coltrane?|saxophone|saxophone
+4|M|De quel instrument jouait principalement Glenn Gould ?|What was the primary instrument of Glenn Gould?|piano|piano
+5|M|De quel instrument jouait principalement Benny Goodman ?|What was the primary instrument of Benny Goodman?|clarinette|clarinet
+1|H|Qui a composé l’œuvre orchestrale « Les Quatre Saisons » ?|Who composed the orchestral work “The Four Seasons”?|Antonio Vivaldi|Antonio Vivaldi
+2|H|Qui a composé l’œuvre orchestrale « Boléro » ?|Who composed the orchestral work “Boléro”?|Maurice Ravel|Maurice Ravel
+3|H|Qui a composé l’œuvre orchestrale « Le Sacre du printemps » ?|Who composed the orchestral work “The Rite of Spring”?|Igor Stravinsky|Igor Stravinsky
+4|H|Qui a composé l’œuvre orchestrale « Les Planètes » ?|Who composed the orchestral work “The Planets”?|Gustav Holst|Gustav Holst
+5|H|Qui a composé l’œuvre orchestrale « La Mer » ?|Who composed the orchestral work “La Mer”?|Claude Debussy|Claude Debussy
+1|N|Dans quel pays actuel est né Beethoven ?|In which present-day country was Beethoven born?|Allemagne|Germany
+2|N|Dans quel pays actuel est né Mozart ?|In which present-day country was Mozart born?|Autriche|Austria
+3|N|Dans quel pays actuel est né Chopin ?|In which present-day country was Chopin born?|Pologne|Poland
+4|N|Dans quel pays actuel est né Liszt ?|In which present-day country was Liszt born?|Autriche|Austria
+5|N|Dans quel pays actuel est né Mahler ?|In which present-day country was Mahler born?|Tchéquie|Czechia
+1|H|Quelle chanteuse de jazz a enregistré un célèbre disque en duo avec Louis Armstrong en 1956 ?|Which jazz singer recorded a famous duet album with Louis Armstrong in 1956?|Ella Fitzgerald|Ella Fitzgerald
+2|H|Quel contrebassiste a enregistré en 1959 un album dont le titre se termine par Ah Um ?|Which double bassist released a 1959 album whose title ends in Ah Um?|Charles Mingus|Charles Mingus
+3|H|Quel artiste de jazz a enregistré l’album « Time Out, à la tête de son quartet » ?|Which jazz artist recorded “Time Out as quartet leader”?|Dave Brubeck|Dave Brubeck
+4|H|Quel artiste de jazz a enregistré l’album « The Köln Concert » ?|Which jazz artist recorded “The Köln Concert”?|Keith Jarrett|Keith Jarrett
+5|H|Quel artiste de jazz a enregistré l’album « Head Hunters » ?|Which jazz artist recorded “Head Hunters”?|Herbie Hancock|Herbie Hancock

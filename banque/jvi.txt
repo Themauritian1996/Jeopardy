@@ -76,3 +76,28 @@
 F|M|En cachant son nom dans une pièce secrète du jeu Adventure, Warren Robinett a popularisé ce type de surprise, associé à une fête du printemps.|By hiding his name in a secret room of the game Adventure, Warren Robinett helped popularize this kind of surprise, linked to a spring holiday.|un œuf de Pâques (easter egg)|an Easter egg
 F|H|Ce personnage devait son nom de Jumpman à sa principale habileté, avant qu'on le rebaptise d'après le propriétaire d'un entrepôt.|First called Jumpman for his main skill, this character was reportedly renamed after the landlord of a warehouse.|Mario|Mario
 F|O|En 1993, le cosmonaute Aleksandr Serebrov s'est détendu avec ce jeu soviétique sur un Game Boy, à bord de la station Mir.|In 1993, cosmonaut Aleksandr Serebrov unwound aboard the Mir space station with this Soviet creation on his Game Boy.|Tetris|Tetris
+1|O|Dans quelle franchise de jeux vidéo visite-t-on le royaume Champignon ?|Which video game franchise features the Mushroom Kingdom?|Super Mario|Super Mario
+2|O|Dans quelle franchise de jeux vidéo visite-t-on Hyrule ?|Which video game franchise features Hyrule?|The Legend of Zelda|The Legend of Zelda
+3|O|Dans quelle franchise de jeux vidéo visite-t-on la région de Kanto et le Bourg Palette ?|Which video game franchise features Kanto and Pallet Town?|Pokémon|Pokémon
+4|O|Dans quelle franchise de jeux vidéo visite-t-on la région de Bordeciel en Tamriel ?|Which video game franchise features the province of Skyrim in Tamriel?|The Elder Scrolls|The Elder Scrolls
+5|O|Dans quelle franchise de jeux vidéo visite-t-on la cité de Midgar ?|Which video game franchise features the city of Midgar?|Final Fantasy|Final Fantasy
+1|G|Quel studio a développé le jeu « Minecraft » ?|Which studio developed “Minecraft”?|Mojang|Mojang
+2|G|Quel studio a développé le jeu « Fortnite » ?|Which studio developed “Fortnite”?|Epic Games|Epic Games
+3|G|Quel studio a développé le jeu « Elden Ring » ?|Which studio developed “Elden Ring”?|FromSoftware|FromSoftware
+4|G|Quel studio a développé le jeu « Stardew Valley, pseudonyme du créateur solo » ?|Which studio developed “Stardew Valley, solo creator’s alias”?|ConcernedApe|ConcernedApe
+5|G|Quel studio a développé le jeu « Hollow Knight » ?|Which studio developed “Hollow Knight”?|Team Cherry|Team Cherry
+1|W|Comment se nomme le compagnon en forme de casquette dans Super Mario Odyssey ?|What is the name of the hat companion in Super Mario Odyssey?|Cappy|Cappy
+2|W|Quel est le nom du héros jouable de « Horizon Zero Dawn » ?|Who is the playable hero of “Horizon Zero Dawn”?|Aloy|Aloy
+3|W|Quel est le nom du héros jouable de « God of War en 2005 » ?|Who is the playable hero of “God of War in 2005”?|Kratos|Kratos
+4|W|Quel est le nom du héros jouable de « Red Dead Redemption 2 avant l’épilogue » ?|Who is the playable hero of “Red Dead Redemption 2 before the epilogue”?|Arthur Morgan|Arthur Morgan
+5|W|Quel est le nom du héros jouable de « The Witcher 3, le sorceleur principal » ?|Who is the playable hero of “The Witcher 3, the main witcher”?|Geralt de Riv|Geralt of Rivia
+1|H|Quel créateur de jeux vidéo est associé à Mario et Donkey Kong ?|Which game creator is associated with Mario and Donkey Kong?|Shigeru Miyamoto|Shigeru Miyamoto
+2|H|Quel créateur de jeux vidéo est associé à Tetris en 1984 ?|Which game creator is associated with Tetris in 1984?|Alexeï Pajitnov|Alexey Pajitnov
+3|H|Quel créateur de jeux vidéo est associé à Dark Souls et Elden Ring ?|Which game creator is associated with Dark Souls and Elden Ring?|Hidetaka Miyazaki|Hidetaka Miyazaki
+4|H|Quel créateur de jeux vidéo est associé à Les Sims et SimCity ?|Which game creator is associated with The Sims and SimCity?|Will Wright|Will Wright
+5|H|Quel créateur de jeux vidéo est associé à Undertale et Deltarune ?|Which game creator is associated with Undertale and Deltarune?|Toby Fox|Toby Fox
+1|O|Sur quelle console est sorti initialement « le jeu de sport à détection de mouvements fourni en 2006 » ?|Which gaming system originally hosted “the 2006 motion sports launch game”?|Wii|Wii
+2|O|Sur quelle console est sorti initialement « The Legend of Zelda: Ocarina of Time » ?|Which gaming system originally hosted “The Legend of Zelda: Ocarina of Time”?|Nintendo 64|Nintendo 64
+3|O|Sur quelle console est sorti initialement « Pokémon Rouge au Japon » ?|Which gaming system originally hosted “Pokémon Red in Japan”?|Game Boy|Game Boy
+4|O|Sur quelle console est sorti initialement « Super Mario Sunshine » ?|Which gaming system originally hosted “Super Mario Sunshine”?|GameCube|GameCube
+5|O|Sur quelle console est sorti initialement « Splatoon en 2015 » ?|Which gaming system originally hosted “Splatoon in 2015”?|Wii U|Wii U

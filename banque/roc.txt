@@ -76,3 +76,28 @@
 F|O|En 1971, Don McLean a consacré plus de huit minutes à l'écrasement d'avion qui a tué Buddy Holly, dans cette chanson au titre de dessert.|In 1971, Don McLean spent more than eight minutes on the plane crash that killed Buddy Holly, in this song named after a dessert.|American Pie|American Pie
 F|H|Cet ancien réparateur de radios a créé la Telecaster et la Stratocaster sans jamais vraiment apprendre à jouer de la guitare.|This former radio repairman created the Telecaster and the Stratocaster without ever really learning to play the guitar.|Leo Fender|Leo Fender
 F|M|Jimi Hendrix, Janis Joplin, Jim Morrison, Kurt Cobain et Amy Winehouse font tous partie de ce triste regroupement qui porte un nombre.|Jimi Hendrix, Janis Joplin, Jim Morrison, Kurt Cobain and Amy Winehouse are all members of this sad group named after a number.|le Club des 27|the 27 Club
+1|H|Qui chantait au sein du groupe U2, nom de scène du chanteur ?|Who sang lead for U2, lead vocalist’s stage name?|Bono|Bono
+2|H|Qui chantait au sein du groupe Nirvana sur Nevermind ?|Who sang lead for Nirvana on Nevermind?|Kurt Cobain|Kurt Cobain
+3|H|Qui chantait au sein du groupe The Doors ?|Who sang lead for The Doors?|Jim Morrison|Jim Morrison
+4|H|Qui chantait au sein du groupe Led Zeppelin ?|Who sang lead for Led Zeppelin?|Robert Plant|Robert Plant
+5|H|Qui chantait au sein du groupe R.E.M. ?|Who sang lead for R.E.M.?|Michael Stipe|Michael Stipe
+1|G|Quel groupe de rock a enregistré l’album « Abbey Road » ?|Which rock band recorded “Abbey Road”?|The Beatles|The Beatles
+2|G|Quel groupe de rock a enregistré l’album « Hotel California » ?|Which rock band recorded “Hotel California”?|Eagles|Eagles
+3|G|Quel groupe de rock a enregistré l’album « Back in Black » ?|Which rock band recorded “Back in Black”?|AC/DC|AC/DC
+4|G|Quel groupe de rock a enregistré l’album « London Calling » ?|Which rock band recorded “London Calling”?|The Clash|The Clash
+5|G|Quel groupe de rock a enregistré l’album « The Joshua Tree » ?|Which rock band recorded “The Joshua Tree”?|U2|U2
+1|V|Dans quelle ville le groupe The Beatles s’est-il formé ?|In which city did The Beatles form?|Liverpool|Liverpool
+2|V|Dans quelle ville le groupe Nirvana dans l’État de Washington s’est-il formé ?|In which city did Nirvana in Washington State form?|Aberdeen|Aberdeen
+3|V|Dans quelle ville le groupe U2 s’est-il formé ?|In which city did U2 form?|Dublin|Dublin
+4|V|Dans quelle ville le groupe Oasis s’est-il formé ?|In which city did Oasis form?|Manchester|Manchester
+5|V|Dans quelle ville le groupe Black Sabbath s’est-il formé ?|In which city did Black Sabbath form?|Birmingham|Birmingham
+1|H|À quel artiste associe-t-on ce surnom, « le King du rock and roll » ?|Which performer had the nickname “King of Rock and Roll”?|Elvis Presley|Elvis Presley
+2|H|À quel artiste associe-t-on ce surnom, « le caméléon du rock, créateur de Ziggy Stardust » ?|Which performer had the nickname “rock’s chameleon, creator of Ziggy Stardust”?|David Bowie|David Bowie
+3|H|À quel artiste associe-t-on ce surnom, « le Boss du rock américain » ?|Which performer had the nickname “The Boss in US rock”?|Bruce Springsteen|Bruce Springsteen
+4|H|À quel artiste associe-t-on ce surnom, « la Perle du blues rock, chanteuse de Me and Bobby McGee » ?|Which performer had the nickname “Pearl, singer of Me and Bobby McGee”?|Janis Joplin|Janis Joplin
+5|H|À quel artiste associe-t-on ce surnom, « Slowhand » ?|Which performer had the nickname “Slowhand”?|Eric Clapton|Eric Clapton
+1|H|Quel musicien jouait de la guitare pour Queen, avec sa Red Special ?|Which guitarist played for Queen with his Red Special?|Brian May|Brian May
+2|H|Quel musicien jouait de la guitare pour U2, nom de scène ?|Which guitarist played for U2, stage name?|The Edge|The Edge
+3|H|Quel musicien jouait de la guitare pour Guns N’ Roses, musicien au haut-de-forme ?|Which guitarist played for Guns N’ Roses wearing a top hat?|Slash|Slash
+4|H|Quel musicien jouait de la guitare pour Led Zeppelin, fondateur du groupe ?|Which guitarist played for Led Zeppelin as founder?|Jimmy Page|Jimmy Page
+5|H|Quel musicien jouait de la guitare pour The Smiths aux côtés de Morrissey ?|Which guitarist played for The Smiths alongside Morrissey?|Johnny Marr|Johnny Marr

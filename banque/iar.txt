@@ -60,3 +60,41 @@
 5|O|cla|On joue de cet instrument médiéval en tournant une manivelle.|You play this medieval instrument by turning a crank.|la vielle à roue|the hurdy-gurdy|img:Louvet Drehleier.JPG|le psaltérion=the psaltery;le luth=the lute;le rebec=the rebec
 5|O|inv|Les savants du monde islamique ont perfectionné cet instrument, qui repère la position des astres.|Scholars of the Islamic world perfected this instrument, which locates the stars.|l'astrolabe|the astrolabe|img:Khalili Collection Islamic Art sci 0430 back.jpg|le sextant=the sextant;la boussole=the compass;le cadran solaire=the sundial
 5|O|cla|Les griots d'Afrique de l'Ouest jouent de cette harpe à 21 cordes.|West African griots play this 21-string harp.|la kora|the kora|img:Kora DSC 0355.JPG|le balafon=the balafon;le djembé=the djembe;l'oud=the oud
+1|V|mon|Dans quelle ville peut-on voir ce monument ?|Where can you see this landmark?|New York|New York|img:Front view of Statue of Liberty (cropped).jpg
+2|V|mon|Dans quelle ville peut-on voir ce monument ?|Where can you see this landmark?|Rome|Rome|img:Colosseo 2020.jpg
+3|V|mon|Dans quelle ville peut-on voir ce monument ?|Where can you see this landmark?|Sydney|Sydney|img:Sydney opera house side view.jpg
+4|V|mon|Dans quelle ville peut-on voir ce monument ?|Where can you see this landmark?|Moscou|Moscow|img:Saint Basil's Cathedral in Moscow.jpg
+5|V|mon|Dans quelle ville peut-on voir ce monument ?|Where can you see this landmark?|Barcelone|Barcelona|img:Fachada de la Sagrada Familia - 2026 - a.jpg
+1|V|qc|Dans quelle ville peut-on voir ce monument ?|Where can you see this landmark?|Québec|Quebec City|img:Château Frontenac 02.jpg
+2|V|mon|Dans quelle ville peut-on voir ce monument ?|Where can you see this landmark?|Pise|Pisa|img:Italy - Pisa - Leaning Tower.jpg
+3|V|mon|Dans quelle ville peut-on voir ce monument ?|Where can you see this landmark?|Agra|Agra|img:Taj Mahal (Edited).jpeg
+4|V|qc|Dans quelle ville peut-on voir ce monument ?|Where can you see this landmark?|Montréal|Montreal|img:Habitat 67 2019 dllu 01.jpg
+5|V|mon|Dans quelle ville peut-on voir ce monument ?|Where can you see this landmark?|Himeji|Himeji|img:Himeji castle in may 2015.jpg
+1|N|mon|Dans quel pays se trouve le lieu photographié ?|In which country is this site located?|Royaume-Uni|United Kingdom|img:Stonehenge2007 07 30.jpg
+2|N|mon|Dans quel pays se trouve le lieu photographié ?|In which country is this site located?|Pérou|Peru|img:Machu Picchu, 2023 (012).jpg
+3|N|mon|Dans quel pays se trouve le lieu photographié ?|In which country is this site located?|États-Unis|United States|img:Mount Rushmore detail view (100MP).jpg
+4|N|ant|Dans quel pays se trouve le lieu photographié ?|In which country is this site located?|Chili|Chile|img:AhuTongariki.JPG
+5|N|mon|Dans quel pays se trouve le lieu photographié ?|In which country is this site located?|France|France|img:Mont-Saint-Michel vu du ciel.jpg
+1|N|mon|Dans quel pays se trouve le lieu photographié ?|In which country is this site located?|Brésil|Brazil|img:Christ the Redeemer - Cristo Redentor.jpg
+2|N|ant|Dans quel pays se trouve le lieu photographié ?|In which country is this site located?|Jordanie|Jordan|img:Al Deir Petra.JPG
+3|N|mon|Dans quel pays se trouve le lieu photographié ?|In which country is this site located?|Allemagne|Germany|img:Schloss Neuschwanstein (45 mm).jpg
+4|N|ant|Dans quel pays se trouve le lieu photographié ?|In which country is this site located?|Mexique|Mexico|img:Chichen Itza 3.jpg
+5|N|mon|Dans quel pays se trouve le lieu photographié ?|In which country is this site located?|Espagne|Spain|img:Granada - View from Mirador de San Nicolás - 02.jpg
+1|H|art|Quel artiste a réalisé cette œuvre ?|Who created this artwork?|Léonard de Vinci|Leonardo da Vinci|img:Mona Lisa, by Leonardo da Vinci, from C2RMF retouched.jpg
+2|H|art|Quel artiste a réalisé cette œuvre ?|Who created this artwork?|Vincent van Gogh|Vincent van Gogh|img:Van Gogh - Starry Night - Google Art Project.jpg
+3|H|art|Quel artiste a réalisé cette œuvre ?|Who created this artwork?|Edvard Munch|Edvard Munch|img:Edvard Munch, 1893, The Scream, oil, tempera and pastel on cardboard, 91 x 73 cm, National Gallery of Norway.jpg
+4|H|art|Quel artiste a réalisé cette œuvre ?|Who created this artwork?|Johannes Vermeer|Johannes Vermeer|img:1665 Girl with a Pearl Earring.jpg
+5|H|art|Quel artiste a réalisé cette œuvre ?|Who created this artwork?|Michel-Ange|Michelangelo|img:Michelangelo - Creation of Adam (cropped).jpg
+1|M|inv|Quel domaine évoque cette personnalité, sa théorie de la relativité ?|What field is this figure associated with, the theory of relativity?|physique|physics|img:Albert Einstein Head cleaned.jpg
+2|M|xxe|Quel domaine évoque cette personnalité, ses comédies sans dialogues ?|What field is this figure associated with, comedies without dialogue?|cinéma muet|silent film|img:Charlie Chaplin portrait Getty 1739411952.jpg
+3|M|xxe|Quel domaine évoque cette personnalité, ses traversées aux commandes d’un appareil ?|What field is this figure associated with, piloting aircraft across oceans?|aviation|aviation|img:Amelia Earhart standing under nose of her Lockheed Model 10-E Electra, small (cropped).jpg
+4|M|can|Quel domaine évoque cette personnalité, son Marathon de l’espoir, discipline sportive ?|What field is this figure associated with, the Marathon of Hope, athletic discipline?|course à pied|running|img:TerryFoxToronto19800712.JPG
+5|M|inv|Quel domaine évoque cette personnalité, son second Nobel en 1911 ?|What field is this figure associated with, the second Nobel in 1911?|chimie|chemistry|img:Marie Curie c. 1920s.jpg
+1|N|mod|Quelle nation associe-t-on à cette personne, où a-t-il été président ?|Which country is linked to this person, where was he president?|États-Unis|United States|img:Abraham Lincoln O-77 matte collodion print.jpg
+2|N|art|Quelle nation associe-t-on à cette personne, où est-elle née ?|Which country is linked to this person, where was she born?|Mexique|Mexico|img:Frida Kahlo, by Guillermo Kahlo.jpg
+3|N|xxe|Quelle nation associe-t-on à cette personne, dont il a défendu l’indépendance ?|Which country is linked to this person, whose independence he championed?|Inde|India|img:Mahatma-Gandhi, studio, 1931.jpg
+4|N|moy|Quelle nation associe-t-on à cette personne, royaume des Tudor ?|Which country is linked to this person, the Tudor kingdom?|Angleterre|England|img:After Hans Holbein the Younger - Portrait of Henry VIII - Google Art Project.jpg
+5|N|ant|Quelle nation associe-t-on à cette personne, royaume de ce pharaon ?|Which country is linked to this person, this pharaoh’s kingdom?|Égypte|Egypt|img:CairoEgMuseumTaaMaskMostlyPhotographed.jpg
+1|N|xxe|Quelle nation associe-t-on à cette personne, où a eu lieu son refus de céder sa place ?|Which country is linked to this person, where she refused to give up her seat?|États-Unis|United States|img:Rosa Parks, November 1956 (cropped).jpg
+2|N|ant|Quelle nation associe-t-on à cette personne, royaume de cette reine antique ?|Which country is linked to this person, this ancient queen’s realm?|Égypte|Egypt|img:Nofretete Neues Museum.jpg
+3|N|moy|Quelle nation associe-t-on à cette personne, royaume de cette souveraine Tudor ?|Which country is linked to this person, this Tudor monarch’s kingdom?|Angleterre|England|img:Darnley stage 3.jpg

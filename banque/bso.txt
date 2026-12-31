@@ -38,3 +38,63 @@
 5|H|cin|Quel compositeur est officiellement crédité pour ce thème d'espion?|Which composer is officially credited with this spy theme?|Monty Norman|Monty Norman|yt:Xu2tpBrY6GI@40|John Barry;John Williams;Lalo Schifrin
 5|H|cin|Quel compositeur américain a écrit ce thème au saxophone en 1963?|Which American composer wrote this saxophone theme in 1963?|Henry Mancini|Henry Mancini|yt:3roQbeRyme4@5|John Barry;Quincy Jones;Burt Bacharach
 5|H|ser|Quel compositeur germano-iranien a signé la musique de ce générique?|Which German-Iranian composer wrote the music for these opening credits?|Ramin Djawadi|Ramin Djawadi|yt:s7L2PVdrb_8@0|Hans Zimmer;Bear McCreary;Nicholas Britell
+1|O|cin|De quelle saga provient cet extrait ?|Which franchise is this clip from?|Star Wars|Star Wars|yt:vsMWVW4xtwI@5
+2|O|lit|De quelle saga provient cet extrait ?|Which franchise is this clip from?|Harry Potter|Harry Potter|yt:qsCZP3wdF4w@20
+3|O|jvi|De quelle saga provient cet extrait ?|Which franchise is this clip from?|Super Mario|Super Mario|yt:IVxXW3p7Cbg@10
+4|O|cin|De quelle saga provient cet extrait ?|Which franchise is this clip from?|Indiana Jones|Indiana Jones|yt:4DgNu2iHme4@10
+5|O|cin|De quelle saga provient cet extrait ?|Which franchise is this clip from?|James Bond|James Bond|yt:Xu2tpBrY6GI@0
+1|O|des|Quel film reconnais-tu dans cet extrait ?|Which film can you identify from this clip?|La Reine des neiges|Frozen|yt:moSFlvxnbgk@55
+2|O|cin|Quel film reconnais-tu dans cet extrait ?|Which film can you identify from this clip?|Forrest Gump|Forrest Gump|yt:XHhAG-YLdk8@10
+3|O|cin|Quel film reconnais-tu dans cet extrait ?|Which film can you identify from this clip?|Jurassic Park|Jurassic Park|yt:-NqaupGcCpw@60
+4|O|cin|Quel film reconnais-tu dans cet extrait ?|Which film can you identify from this clip?|Casablanca|Casablanca|yt:MF7JH_54d8c@10
+5|O|cin|Quel film reconnais-tu dans cet extrait ?|Which film can you identify from this clip?|Le Magicien d’Oz|The Wizard of Oz|yt:Cg8PrPVqCd8@10
+1|O|cin|Quel film reconnais-tu dans cet extrait ?|Which film can you identify from this clip?|Titanic|Titanic|yt:1YGfrGKK9Mo@20
+2|H|cin|Quel acteur de Grease incarne Vincent Vega dans le film de Tarantino associé à cet extrait ?|Which Grease star plays Vincent Vega in the Tarantino film associated with this clip?|John Travolta|John Travolta|yt:5ZAhzsi1ybM@40
+3|O|cin|Quel film reconnais-tu dans cet extrait ?|Which film can you identify from this clip?|La Panthère rose|The Pink Panther|yt:3roQbeRyme4@15
+4|O|blo|Quel film reconnais-tu dans cet extrait ?|Which film can you identify from this clip?|Inception|Inception|yt:c56t7upa8Bk@60
+5|O|cin|Quel film reconnais-tu dans cet extrait ?|Which film can you identify from this clip?|Le Parrain|The Godfather|yt:X-jdl9hcCeg@20
+1|O|cin|Quel film reconnais-tu dans cet extrait ?|Which film can you identify from this clip?|Retour vers le futur|Back to the Future|yt:FWG3Dfss3Jc@120
+2|O|ser|De quelle série télé vient ce générique ou ce thème ?|Which TV series uses this theme or opening?|Star Trek|Star Trek|yt:Bfwiy9JQ-PI@10
+3|O|ser|De quelle série télé vient ce générique ou ce thème ?|Which TV series uses this theme or opening?|Stranger Things|Stranger Things|yt:-RcPZdihrp4@0
+4|O|ser|De quelle série télé vient ce générique ou ce thème ?|Which TV series uses this theme or opening?|Friends|Friends|yt:S8PNXgLhkT0@5
+5|O|ser|De quelle série télé vient ce générique ou ce thème ?|Which TV series uses this theme or opening?|Game of Thrones|Game of Thrones|yt:s7L2PVdrb_8@0
+1|H|oly|Quelle personnalité est associée à cet extrait, le sprinteur jamaïcain vedette ?|Which person is associated with this clip, the star Jamaican sprinter?|Usain Bolt|Usain Bolt|yt:o-urnlaJpOA@20
+2|H|lit|Quelle personnalité est associée à cet extrait, l’autrice de la saga littéraire ?|Which person is associated with this clip, the book series author?|J. K. Rowling|J. K. Rowling|yt:FxR8GhXXgvE@10
+3|H|esp|Quelle personnalité est associée à cet extrait, le premier homme à avoir posé le pied sur ce sol ?|Which person is associated with this clip, the first man to step onto this surface?|Neil Armstrong|Neil Armstrong|yt:cwZb2mqId0A@20
+4|H|hoc|Quelle personnalité est associée à cet extrait, ce gardien des Canadiens ?|Which person is associated with this clip, this Canadiens goalie?|Jacques Plante|Jacques Plante|yt:D73lg2abotU@0
+5|H|oly|Quelle personnalité est associée à cet extrait, cette gymnaste roumaine ?|Which person is associated with this clip, this Romanian gymnast?|Nadia Comăneci|Nadia Comăneci|yt:adlaLvSYjs8@15
+1|H|cin|Quelle personnalité est associée à cet extrait, réalisateur italien de la trilogie du dollar ?|Which person is associated with this clip, Italian director of the Dollars Trilogy?|Sergio Leone|Sergio Leone|yt:enuOArEfqGo@10
+2|H|cin|Quelle personnalité est associée à cet extrait, réalisateur du film de 1994 ?|Which person is associated with this clip, director of the 1994 film?|Robert Zemeckis|Robert Zemeckis|yt:XHhAG-YLdk8@10
+3|H|cin|Quelle personnalité est associée à cet extrait, auteur du roman sur les dinosaures ?|Which person is associated with this clip, author of the dinosaur novel?|Michael Crichton|Michael Crichton|yt:PJlmYh27MHg@30
+4|H|bdm|Quelle personnalité est associée à cet extrait, superhéros créé par les deux artistes ?|Which person is associated with this clip, superhero created by these artists?|Superman|Superman|yt:ScFwRoLhR2s@0
+5|H|can|Quelle personnalité est associée à cet extrait, personnage littéraire inspiré par cette ourse ?|Which person is associated with this clip, fictional bear inspired by this bear?|Winnie l’ourson|Winnie-the-Pooh|yt:02i4ZeeH9Ag@0
+1|M|cin|Quel détail correspond à cet extrait, arme lumineuse des Jedi ?|Which detail fits this clip, the Jedi’s glowing weapon?|sabre laser|lightsaber|yt:vsMWVW4xtwI@5
+2|M|lit|Quel détail correspond à cet extrait, prénom de la chouette du héros ?|Which detail fits this clip, name of the hero's pet owl?|Hedwige|Hedwig|yt:qsCZP3wdF4w@20
+3|M|des|Quel détail correspond à cet extrait, prénom de la reine aux pouvoirs de glace ?|Which detail fits this clip, name of the queen with ice powers?|Elsa|Elsa|yt:moSFlvxnbgk@55
+4|M|cin|Quel détail correspond à cet extrait, sport de raquette du héros ?|Which detail fits this clip, the hero's racket sport?|tennis de table|table tennis|yt:XHhAG-YLdk8@10
+5|M|jvi|Quel détail correspond à cet extrait, princesse du royaume Champignon ?|Which detail fits this clip, princess of the Mushroom Kingdom?|Peach|Peach|yt:IVxXW3p7Cbg@10
+1|M|lit|Quel détail correspond à cet extrait, maison du héros à l’école ?|Which detail fits this clip, the hero’s school house?|Gryffondor|Gryffindor|yt:FxR8GhXXgvE@10
+2|M|cin|Quel détail correspond à cet extrait, accessoire de cuir qu’il fait claquer ?|Which detail fits this clip, leather item he cracks?|fouet|whip|yt:4DgNu2iHme4@10
+3|M|cin|Quel détail correspond à cet extrait, matière fossile qui emprisonne les moustiques ?|Which detail fits this clip, fossil material trapping mosquitoes?|ambre|amber|yt:-NqaupGcCpw@60
+4|M|ser|Quel détail correspond à cet extrait, espèce du père de Spock ?|Which detail fits this clip, species of Spock’s father?|Vulcain|Vulcan|yt:Bfwiy9JQ-PI@10
+5|M|cin|Quel détail correspond à cet extrait, matricule de l’espion ?|Which detail fits this clip, the spy’s code number?|007|007|yt:Xu2tpBrY6GI@0
+1|M|ser|Quel détail correspond à cet extrait, nom de la dimension parallèle en anglais ?|Which detail fits this clip, name of the parallel dimension?|The Upside Down|The Upside Down|yt:-RcPZdihrp4@0
+2|M|cin|Quel détail correspond à cet extrait, prénom du patron du café ?|Which detail fits this clip, café owner’s first name?|Rick|Rick|yt:MF7JH_54d8c@10
+3|M|cin|Quel détail correspond à cet extrait, nom du chien de l’héroïne ?|Which detail fits this clip, name of the heroine’s dog?|Toto|Toto|yt:Cg8PrPVqCd8@10
+4|M|cin|Quel détail correspond à cet extrait, océan traversé par le navire ?|Which detail fits this clip, ocean crossed by the ship?|Atlantique|Atlantic|yt:1YGfrGKK9Mo@20
+5|M|ser|Quel détail correspond à cet extrait, ville où vivent les six amis ?|Which detail fits this clip, home city of the six friends?|New York|New York|yt:S8PNXgLhkT0@5
+1|M|lit|Quel détail correspond à cet extrait, poste du héros dans l’équipe ?|Which detail fits this clip, the hero’s playing position?|attrapeur|seeker|yt:ztehp6aPCYU@5
+2|M|cin|Quel détail correspond à cet extrait, objet précieux qui donne son nom au premier film ?|Which detail fits this clip, precious object naming the first film?|diamant|diamond|yt:3roQbeRyme4@15
+3|M|ser|Quel détail correspond à cet extrait, continent où se trouvent les Sept Couronnes ?|Which detail fits this clip, continent of the Seven Kingdoms?|Westeros|Westeros|yt:s7L2PVdrb_8@0
+4|M|blo|Quel détail correspond à cet extrait, objet que Cobb fait tourner ?|Which detail fits this clip, object Cobb spins?|toupie|spinning top|yt:c56t7upa8Bk@60
+5|M|cin|Quel détail correspond à cet extrait, nom de la famille de Vito ?|Which detail fits this clip, Vito’s family name?|Corleone|Corleone|yt:X-jdl9hcCeg@20
+1|M|cin|Quel détail correspond à cet extrait, marque de voiture utilisée pour voyager dans le temps ?|Which detail fits this clip, time-travel car make?|DeLorean|DeLorean|yt:FWG3Dfss3Jc@120
+2|M|ser|Quel détail correspond à cet extrait, animal emblématique des Stark ?|Which detail fits this clip, animal on the Stark banner?|loup géant|direwolf|yt:3pCGU3bIPEc@120
+3|M|bdm|Quel détail correspond à cet extrait, planète natale du héros ?|Which detail fits this clip, hero’s home planet?|Krypton|Krypton|yt:ScFwRoLhR2s@0
+4|M|esp|Quelle précision complète cet extrait historique, entreprise qui lance la fusée ?|Which detail completes this historical clip, launch company?|SpaceX|SpaceX|yt:wbSwFU6tY1c@1318
+5|M|esp|Quelle précision complète cet extrait historique, année de cet alunissage ?|Which detail completes this historical clip, year of this landing?|1969|1969|yt:cwZb2mqId0A@20
+1|M|hoc|Quelle précision complète cet extrait historique, équipe montréalaise du gardien ?|Which detail completes this historical clip, goalie’s Montreal team?|Canadiens|Canadiens|yt:D73lg2abotU@0
+2|M|oly|Quelle précision complète cet extrait historique, ville des Jeux de 1976 ?|Which detail completes this historical clip, host city of the 1976 Games?|Montréal|Montreal|yt:adlaLvSYjs8@15
+3|M|esp|Quelle précision complète cet extrait historique, nom du rover arrivé en 2021 ?|Which detail completes this historical clip, rover that arrived in 2021?|Perseverance|Perseverance|yt:4czjS9h4Fpg@60
+4|M|can|Quelle précision complète cet extrait historique, ville anglaise où l’ourse a vécu au zoo ?|Which detail completes this historical clip, English city whose zoo housed this bear?|Londres|London|yt:02i4ZeeH9Ag@0
+5|M|esp|Quelle précision complète cet extrait historique, nom du mannequin au volant ?|Which detail completes this historical clip, name of the mannequin at the wheel?|Starman|Starman|yt:wbSwFU6tY1c@1318

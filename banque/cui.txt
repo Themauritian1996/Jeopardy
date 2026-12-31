@@ -76,3 +76,28 @@
 F|B|Malgré son nom qui évoque des palmiers, elle a été créée en 1962 par un restaurateur d'origine grecque à Chatham, en Ontario.|Despite a name that suggests palm trees, it was created in 1962 by a Greek-born restaurant owner in Chatham, Ontario.|la pizza hawaïenne|Hawaiian pizza
 F|B|Impensable aujourd'hui, et pourtant : avant Christophe Colomb, aucun cuisinier italien n'avait jamais vu ce fruit, devenu l'âme de ses sauces.|It's hard to imagine today, but before Christopher Columbus, no Italian cook had ever seen this fruit, now the soul of so many sauces.|la tomate|the tomato
 F|B|Un comte anglais du XVIIIe siècle, qui voulait manger sans quitter la table de jeu, dit-on, lui a laissé son nom.|An 18th-century English earl, who supposedly wanted to eat without leaving the card table, gave it his name.|le sandwich|the sandwich
+1|N|De quel pays vient cette spécialité, le pad thaï ?|Which country is known as the birthplace of pad thai?|Thaïlande|Thailand
+2|N|De quelle péninsule asiatique vient le bibimbap ?|Which Asian peninsula is the birthplace of bibimbap?|Corée|Korea
+3|N|De quel pays vient cette spécialité, les arancini siciliens ?|Which country is known as the birthplace of Sicilian arancini?|Italie|Italy
+4|N|De quel pays vient cette spécialité, la feijoada carioca ?|Which country is known as the birthplace of Rio-style feijoada?|Brésil|Brazil
+5|N|De quel pays vient cette spécialité, le lomo saltado ?|Which country is known as the birthplace of lomo saltado?|Pérou|Peru
+1|M|Quel ingrédient principal sert à préparer une purée de guacamole ?|What is the main ingredient in guacamole?|avocat|avocado
+2|M|Quel ingrédient principal sert à préparer le tahini ?|What is the main ingredient in tahini?|graines de sésame|sesame seeds
+3|M|Quel ingrédient principal sert à préparer la polenta traditionnelle jaune ?|What is the main ingredient in traditional yellow polenta?|maïs|corn
+4|M|Quel ingrédient principal sert à préparer le tempeh indonésien classique ?|What is the main ingredient in classic Indonesian tempeh?|soja|soybeans
+5|M|Quel ingrédient principal sert à préparer le seitan ?|What is the main ingredient in seitan?|gluten de blé|wheat gluten
+1|M|Quelle forme de pâtes italiennes évoque des papillons ?|Which Italian pasta shape resembles butterflies?|farfalle|farfalle
+2|M|Quelle forme de pâtes italiennes évoque des plumes à bout biseauté ?|Which Italian pasta shape resembles diagonally cut quills?|penne|penne
+3|M|Quelle forme de pâtes italiennes évoque de petites oreilles ?|Which Italian pasta shape resembles little ears?|orecchiette|orecchiette
+4|M|Quelle forme de pâtes italiennes évoque des grains de riz ?|Which Italian pasta shape resembles grains of rice?|orzo|orzo
+5|M|Quelle forme de pâtes italiennes évoque des langues fines, en rubans étroits ?|Which Italian pasta shape resembles little tongues in narrow ribbons?|linguine|linguine
+1|M|Quelle garniture laitière en petits morceaux accompagne les frites et la sauce dans une poutine classique ?|What dairy topping accompanies fries and gravy in traditional Quebec poutine?|fromage en grains|cheese curds
+2|M|Quel fromage utilise-t-on traditionnellement dans un tiramisu ?|Which cheese traditionally goes into tiramisu?|mascarpone|mascarpone
+3|M|Quel fromage utilise-t-on traditionnellement dans une tartiflette savoyarde ?|Which cheese traditionally goes into a Savoyard tartiflette?|reblochon|reblochon
+4|M|Quel fromage utilise-t-on traditionnellement dans un véritable cacio e pepe romain ?|Which cheese traditionally goes into classic Roman cacio e pepe?|pecorino romano|pecorino romano
+5|M|Quel fromage utilise-t-on traditionnellement dans une salade caprese ?|Which cheese traditionally goes into a caprese salad?|mozzarella|mozzarella
+1|M|Quelle épice vient de gousses d’une orchidée ?|Which spice comes from orchid pods?|vanille|vanilla
+2|M|Quelle épice vient de piments rouges séchés et doux moulus à la hongroise ?|Which spice comes from ground dried sweet red peppers in Hungary?|paprika|paprika
+3|M|Quelle épice vient de baies séchées de Piper nigrum ?|Which spice comes from dried Piper nigrum berries?|poivre noir|black pepper
+4|M|Quelle épice vient de rhizomes jaune orangé donnant leur couleur à de nombreux currys ?|Which spice comes from orange-yellow rhizomes colouring many curries?|curcuma|turmeric
+5|M|Quelle épice vient de la membrane entourant la noix de muscade ?|Which spice comes from the covering of the nutmeg seed?|macis|mace

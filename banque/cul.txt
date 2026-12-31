@@ -76,3 +76,28 @@
 F|M|La robe verte de Jennifer Lopez aux Grammy de 2000 a été tellement cherchée en ligne qu'elle a inspiré la création de cet outil.|So many people looked online for Jennifer Lopez's green dress from the 2000 Grammys that it inspired the creation of this tool.|Google Images|Google Images
 F|M|Né d'une dispute de chasseurs sur l'oiseau le plus rapide d'Europe, cet ouvrage paru en 1955 porte le nom d'une bière irlandaise.|Born of a hunters' argument over Europe's fastest game bird, this 1955 book bears the name of an Irish beer.|le Livre Guinness des records|Guinness World Records
 F|M|Le 21 décembre 2012, des curieux ont attendu l'apocalypse parce que le calendrier de cette civilisation bouclait un long cycle.|On December 21, 2012, some people waited for the apocalypse because this civilization's calendar was completing a long cycle.|les Mayas|the Maya
+1|M|Quelle plateforme est à l’origine de cette fonction ou appellation, les tweets ?|Which platform popularized this feature or term, tweets?|Twitter|Twitter
+2|M|Quelle plateforme est à l’origine de cette fonction ou appellation, les subreddits ?|Which platform popularized this feature or term, subreddits?|Reddit|Reddit
+3|M|Quelle plateforme est à l’origine de cette fonction ou appellation, les Snapstreaks ?|Which platform popularized this feature or term, Snapstreaks?|Snapchat|Snapchat
+4|M|Quelle plateforme est à l’origine de cette fonction ou appellation, les Reels lancés en 2020 ?|Which platform popularized this feature or term, Reels launched in 2020?|Instagram|Instagram
+5|M|Quelle plateforme est à l’origine de cette fonction ou appellation, les raids entre chaînes de streamers avec la commande /raid ?|Which platform popularized this feature or term, streamer raids with the /raid command?|Twitch|Twitch
+1|A|Quel animal est au centre du mème « Tardar Sauce, célèbre pour sa moue » ?|Which animal stars in the “the perpetually grumpy Tardar Sauce” meme?|chat|cat
+2|A|Quel animal est au centre du mème « Doge, espèce » ?|Which animal stars in the “Doge, species” meme?|chien|dog
+3|A|Quel animal est au centre du mème « Pepe, amphibien vert » ?|Which animal stars in the “Pepe, green amphibian” meme?|grenouille|frog
+4|A|Quel animal est au centre du mème « Harambe » ?|Which animal stars in the “Harambe” meme?|gorille|gorilla
+5|A|Quel animal est au centre du mème « Noot Noot avec Pingu » ?|Which animal stars in the “Noot Noot with Pingu” meme?|manchot|penguin
+1|H|Qui anime l’émission ou la série Web « Tout le monde en parle au Québec » ?|Who hosts the show or web series “Quebec’s Tout le monde en parle”?|Guy A. Lepage|Guy A. Lepage
+2|H|Qui anime l’émission ou la série Web « Hot Ones aux États-Unis » ?|Who hosts the show or web series “the original US Hot Ones”?|Sean Evans|Sean Evans
+3|H|Qui anime l’émission ou la série Web « The Tonight Show depuis 2014 » ?|Who hosts the show or web series “The Tonight Show starting in 2014”?|Jimmy Fallon|Jimmy Fallon
+4|H|Qui anime l’émission ou la série Web « Last Week Tonight en 2014 » ?|Who hosts the show or web series “Last Week Tonight in 2014”?|John Oliver|John Oliver
+5|H|Qui anime l’émission ou la série Web « Taskmaster au Royaume-Uni, maître du jeu » ?|Who hosts the show or web series “UK Taskmaster, main judge”?|Greg Davies|Greg Davies
+1|M|Que signifie ce sigle anglais sur Internet, LOL ?|What does this Internet abbreviation stand for, LOL?|Laughing out loud|Laughing out loud
+2|M|Que signifie ce sigle anglais sur Internet, BRB ?|What does this Internet abbreviation stand for, BRB?|Be right back|Be right back
+3|M|Que signifie ce sigle anglais sur Internet, IRL ?|What does this Internet abbreviation stand for, IRL?|In real life|In real life
+4|M|Que signifie ce sigle anglais sur Internet, FOMO ?|What does this Internet abbreviation stand for, FOMO?|Fear of missing out|Fear of missing out
+5|M|Que signifie ce sigle anglais sur Internet, AMA ?|What does this Internet abbreviation stand for, AMA?|Ask me anything|Ask me anything
+1|N|D’où vient ce phénomène culturel, le karaoké ?|Which country did this cultural phenomenon originate in, karaoke?|Japon|Japan
+2|N|D’où vient ce phénomène culturel, la K-pop ?|Which country did this cultural phenomenon originate in, K-pop?|Corée du Sud|South Korea
+3|N|D’où vient ce phénomène culturel, le concours Eurovision, pays hôte en 1956 ?|Which country did this cultural phenomenon originate in, the first Eurovision contest in 1956?|Suisse|Switzerland
+4|N|D’où vient ce phénomène culturel, la téléréalité Big Brother ?|Which country did this cultural phenomenon originate in, the reality show Big Brother?|Pays-Bas|Netherlands
+5|N|D’où vient ce phénomène culturel, le jeu quotidien Wordle, lieu de création à New York ?|Which country did this cultural phenomenon originate in, Wordle, created in New York?|États-Unis|United States

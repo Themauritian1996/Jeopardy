@@ -22,7 +22,7 @@ for(const [c] of S){ const f=`${D}/banque/${c}.txt`; if(!fs.existsSync(f)){ if(!
     if(/[.]$/.test(af)&&!/\.[A-ZÉ]\.$|Jr\.$|etc\.$|C\.$/.test(af)) e(`${at} point final: ${af}`);
     const na=norm(ae.replace(/\(.*?\)/g,'')).replace(/^(the|a|an) /,''); (ans[na]??=[]).push(i+1);
     all.push({c,i:i+1,lv,k,qf,qe,af,ae,na,w:new Set(words(qe))}); tot++; });
-  for(const v of ['1','2','3','4','5']) if(n[v]!==15) e(`niveau ${v}: ${n[v]||0}/15`); if(n.F!==3) e(`finales: ${n.F||0}/3`);
+  for(const v of ['1','2','3','4','5']) if(n[v]!==20) e(`niveau ${v}: ${n[v]||0}/20`); if(n.F!==3) e(`finales: ${n.F||0}/3`);
   for(const a in ans) if(ans[a].length>2) e(`réponse répétée ${ans[a].length}x: ${a} (l.${ans[a]})`);
   if(show) console.log(`${c}: ${L.length} lignes, types ${JSON.stringify(kinds)}`);
 }

@@ -76,3 +76,28 @@
 F|L|Vendu à un homme d'affaires américain en 1968, cet ouvrage a été démonté pierre par pierre, puis rebâti dans le désert de l'Arizona.|Sold to an American businessman in 1968, this river crossing was taken apart stone by stone and rebuilt in the Arizona desert.|le pont de Londres|London Bridge
 F|L|Commencée en 1248 et terminée en 1880, cette église allemande aux deux flèches noires domine le Rhin.|Begun in 1248 and finished in 1880, this German church with twin dark spires towers over the Rhine.|la cathédrale de Cologne|Cologne Cathedral
 F|L|Commencée en 1882, cette église était encore en chantier un siècle plus tard. Son architecte, mort sous un tramway, repose dans la crypte.|Begun in 1882, this church was still a construction site a century later. Its architect, killed by a streetcar, lies in the crypt.|la Sagrada Família|Sagrada Família
+1|V|Dans quelle ville peut-on visiter le Louvre ?|In which city can you visit the Louvre?|Paris|Paris
+2|V|Dans quelle ville peut-on visiter la Sagrada Família ?|In which city can you visit the Sagrada Família?|Barcelone|Barcelona
+3|V|Dans quelle ville peut-on visiter le pont du Rialto ?|In which city can you visit the Rialto Bridge?|Venise|Venice
+4|V|Dans quelle ville peut-on visiter la tour de Belém ?|In which city can you visit Belém Tower?|Lisbonne|Lisbon
+5|V|Dans quelle ville peut-on visiter la mosquée bleue de Sultanahmet ?|In which city can you visit the Blue Mosque of Sultanahmet?|Istanbul|Istanbul
+1|N|Dans quel pays a été construit le château de Versailles ?|In which country was the Palace of Versailles built?|France|France
+2|N|Dans quel pays a été construit le temple d’Angkor Vat ?|In which country was Angkor Wat built?|Cambodge|Cambodia
+3|N|Dans quel pays a été construit le château de Neuschwanstein ?|In which country was Neuschwanstein Castle built?|Allemagne|Germany
+4|N|Dans quel pays a été construit le palais de Schönbrunn ?|In which country was Schönbrunn Palace built?|Autriche|Austria
+5|N|Dans quel pays a été construit le temple de Borobudur ?|In which country was Borobudur built?|Indonésie|Indonesia
+1|H|Quel architecte a conçu la Casa Batlló à Barcelone ?|Which architect designed Casa Batlló in Barcelona?|Antoni Gaudí|Antoni Gaudí
+2|H|Quel architecte a conçu la Maison sur la cascade en Pennsylvanie ?|Which architect designed Fallingwater in Pennsylvania?|Frank Lloyd Wright|Frank Lloyd Wright
+3|H|Quel architecte a conçu la salle de concert Walt Disney à Los Angeles ?|Which architect designed Walt Disney Concert Hall in Los Angeles?|Frank Gehry|Frank Gehry
+4|H|Quel architecte a conçu la villa Savoye à Poissy ?|Which architect designed Villa Savoye in Poissy?|Le Corbusier|Le Corbusier
+5|H|Quel architecte a conçu le centre aquatique des Jeux de Londres ?|Which architect designed the London Aquatics Centre?|Zaha Hadid|Zaha Hadid
+1|V|Dans quelle ville américaine se dresse le Chrysler Building ?|In which US city does the Chrysler Building stand?|New York|New York
+2|V|Dans quelle ville américaine se dresse la tour Willis ?|In which US city does Willis Tower stand?|Chicago|Chicago
+3|V|Dans quelle ville américaine se dresse le Space Needle ?|In which US city does the Space Needle stand?|Seattle|Seattle
+4|V|Dans quelle ville américaine se dresse la pyramide Transamerica ?|In which US city does the Transamerica Pyramid stand?|San Francisco|San Francisco
+5|V|Dans quelle ville américaine se dresse le Gateway Arch ?|In which US city does the Gateway Arch stand?|Saint-Louis|St. Louis
+1|V|Dans quelle ville se trouve ce lieu de spectacle, l’Opéra Garnier ?|Which city hosts this performance venue, Palais Garnier?|Paris|Paris
+2|V|Dans quelle ville se trouve ce lieu de spectacle, la Scala ?|Which city hosts this performance venue, La Scala?|Milan|Milan
+3|V|Dans quelle ville se trouve ce lieu de spectacle, le théâtre Bolchoï ?|Which city hosts this performance venue, the Bolshoi Theatre?|Moscou|Moscow
+4|V|Dans quelle ville se trouve ce lieu de spectacle, le Teatro Colón en Argentine ?|Which city hosts this performance venue, Argentina’s Teatro Colón?|Buenos Aires|Buenos Aires
+5|V|Dans quelle ville se trouve ce lieu de spectacle, le Semperoper en Saxe ?|Which city hosts this performance venue, Saxony’s Semperoper?|Dresde|Dresden

@@ -76,3 +76,28 @@
 F|H|Le mot « tsar » et le mot allemand « Kaiser » viennent tous deux du nom de cet homme, qui n'a pourtant jamais été empereur.|Both "tsar" and the German "Kaiser" come from the name of this man, who was never actually an emperor.|Jules César|Julius Caesar
 F|M|Septembre était le septième mois et décembre, le dixième : l'ancienne année romaine commençait donc par ce mois.|September was once the seventh month and December the tenth, because the old Roman year began with this month.|mars|March
 F|W|Cette souveraine d'Égypte a vécu plus près, dans le temps, du premier pas sur la Lune que de la construction de la grande pyramide.|This Egyptian ruler lived closer in time to the first Moon landing than to the building of the Great Pyramid.|Cléopâtre|Cleopatra
+1|N|Dans quel pays actuel peut-on visiter les ruines de Pompéi ?|In which modern country can you visit the ruins of Pompeii?|Italie|Italy
+2|N|Dans quel pays actuel peut-on visiter les ruines de Delphes ?|In which modern country can you visit the ruins of Delphi?|Grèce|Greece
+3|N|Dans quel pays actuel peut-on visiter les ruines de Carthage ?|In which modern country can you visit the ruins of Carthage?|Tunisie|Tunisia
+4|N|Dans quel pays actuel peut-on visiter les ruines de Troie ?|In which modern country can you visit the ruins of Troy?|Turquie|Turkey
+5|N|Dans quel pays actuel peut-on visiter les ruines de Persépolis ?|In which modern country can you visit the ruins of Persepolis?|Iran|Iran
+1|H|Quel auteur antique a écrit « L’Odyssée » ?|Which ancient author wrote “The Odyssey”?|Homère|Homer
+2|H|Quel auteur antique a écrit « La République » ?|Which ancient author wrote “The Republic”?|Platon|Plato
+3|H|Quel auteur antique a écrit « L’Énéide » ?|Which ancient author wrote “The Aeneid”?|Virgile|Virgil
+4|H|Quel auteur antique a écrit « Médée, tragédie de 431 av. J.-C. » ?|Which ancient author wrote “Medea, the tragedy of 431 BCE”?|Euripide|Euripides
+5|H|Quel auteur antique a écrit « Les Nuées » ?|Which ancient author wrote “The Clouds”?|Aristophane|Aristophanes
+1|H|Quel empereur romain associe-t-on à la succession d’Auguste en l’an 14 ?|Which Roman emperor is associated with succeeding Augustus in AD 14?|Tibère|Tiberius
+2|H|Quel empereur romain associe-t-on à la création de la tétrarchie ?|Which Roman emperor is associated with establishing the Tetrarchy?|Dioclétien|Diocletian
+3|H|Quel empereur romain associe-t-on à la fondation de Constantinople ?|Which Roman emperor is associated with the founding of Constantinople?|Constantin Ier|Constantine I
+4|H|Quel empereur romain associe-t-on à la conquête de la Dacie ?|Which Roman emperor is associated with the conquest of Dacia?|Trajan|Trajan
+5|H|Quel empereur romain associe-t-on à la rédaction des Pensées pour moi-même ?|Which Roman emperor is associated with writing the Meditations?|Marc Aurèle|Marcus Aurelius
+1|V|Quelle ville antique associe-t-on aux thermes de Caracalla ?|Which ancient city is associated with the Baths of Caracalla?|Rome|Rome
+2|V|Quelle ville antique associe-t-on au port du Pirée ?|Which ancient city is associated with the port of Piraeus?|Athènes|Athens
+3|V|Quelle ville antique associe-t-on à la porte d’Ishtar ?|Which ancient city is associated with the Ishtar Gate?|Babylone|Babylon
+4|V|Quelle ville antique associe-t-on à la bibliothèque d’Assurbanipal ?|Which ancient city is associated with the library of Ashurbanipal?|Ninive|Nineveh
+5|V|Quelle ville antique associe-t-on à la capitale de l’empire hittite ?|Which ancient city is associated with the capital of the Hittite empire?|Hattusa|Hattusa
+1|N|Dans quel pays actuel s’est déroulée la bataille de Marathon ?|In which modern country was the battle of Marathon fought?|Grèce|Greece
+2|N|Dans quel pays actuel s’est déroulée la bataille de Cannes en 216 av. J.-C. ?|In which modern country was the battle of Cannae in 216 BCE fought?|Italie|Italy
+3|N|Dans quel pays actuel s’est déroulée la bataille de Zama ?|In which modern country was the battle of Zama fought?|Tunisie|Tunisia
+4|N|Dans quel pays actuel s’est déroulée la bataille de Gaugamèles ?|In which modern country was the battle of Gaugamela fought?|Irak|Iraq
+5|N|Dans quel pays actuel s’est déroulée la bataille de la forêt de Teutobourg ?|In which modern country was the battle of the Teutoburg Forest fought?|Allemagne|Germany

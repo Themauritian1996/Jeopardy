@@ -82,3 +82,19 @@
 5|M|ser|Ce clip de 1984 parodie quel feuilleton britannique, à l'antenne depuis 1960?|This 1984 video spoofs which British soap opera, on the air since 1960?|Coronation Street|Coronation Street|yt:f4Mc-NYPHaQ@10|EastEnders;Dallas;Emmerdale
 5|H|roc|Quel pianiste, futur claviériste de Yes, joue sur cette chanson de 1971?|Which pianist, later the keyboardist of Yes, plays on this 1971 song?|Rick Wakeman|Rick Wakeman|yt:AZKcl4-tcuo@5|Elton John;Keith Emerson;Billy Preston
 5|H|roc|Quel dessinateur a créé l'apparence des membres de ce groupe virtuel?|Which artist created the look of this virtual band's members?|Jamie Hewlett|Jamie Hewlett|yt:1V_xRb0x9aw@15|Matt Groening;Gerald Scarfe;Roger Dean
+1|G|roc|Quel groupe interprète la chanson de ce clip ?|Which band performs the song in this video?|Queen|Queen|yt:fJ9rUzIMcZQ@50
+2|H|roc|Quel guitariste de ce groupe britannique a écrit We Will Rock You ?|Which guitarist in this British band wrote We Will Rock You?|Brian May|Brian May|yt:-tJYN-eG1zk@0
+3|G|pop|Quel groupe interprète la chanson de ce clip ?|Which band performs the song in this video?|Coldplay|Coldplay|yt:1G4isv_Fylg@20
+4|G|roc|Quel groupe interprète la chanson de ce clip ?|Which band performs the song in this video?|Red Hot Chili Peppers|Red Hot Chili Peppers|yt:YlUKcNNmywk@30
+5|G|roc|Quel groupe interprète la chanson de ce clip ?|Which band performs the song in this video?|Oasis|Oasis|yt:6hzrDeceEKc@20
+1|H|pop|Quel artiste interprète cette chanson ?|Who performs this song?|Rick Astley|Rick Astley|yt:dQw4w9WgXcQ@0
+2|H|pop|Quel artiste interprète cette chanson ?|Who performs this song?|PSY|PSY|yt:9bZkp7q19f0@65
+3|H|pop|Quel artiste interprète cette chanson ?|Who performs this song?|Bruno Mars|Bruno Mars|yt:fLexgOxsZu0@5
+4|H|pop|Quel artiste interprète cette chanson ?|Who performs this song?|Kate Bush|Kate Bush|yt:wp43OdtAAkM@20
+5|H|pop|Quel artiste interprète cette chanson ?|Who performs this song?|Ed Sheeran|Ed Sheeran|yt:2Vv-BfVoq4g@0
+1|H|pop|Quel artiste interprète cette chanson ?|Who performs this song?|Adele|Adele|yt:YQHsXMglC9A@75
+2|H|pop|Quel artiste interprète cette chanson ?|Who performs this song?|Madonna|Madonna|yt:6p-lDYPR2P8@45
+3|H|roc|Quel artiste interprète cette chanson ?|Who performs this song?|David Bowie|David Bowie|yt:iYYRH4apXDo@20
+4|M|roc|Quel élément correspond à cet extrait, instrument à cordes des deux musiciens ?|Which detail matches this clip, string instrument both musicians play?|violoncelle|cello|yt:uT3SBzmDxGk@60
+5|M|blo|Quel élément correspond à cet extrait, saga automobile associée ?|Which detail matches this clip, associated car movie franchise?|Fast and Furious|Fast and Furious|yt:RgKAFK5djSk@10
+1|M|pop|Quel élément correspond à cet extrait, ville où se trouve le quartier du titre ?|Which detail matches this clip, city containing the district in the title?|Séoul|Seoul|yt:9bZkp7q19f0@65

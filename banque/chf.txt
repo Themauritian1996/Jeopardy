@@ -76,3 +76,28 @@
 F|M|Céline Dion a remporté l'Eurovision en 1988, mais ni pour la France ni pour le Canada : elle représentait ce pays alpin.|Celine Dion won Eurovision in 1988, but not for France or Canada: she was representing this Alpine country.|la Suisse|Switzerland
 F|O|En 1860, un Parisien a enregistré sur du papier noirci un court extrait de cette comptine, dont le titre évoque la nuit, bien avant Edison.|In 1860, long before Edison, a Parisian recorded on soot-covered paper a short snippet of this French folk song with a nighttime title.|Au clair de la lune|Au clair de la lune
 F|O|Un poème de Jacques Prévert et une musique de Joseph Kosma ont donné ce classique, que les jazzmen appellent Autumn Leaves.|A poem by Jacques Prévert and music by Joseph Kosma produced this classic, which jazz musicians call Autumn Leaves.|Les Feuilles mortes|Les Feuilles mortes
+1|H|Qui interprète la chanson francophone « La Vie en rose en 1947 » ?|Who performs the French-language song “La Vie en rose in 1947”?|Édith Piaf|Édith Piaf
+2|H|Qui interprète la chanson francophone « Je veux » ?|Who performs the French-language song “Je veux”?|Zaz|Zaz
+3|H|Qui interprète la chanson francophone « La Bohème en 1965 » ?|Who performs the French-language song “La Bohème in 1965”?|Charles Aznavour|Charles Aznavour
+4|H|Qui interprète la chanson francophone « La Javanaise, auteur et interprète masculin » ?|Who performs the French-language song “La Javanaise, male songwriter and singer”?|Serge Gainsbourg|Serge Gainsbourg
+5|H|Qui interprète la chanson francophone « Le Dôme en 1996 » ?|Who performs the French-language song “Le Dôme in 1996”?|Jean Leloup|Jean Leloup
+1|G|Quel groupe ou artiste québécois interprète « Le Shack à Hector » ?|Which Quebec act performs “Le Shack à Hector”?|Les Cowboys Fringants|Les Cowboys Fringants
+2|G|Quel groupe ou artiste québécois interprète « Tassez-vous de d’là » ?|Which Quebec act performs “Tassez-vous de d’là”?|Les Colocs|Les Colocs
+3|G|Quel groupe ou artiste québécois interprète « Le blues de la métropole » ?|Which Quebec act performs “Le blues de la métropole”?|Beau Dommage|Beau Dommage
+4|H|Quel groupe ou artiste québécois interprète « Je veux tout » ?|Which Quebec act performs “Je veux tout”?|Ariane Moffatt|Ariane Moffatt
+5|G|Quel groupe ou artiste québécois interprète « La Ziguezon » ?|Which Quebec act performs “La Ziguezon”?|La Bottine Souriante|La Bottine Souriante
+1|H|Quel nom de scène utilise Paul Van Haver ?|What stage name does Paul Van Haver use?|Stromae|Stromae
+2|H|Quel nom de scène utilise Claude Moine ?|What stage name does Claude Moine use?|Eddy Mitchell|Eddy Mitchell
+3|H|Quel nom de scène utilise William Grigahcine ?|What stage name does William Grigahcine use?|DJ Snake|DJ Snake
+4|H|Quel nom de scène utilise Gandhi Djuna ?|What stage name does Gandhi Djuna use?|Gims|Gims
+5|H|Quel nom de scène utilise Claude M’Barali ?|What stage name does Claude M’Barali use?|MC Solaar|MC Solaar
+1|N|Dans quel pays est né cet artiste francophone, Jacques Brel ?|In which country was Jacques Brel born?|Belgique|Belgium
+2|N|Dans quel pays est né cet artiste francophone, Garou ?|In which country was Garou born?|Canada|Canada
+3|N|Dans quel pays est né cet artiste francophone, Charles Aznavour ?|In which country was Charles Aznavour born?|France|France
+4|N|Dans quel pays est né cet artiste francophone, Mika, chanteur de Relax ?|In which country was Mika, singer of Relax born?|Liban|Lebanon
+5|N|Dans quel pays est né cet artiste francophone, Alain Souchon ?|In which country was Alain Souchon born?|Maroc|Morocco
+1|H|Qui a lancé cet album francophone, « Mini World » ?|Who released the French-language album “Mini World”?|Indila|Indila
+2|H|Qui a lancé cet album francophone, « L’Autre… en 1991 » ?|Who released the French-language album “L’Autre… in 1991”?|Mylène Farmer|Mylène Farmer
+3|G|Qui a lancé cet album francophone, « L’École du micro d’argent » ?|Who released the French-language album “L’École du micro d’argent”?|IAM|IAM
+4|H|Qui a lancé cet album francophone, « Les Insomnies dansent » ?|Who released the French-language album “Les Insomnies dansent”?|Daniel Bélanger|Daniel Bélanger
+5|H|Qui a lancé cet album francophone, « La symphonie des éclairs » ?|Who released the French-language album “La symphonie des éclairs”?|Zaho de Sagazan|Zaho de Sagazan

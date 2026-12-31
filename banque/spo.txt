@@ -76,3 +76,28 @@
 F|M|En 1891, les tout premiers buts du basketball étaient ces contenants; il fallait une échelle pour récupérer le ballon.|In 1891, basketball's very first goals were these containers, and someone needed a ladder to get the ball back.|des paniers de pêches|peach baskets
 F|H|Surnommé « le Cheval de fer », ce joueur des Yankees a disputé 2130 matchs de suite avant qu'une maladie porte son nom.|Nicknamed "the Iron Horse," this Yankee played 2,130 straight games before a disease came to bear his name.|Lou Gehrig|Lou Gehrig
 F|M|En 1972, on a donné cette couleur aux balles de tennis parce que les blanches se voyaient mal à la télévision.|In 1972, tennis balls were given this colour because white ones were hard to see on television.|le jaune|yellow
+1|M|Dans quel sport dispute-t-on le Super Bowl ?|Which sport features the Super Bowl?|football américain|American football
+2|M|Dans quel sport dispute-t-on la Coupe Davis ?|Which sport features the Davis Cup?|tennis|tennis
+3|M|Dans quel sport dispute-t-on la Ryder Cup ?|Which sport features the Ryder Cup?|golf|golf
+4|M|Dans quel sport dispute-t-on le Tour d’Italie sur route ?|Which sport features the Giro d’Italia?|cyclisme|cycling
+5|M|Dans quel sport dispute-t-on la Coupe de l’America sur l’eau ?|Which sport features the America’s Cup on water?|voile|sailing
+1|V|Dans quelle ville jouent les Raptors de la NBA ?|Which city is home to the NBA’s Raptors?|Toronto|Toronto
+2|V|Dans quelle ville jouent les Celtics de la NBA ?|Which city is home to the NBA’s Celtics?|Boston|Boston
+3|V|Dans quelle ville jouent les Bucks de la NBA ?|Which city is home to the NBA’s Bucks?|Milwaukee|Milwaukee
+4|V|Dans quelle ville jouent les Trail Blazers de la NBA ?|Which city is home to the NBA’s Trail Blazers?|Portland|Portland
+5|V|Dans quelle ville jouent les Grizzlies de la NBA ?|Which city is home to the NBA’s Grizzlies?|Memphis|Memphis
+1|N|Quel pays a été représenté en tennis par Rafael Nadal ?|Which country did Rafael Nadal represent in tennis?|Espagne|Spain
+2|N|Quel pays a été représenté en tennis par Roger Federer ?|Which country did Roger Federer represent in tennis?|Suisse|Switzerland
+3|N|Quel pays a été représenté en tennis par Novak Djokovic en 2024 ?|Which country did Novak Djokovic in 2024 represent in tennis?|Serbie|Serbia
+4|N|Quel pays a été représenté en tennis par Iga Świątek ?|Which country did Iga Świątek represent in tennis?|Pologne|Poland
+5|N|Quel pays a été représenté en tennis par Gustavo Kuerten ?|Which country did Gustavo Kuerten represent in tennis?|Brésil|Brazil
+1|D|Combien de joueurs par équipe sont sur le terrain au début d’un match de soccer ?|How many players per team start on the field or court in soccer?|11|11
+2|D|Combien de joueurs par équipe sont sur le terrain au début d’un match de volleyball intérieur ?|How many players per team start on the field or court in indoor volleyball?|6|6
+3|D|Combien de joueurs par équipe sont sur le terrain au début d’un match de handball intérieur ?|How many players per team start on the field or court in indoor handball?|7|7
+4|D|Combien de joueurs par équipe sont sur le terrain au début d’un match de baseball en défense ?|How many players per team start on the field or court in baseball on defence?|9|9
+5|D|Combien de joueurs par équipe sont sur le terrain au début d’un match de crosse au champ masculine internationale ?|How many players per team start on the field or court in international men's field lacrosse?|10|10
+1|H|Quel pilote a remporté le championnat de F1 en 2023 ?|Who won the F1 drivers’ championship in 2023?|Max Verstappen|Max Verstappen
+2|H|Quel pilote a remporté le championnat de F1 en 2007 ?|Who won the F1 drivers’ championship in 2007?|Kimi Räikkönen|Kimi Räikkönen
+3|H|Quel pilote a remporté le championnat de F1 en 2004 ?|Who won the F1 drivers’ championship in 2004?|Michael Schumacher|Michael Schumacher
+4|H|Quel pilote a remporté le championnat de F1 en 1997 ?|Who won the F1 drivers’ championship in 1997?|Jacques Villeneuve|Jacques Villeneuve
+5|H|Quel pilote a remporté le championnat de F1 en 2009 ?|Who won the F1 drivers’ championship in 2009?|Jenson Button|Jenson Button

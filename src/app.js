@@ -1,4 +1,4 @@
-import { GROUPES, lireBanque, piger, pigerParmi, tirerSujets, choix, enQuestion, nouveauPlateau, miseMax, pointsPour, melange, jouable, LECTURE } from './moteur.js';
+import { GROUPES, lireBanque, piger, pigerParmi, tirerSujets, choix, enQuestion, nouveauPlateau, pointsPour, melange, jouable, LECTURE } from './moteur.js';
 import { T } from './textes.js';
 
 const $ = (s, r = document) => r.querySelector(s), app = $('#app');
@@ -15,7 +15,7 @@ const EMO = ['🦊', '🐻', '🦉', '🐙', '🦁', '🐸', '🦄', '🐧', '�
 const TOUCHES = ['A', 'G', 'L', 'P', 'X', 'M'];
 let reg = { lang: 'fr', deux: true, theme: 'systeme', son: true, ...lit('reglages', {}) };
 let vues = lit('vues', {}), modifs = lit('modifs', {}), cachees = new Set(lit('cachees', [])), miens = lit('miens', []), records = lit('records', {});
-let prefs = { equipes: [{ nom: '', emo: '🦊' }, { nom: '', emo: '🐻' }], sujets: [], reponse: 'voix', chrono: 30, penalite: true, replique: 'plein', doubles: true, finale: true, medias: true, manches: 2, nbCats: 6, rangs: 5, base: 100, forme: true, duree: 120, niveaux: [1, 2, 3, 4, 5], ...lit('prefs', {}) };
+let prefs = { equipes: [{ nom: '', emo: '🦊' }, { nom: '', emo: '🐻' }], sujets: [], reponse: 'voix', chrono: 30, penalite: true, replique: 'plein', finale: true, medias: true, manches: 2, nbCats: 6, rangs: 5, base: 100, forme: true, duree: 120, niveaux: [1, 2, 3, 4, 5], ...lit('prefs', {}) };
 let G = lit('partie', null), S = null, ecran = 'accueil', modeChoisi = null, editeur = null, confirme = null;
 let banque;
 
@@ -82,7 +82,7 @@ const commons = (f, w) => `https://commons.wikimedia.org/wiki/Special:FilePath/$
 const enCours = () => banque.parId.get(ecran === 'solo' ? S?.q : G?.phase === 'finale' ? G.f?.id : G?.q?.id);
 function vMedia(q) {
   if (!q.m) return '';
-  if (q.m === 'drap' || q.m === 'carte' || q.m === 'img') return `<figure class="media"><img class="photo ${q.m}" data-photo src="${esc(q.m === 'img' ? commons(q.x, 960) : `./medias/${q.m === 'drap' ? 'drapeaux' : 'cartes'}/${q.x}.svg`)}" alt="${t('imageQ')}"></figure>`;
+  if (q.m === 'drap' || q.m === 'carte' || q.m === 'img') return `<figure class="media"><img class="photo ${q.m}" data-photo src="${esc(q.m === 'img' ? commons(q.x, 960) : window.__BANQUE__.svg?.[q.m + ':' + q.x] || `./medias/${q.m === 'drap' ? 'drapeaux' : 'cartes'}/${q.x}.svg`)}" alt="${t('imageQ')}"></figure>`;
   const son = q.m === 'son';
   return `<figure class="media" id="media"><button class="lire" data-a="jouerMedia"><i>▶</i><span>${t(son ? 'ecouter' : 'regarder')}</span></button>${son ? '<progress id="avance" max="1" value="0"></progress>' : ''}</figure>`;
 }
@@ -170,8 +170,8 @@ function vAccueil() {
 function besoinSujets() { const p = config(); return p.solo ? 0 : p.nbCats * p.manches; }
 function config() { // options réelles selon le mode
   const m = modeChoisi, p = { ...prefs, mode: m };
-  if (m === 'classique') Object.assign(p, { manches: 2, nbCats: 6, rangs: 5, base: 100, doubles: true, finale: true });
-  if (m === 'rapide') Object.assign(p, { manches: 1, nbCats: 5, rangs: 5, base: 100, doubles: true, finale: true });
+  if (m === 'classique') Object.assign(p, { manches: 2, nbCats: 6, rangs: 5, base: 100, finale: true });
+  if (m === 'rapide') Object.assign(p, { manches: 1, nbCats: 5, rangs: 5, base: 100, finale: true });
   if (['chrono', 'survie', 'libre'].includes(m)) p.solo = true;
   return p;
 }
@@ -186,7 +186,7 @@ function vPreparer() {
     h += ligne(t('chrono'), seg('p_chrono', prefs.chrono, [[15, '15'], [30, '30'], [60, '60'], [0, '∞']]));
     h += ligne(t('penalite'), seg('p_penalite', prefs.penalite, [['true', t('perd')], ['false', t('perdPas')]]));
     h += ligne(t('replique'), seg('p_replique', prefs.replique, [['plein', t('plein')], ['demi', t('demi')], ['non', t('non')]]));
-    if (m === 'perso') h += ligne(t('manches'), seg('p_manches', prefs.manches, [[1, 1], [2, 2]])) + ligne(t('nbSujets'), seg('p_nbCats', prefs.nbCats, [[3, 3], [4, 4], [5, 5], [6, 6]])) + ligne(t('rangs'), seg('p_rangs', prefs.rangs, [[3, 3], [4, 4], [5, 5]])) + ligne(t('valeurs'), seg('p_base', prefs.base, [[100, montant(100)], [200, montant(200)], [500, montant(500)]])) + ligne(t('doubles'), seg('p_doubles', prefs.doubles, oui)) + ligne(t('finale'), seg('p_finale', prefs.finale, oui));
+    if (m === 'perso') h += ligne(t('manches'), seg('p_manches', prefs.manches, [[1, 1], [2, 2]])) + ligne(t('nbSujets'), seg('p_nbCats', prefs.nbCats, [[3, 3], [4, 4], [5, 5], [6, 6]])) + ligne(t('rangs'), seg('p_rangs', prefs.rangs, [[3, 3], [4, 4], [5, 5]])) + ligne(t('valeurs'), seg('p_base', prefs.base, [[100, montant(100)], [200, montant(200)], [500, montant(500)]])) + ligne(t('finale'), seg('p_finale', prefs.finale, oui));
   } else {
     if (m === 'chrono') h += ligne(t('duree'), seg('p_duree', prefs.duree, [[60, '1 min'], [120, '2 min'], [180, '3 min']]));
     if (m === 'libre') h += ligne(t('reponse'), seg('p_reponse', prefs.reponse, [['voix', t('voix')], ['choix', t('choix')]])) + ligne(t('niveaux'), `<div class="seg multi" role="group">${[1, 2, 3, 4, 5].map(n => `<button data-a="niveau" data-v="${n}" aria-pressed="${prefs.niveaux.includes(n)}">${n * 100}</button>`).join('')}</div>`);
@@ -198,7 +198,7 @@ function vPreparer() {
     const ss = banque.sujets.filter(s => s[4] === g && offert(s) && !(moi && ['moi'].includes(g)) && !(s[0] === 'ori' && moi && m !== 'libre')); if (!ss.length) continue;
     const tous = ss.every(s => prefs.sujets.includes(s[0]));
     h += `<div class="groupe g-${g}"><button class="gt" data-a="groupe" data-v="${g}" aria-pressed="${tous}">${esc(reg.lang === 'fr' ? f : e)}</button><div class="puces">${ss.map(s => { const qs = Object.values(banque.parSujet[s[0]]).flat(), v = qs.filter(q => vues[q.id]).length;
-      return `<button class="puce" data-a="sujet" data-v="${s[0]}" aria-pressed="${prefs.sujets.includes(s[0])}"><i>${s[1]}</i>${esc(reg.lang === 'fr' ? s[2] : s[3])}${v ? `<em style="--v:${v / qs.length}" title="${esc(t('vues', v, qs.length))}"></em>` : ''}</button>`; }).join('')}</div></div>`;
+      return `<button class="puce" data-a="sujet" data-v="${s[0]}" aria-pressed="${prefs.sujets.includes(s[0])}"><i>${s[1]}</i>${esc(reg.lang === 'fr' ? s[2] : s[3])}<small class="compte" aria-label="${esc(t('vues', v, qs.length))}">${v}/${qs.length}</small>${v ? `<em style="--v:${v / qs.length}" title="${esc(t('vues', v, qs.length))}"></em>` : ''}</button>`; }).join('')}</div></div>`;
   }
   return h + `</section></div><div class="barre">${btn('lancer', '▶ ' + t('lancer'), 'or grand')}</div>`;
 }
@@ -207,15 +207,14 @@ function vPreparer() {
 function commencer() {
   const p = config();
   if (p.solo) return commencerSolo(p);
-  G = { mode: p.mode, cfg: { reponse: p.reponse, chrono: p.chrono, penalite: p.penalite, replique: p.replique, doubles: p.doubles, finale: p.finale, manches: p.manches, nbCats: p.nbCats, rangs: p.rangs, base: p.base, forme: p.forme, sujets: prefs.sujets.filter(c => banque.sujets.some(s => s[0] === c)) },
+  G = { mode: p.mode, cfg: { reponse: p.reponse, chrono: p.chrono, penalite: p.penalite, replique: p.replique, finale: p.finale, manches: p.manches, nbCats: p.nbCats, rangs: p.rangs, base: p.base, forme: p.forme, sujets: prefs.sujets.filter(c => banque.sujets.some(s => s[0] === c)) },
     equipes: prefs.equipes.map(e => ({ ...e, score: 0 })), manche: 0, main: 0, cats: [], phase: 'plateau', q: null };
   mancheSuivante(); ecran = 'partie'; rendre();
 }
 function mancheSuivante() {
   G.manche++; G.phase = 'plateau'; G.q = null;
   const cats = tirerSujets(banque, G.cfg.nbCats, { vues, choisis: G.cfg.sujets.filter(c => offert(sujet(c)) && (G.cfg.reponse !== 'choix' || c !== 'ori')), permis: ordinaires(), exclus: G.cats, ctx: ctx() }); G.cats.push(...cats);
-  G.plateau = nouveauPlateau(banque, cats, G.cfg.rangs, G.cfg.base * G.manche, G.cfg.doubles ? G.manche : 0, ctx());
-  if (G.manche > 1) G.main = G.equipes.reduce((b, e, i) => e.score < G.equipes[b].score ? i : b, 0);
+  G.plateau = nouveauPlateau(banque, cats, G.cfg.rangs, G.cfg.base * G.manche, ctx());
   sauve();
 }
 const reste = () => G.plateau.flatMap(k => k.cases).filter(x => !x.fait).length;
@@ -223,7 +222,7 @@ function vPartie() {
   if (G.phase === 'finale') return vFinale();
   if (G.phase === 'fin') return vFin();
   const suite = G.manche < G.cfg.manches ? 'mancheSuivante' : G.cfg.finale ? 'allerFinale' : 'terminer', vide = !reste();
-  return `<div class="etat"><p>${vide ? `<b>${t('manche', G.manche)}</b>` : `${t('mainA')} <b style="--c:${COUL[G.main]}">${esc(nomEq(G.main))}</b>`}</p><span>${t('manche', G.manche)} · ${t('restantes', reste())}</span>${btn(suite, (confirme === suite ? '✓ ' : '') + t(suite), vide || confirme === suite ? 'or petit' : 'doux petit')}</div>
+  return `<div class="etat"><p>${vide ? `<b>${t('manche', G.manche)}</b>` : `<button class="tour" data-a="choisirMain" aria-haspopup="dialog">${t('mainA')} <b style="--c:${COUL[G.main]}">${esc(nomEq(G.main))}</b> ▾</button>`}</p><span>${t('manche', G.manche)} · ${t('restantes', reste())}</span>${btn(suite, (confirme === suite ? '✓ ' : '') + t(suite), vide || confirme === suite ? 'or petit' : 'doux petit')}</div>
   <div class="plateau" style="--n:${G.plateau.length};--r:${G.cfg.rangs}">${G.plateau.map((k, i) => { const s = sujet(k.c); return `<section class="cat g-${s[4]}"><h3><i>${s[1]}</i><span>${bi(s[2], s[3])}</span></h3><div class="vals">${k.cases.map((x, j) => `<button data-a="case" data-v="${i},${j}" ${x.fait ? 'disabled' : ''} aria-label="${esc(nomSujet(k.c))}, ${montant(x.val)}">${x.fait ? '' : montant(x.val)}</button>`).join('')}</div></section>`; }).join('')}</div>
   ${tableau()}${G.q ? vQuestion() : ''}`;
 }
@@ -231,10 +230,14 @@ const tableau = () => `<div class="scores" style="--n:${G.equipes.length}">${G.e
 
 function ouvrirCase(i, j) {
   const x = G.plateau[i].cases[j]; if (x.fait || !x.id) return;
-  if (cachees.has(x.id)) { const y = piger(banque, G.plateau[i].c, banque.parId.get(x.id).n, ctx()); if (y) x.id = y.id; }
-  G.q = { i, j, id: x.id, val: x.val, dd: x.dd, etape: x.dd ? 'mise' : 'buzz', eq: x.dd ? G.main : null, bloques: [], mise: null, res: {}, ch: null, elimines: [] };
-  if (!x.dd && G.equipes.length === 1) { G.q.eq = 0; G.q.etape = 'repond'; }
-  if (G.q.etape !== 'mise') montrer(); else son('double');
+  if (cachees.has(x.id)) { const autres = G.plateau.flatMap(k => k.cases.map(z => banque.parId.get(z.id))).filter(Boolean);
+    const supports = new Set(autres.filter(z => z.m).map(z => z.m + ':' + z.x));
+    const y = piger(banque, G.plateau[i].c, banque.parId.get(x.id).n, { ...ctx(new Set(autres.map(z => z.id))), supports });
+    if (!y) { x.fait = true; sauve(); rendre(true); return; }
+    x.id = y.id; }
+  G.q = { i, j, id: x.id, val: x.val, etape: 'buzz', eq: null, bloques: [], mise: null, res: {}, ch: null, elimines: [] };
+  if (G.equipes.length === 1) { G.q.eq = 0; G.q.etape = 'repond'; }
+  montrer();
   sauve(); rendre(true);
 }
 function montrer() { const q = banque.parId.get(G.q.id); voir(q.id); son('ouvre'); if (G.cfg.reponse === 'choix' && !q.img && !G.q.ch) G.q.ch = choix(banque, q); departChrono(); }
@@ -242,12 +245,12 @@ function departChrono() { if (attendLecture(banque.parId.get(G.q.id)) && !G.q.jo
 function buzzer(i) { if (!G?.q || G.q.etape !== 'buzz' || G.q.bloques.includes(i) || !G.equipes[i]) return; G.q.eq = i; G.q.etape = 'repond'; G.q.temps = false; arreterChrono(); son('buzz'); if (G.q.ch) lancerChrono(G.cfg.chrono ? 15 : 0, () => { son('fin'); juger(false, null); }); sauve(); rendre(true); }
 function juger(ok, k) {
   const q = G.q; if (!q || q.etape !== 'repond') return; arreterChrono(); taire();
-  const pts = pointsPour(q.dd ? q.mise : q.val, ok, { ...G.cfg, estReplique: q.bloques.length > 0, mise: q.dd });
+  const pts = pointsPour(q.val, ok, { ...G.cfg, estReplique: q.bloques.length > 0 });
   G.equipes[q.eq].score += pts; q.res[q.eq] = pts; if (k != null) q.elimines.push(k);
-  if (q.vu) { if (ok) G.main = q.eq; son(ok ? 'juste' : 'faux'); return fermerQuestion(); } // la réponse est déjà à l'écran : retour direct au plateau
-  if (ok) { G.main = q.eq; q.gagnant = q.eq; q.etape = 'fin'; son('juste'); }
+  if (q.vu) { son(ok ? 'juste' : 'faux'); return fermerQuestion(); } // la réponse est déjà à l'écran : retour direct au plateau
+  if (ok) { q.gagnant = q.eq; q.etape = 'fin'; son('juste'); }
   else { son('faux'); q.bloques.push(q.eq); const reste = G.equipes.length - q.bloques.length;
-    if (q.dd || G.cfg.replique === 'non' || !reste) q.etape = 'fin'; else { q.etape = 'buzz'; q.eq = null; departChrono(); } }
+    if (G.cfg.replique === 'non' || !reste) q.etape = 'fin'; else { q.etape = 'buzz'; q.eq = null; departChrono(); } }
   sauve(); rendre(true);
 }
 function fermerQuestion() { arreterChrono(); taire(); const q = G.q; if (!q) return; G.plateau[q.i].cases[q.j].fait = true; G.q = null; sauve(); rendre(true); }
@@ -260,9 +263,7 @@ const lesChoix = (ch, actif, elim, montre) => `<div class="choix">${ch.map((c, k
 const laReponse = q => `<div class="reponse"><small>${t('laReponse')}</small><p>${repTexte(q, G.cfg.forme)}</p></div>${credit(q)}`;
 function vQuestion() {
   const Q = G.q, q = banque.parId.get(Q.id); if (!q) { Q.etape = 'fin'; return ''; }
-  const col = G.plateau[Q.i].c, entete = `<div class="qtete"><span class="etiq g-${sujet(col)[4]}">${esc(nomSujet(col))}</span>${htmlChrono()}<b class="val">${montant(Q.dd && Q.mise != null ? Q.mise : Q.val)}</b></div>`;
-  if (Q.etape === 'mise') { const max = miseMax(G.equipes[Q.eq].score, G.plateau);
-    return dialogue(`<div class="double"><i>💰</i><h2>${t('miseDouble')}</h2><p><b style="--c:${COUL[Q.eq]}">${esc(nomEq(Q.eq))}</b>, ${montant(G.equipes[Q.eq].score)}</p><p>${t('miseTexte')}</p>${champMise(max, 'miser')}</div>`, q); }
+  const col = G.plateau[Q.i].c, entete = `<div class="qtete"><span class="etiq g-${sujet(col)[4]}">${esc(nomSujet(col))}</span>${htmlChrono()}<b class="val">${montant(Q.val)}</b></div>`;
   let h = entete + indice(q);
   const fini = Q.etape === 'fin';
   if (Q.ch) h += lesChoix(Q.ch, Q.etape === 'repond', Q.elimines, fini);
@@ -368,6 +369,11 @@ function feuille(f) {
   if (f.type === 'reglages') { const v = Object.keys(vues).filter(id => banque.parId.has(id) && sujet(banque.parId.get(id).c)[4] !== 'moi').length, tot = totalQ(), mm = Object.keys(modifs).length + cachees.size;
     h = `<h2>${t('reglages')}</h2>${ligne(t('affichage'), seg('langue', langue(), [['fr', 'FR'], ['en', 'EN'], ['deux', t('deux')]]))}${ligne(t('theme'), seg('theme', reg.theme, [['systeme', t('systeme')], ['clair', t('clair')], ['sombre', t('sombre')]]))}${ligne(t('son'), seg('son', reg.son, [['true', t('oui')], ['false', t('non')]]))}
     <div class="bloc"><b>${t('memoire')}</b><p>${esc(t('memoireTexte', v, tot))}</p><progress max="${tot}" value="${v}"></progress>${v ? btn('viderVues', confirme === 'vues' ? t('remettreSur') : t('remettre'), 'doux petit') : ''}</div>${mm ? `<div class="bloc"><p>${esc(t('masqueesTexte', mm))}</p>${btn('retablir', t('retablir'), 'doux petit')}</div>` : ''}${ecran === 'partie' || ecran === 'solo' ? btn('accueil', t('quitter'), 'doux large') : ''}`; }
+  if (f.type === 'tour') {
+    h = `<h2>${t('donnerMain')}</h2>` + G.equipes.map((e, i) =>
+      btn('main', (i === G.main ? '✓ ' : '') + esc(nomEq(i)), 'large ' + (i === G.main ? 'or' : 'doux'), `data-v="${i}"`)
+    ).join('');
+  }
   if (f.type === 'score') { const e = G.equipes[f.i], b = G.cfg.base; h = `<h2>${esc(nomEq(f.i))}</h2><p class="gros">${montant(e.score)}</p><div class="rang centre">${[-5, -1, 1, 5].map(k => btn('ajout', (k > 0 ? '+' : '−') + montant(Math.abs(k * b)), 'doux', `data-v="${k * b}"`)).join('')}</div><label class="champ">${t('nom')}<input data-i="nomJeu" data-v="${f.i}" value="${esc(e.nom)}" maxlength="18" placeholder="${t('equipe')} ${f.i + 1}" enterkeyhint="done"></label>${G.phase === 'plateau' && G.main !== f.i ? btn('main', t('donnerMain'), 'doux large', `data-v="${f.i}"`) : ''}`; }
   if (f.type === 'edit') { const d = f.d; h = `<form data-f="edit"><h2>${esc(f.titre)}</h2><label class="champ">${t('question')}<textarea name="qf" rows="3">${esc(d.qf)}</textarea></label><label class="champ">${t('reponseChamp')}<input name="af" value="${esc(d.af)}" enterkeyhint="next"></label><label class="champ">${t('questionEn')}<textarea name="qe" rows="3">${esc(d.qe)}</textarea></label><label class="champ">${t('reponseEn')}<input name="ae" value="${esc(d.ae)}" enterkeyhint="done"></label>${f.mien ? `<div class="champ">${t('image')}${d.img ? `<img class="photo" src="${d.img}" alt="">` : ''}<div class="rang"><label class="btn doux petit">${t('choisirImage')}<input type="file" accept="image/*" data-i="photo" hidden></label>${d.img ? btn('sansPhoto', t('enleverImage'), 'doux petit', 'type="button"') : ''}</div></div>` : ''}<div class="rang fin2">${btn('fermerF', t('annuler'), 'doux', 'type="button"')}<button class="btn or">${t('enregistrer')}</button></div></form>`; }
   e.innerHTML = `<div class="feuille" role="dialog" aria-modal="true"><button class="x" data-a="fermerF" aria-label="${t('fermer')}">×</button>${h}</div>`; e.hidden = false;
@@ -411,6 +417,7 @@ const A = {
   masquer: v => { cachees.add(v); ecrit('cachees', [...cachees]); avis(t('masquee')); },
   corriger: v => { const q = banque.parId.get(v); feuille({ type: 'edit', id: v, titre: t('corriger'), d: { qf: q.qf, qe: q.qe, af: q.af, ae: q.ae } }); },
   misePas: v => { $('#mise').value = v; },
+  choisirMain: () => feuille({ type: 'tour' }),
   ajuster: v => { if (G.phase !== 'fin') feuille({ type: 'score', i: +v }); }, ajout: v => { G.equipes[feuilleActive.i].score += +v; sauve(); rendre(true); }, main: v => { G.main = +v; sauve(); feuille(null); rendre(true); },
   mancheSuivante: () => reste() ? demande('mancheSuivante', () => { mancheSuivante(); rendre(); }) : (mancheSuivante(), rendre()), allerFinale: () => reste() ? demande('allerFinale', allerFinale) : allerFinale(), terminer: () => reste() ? demande('terminer', terminer) : terminer(),
   fMiser: () => { G.f.etape = 'mises'; sauve(); rendre(); }, fPret: () => { G.f.pret = true; rendre(); }, fReveler: () => { arreterChrono(); taire(); G.f.etape = 'juger'; sauve(); rendre(true); },
@@ -437,9 +444,8 @@ document.addEventListener('change', e => { const i = e.target.dataset.i, f = e.t
     for (const m of d.sujets) { const qs = {}; for (const n of [1, 2, 3, 4, 5]) { const q = m.qs?.[n]; if (q) qs[n] = { qf: String(q.qf || ''), qe: String(q.qe || ''), af: String(q.af || ''), ae: String(q.ae || ''), ...(/^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/=]+$/.test(q.img || '') ? { img: q.img } : {}) }; } miens.push({ id: 'moi' + Math.random().toString(36).slice(2, 10), titre: String(m.titre || '').slice(0, 30), qs }); }
     sauveMiens(); rendre(); avis(t('importe')); }).catch(() => avis(t('mauvaisFichier'))); });
 document.addEventListener('submit', e => { e.preventDefault(); const f = e.target.dataset.f;
-  if (f === 'miser' || f === 'miserF') { const v = Math.min(+e.target.dataset.max, Math.max(0, +$('#mise').value || 0));
-    if (f === 'miser') { G.q.mise = v; G.q.etape = 'repond'; montrer(); sauve(); rendre(true); }
-    else { const F = G.f; F.mises[F.i] = v; F.pret = false; F.i++; if (F.i >= G.equipes.length) { F.etape = 'question'; voir(F.id); son('ouvre'); lancerChrono(G.cfg.chrono ? 30 : 0, () => { son('fin'); F.temps = true; if (F.ch) { F.res = [0]; F.elim = []; F.etape = 'juger'; } sauve(); rendre(true); }); } sauve(); rendre(); } }
+  if (f === 'miserF') { const v = Math.min(+e.target.dataset.max, Math.max(0, +$('#mise').value || 0));
+    { const F = G.f; F.mises[F.i] = v; F.pret = false; F.i++; if (F.i >= G.equipes.length) { F.etape = 'question'; voir(F.id); son('ouvre'); lancerChrono(G.cfg.chrono ? 30 : 0, () => { son('fin'); F.temps = true; if (F.ch) { F.res = [0]; F.elim = []; F.etape = 'juger'; } sauve(); rendre(true); }); } sauve(); rendre(); } }
   if (f === 'edit') { lireForm(); const a = feuilleActive, d = a.d; if (!d.qf || !d.af) return avis(t('manqueQ'));
     if (a.mien) { const [x, n] = a.mien; const avant = miens[x].qs[n]; miens[x].qs[n] = d; if (!sauveMiens()) { miens[x].qs[n] = avant; sauveMiens(); return; } }
     else { const q = { qf: d.qf, af: d.af, qe: d.qe || d.qf, ae: d.ae || d.af }; if (a.id.startsWith('moi')) { const [m, n] = a.id.split('_'), mm = miens.find(x => x.id === m); Object.assign(mm.qs[n], q); sauveMiens(); } else { modifs[a.id] = q; ecrit('modifs', modifs); chargerBanque(); } avis(t('corrigee')); }
@@ -462,5 +468,15 @@ const montreChamp = () => { const a = document.activeElement; if (a && /^(INPUT|
 vv?.addEventListener('resize', () => { taille(); montreChamp(); }); vv?.addEventListener('scroll', taille); addEventListener('resize', taille); document.addEventListener('focusin', () => setTimeout(montreChamp, 280));
 
 chargerBanque(); if (G && (!G.plateau || G.plateau.some(k => k.cases.some(x => x.id && !banque.parId.has(x.id))))) { G = null; efface('partie'); }
+// Reprise d’une ancienne partie sans mise spéciale, en conservant les scores.
+if (G?.q?.dd) {
+  G.q.dd = false;
+  G.q.mise = null;
+  if (G.q.etape === 'mise') {
+    G.q = null;
+    G.phase = 'plateau';
+  }
+  sauve();
+}
 taille(); theme(); rendre();
 if ('serviceWorker' in navigator && location.protocol === 'https:' && window.__SW__) navigator.serviceWorker.register('./sw.js').catch(() => {});

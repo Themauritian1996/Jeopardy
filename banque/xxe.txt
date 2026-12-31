@@ -76,3 +76,28 @@
 F|M|Le 24 décembre 1914, sur le front de l'Ouest, des ennemis sortirent des tranchées pour chanter, échanger du tabac et jouer au ballon.|On December 24, 1914, enemies on the Western Front climbed out of their trenches to sing, swap tobacco and kick a ball around.|la trêve de Noël|Christmas Truce
 F|L|En mai 1987, Mathias Rust, un Allemand de 18 ans, déjoua la défense soviétique et posa son petit Cessna juste à côté de ce lieu.|In May 1987, 18-year-old West German Mathias Rust slipped past Soviet defences and landed his small Cessna right beside this famous landmark.|la place Rouge|Red Square
 F|N|Neutre et très démocratique, ce pays d'Europe n'accorda pourtant le droit de vote fédéral aux femmes qu'en 1971.|Neutral and proudly democratic, this European country nonetheless waited until 1971 to give women the vote in federal elections.|la Suisse|Switzerland
+1|D|En quelle année du XXe siècle a eu lieu la fin de la Seconde Guerre mondiale ?|In which year of the 20th century did World War II end happen?|1945|1945
+2|D|En quelle année du XXe siècle a eu lieu la chute du mur de Berlin ?|In which year of the 20th century did the Berlin Wall fall happen?|1989|1989
+3|D|En quelle année du XXe siècle a eu lieu la crise des missiles de Cuba ?|In which year of the 20th century did the Cuban missile crisis occur happen?|1962|1962
+4|D|En quelle année du XXe siècle a eu lieu la dissolution de l’URSS ?|In which year of the 20th century did the USSR dissolve happen?|1991|1991
+5|D|En quelle année du XXe siècle a eu lieu la catastrophe de Tchernobyl ?|In which year of the 20th century did the Chernobyl disaster occur happen?|1986|1986
+1|V|Dans quelle ville s’est déroulé cet événement, les manifestations de la place Tian’anmen en 1989 ?|Which city hosted this event, the 1989 Tiananmen Square protests?|Pékin|Beijing
+2|V|Dans quelle ville s’est déroulé cet événement, la signature de la Charte des Nations unies ?|Which city hosted this event, the signing of the UN Charter?|San Francisco|San Francisco
+3|V|Dans quelle ville s’est déroulé cet événement, l’ouverture des Jeux de 1932 en Californie ?|Which city hosted this event, the 1932 California Olympic opening ceremony?|Los Angeles|Los Angeles
+4|V|Dans quelle ville s’est déroulé cet événement, le discours de Kennedy en 1963 dans une ville divisée ?|Which city hosted this event, Kennedy’s famous 1963 speech in a divided city?|Berlin|Berlin
+5|V|Dans quelle ville s’est déroulé cet événement, la conférence de 1945 en Crimée ?|Which city hosted this event, the 1945 Crimea conference?|Yalta|Yalta
+1|H|Qui était président américain pendant les attentats contre les ambassades américaines en Afrique en 1998 ?|Who was US president during the 1998 US embassy bombings in Africa?|Bill Clinton|Bill Clinton
+2|H|Quel président américain a démissionné à la suite du scandale du Watergate ?|Which US president resigned following the Watergate scandal?|Richard Nixon|Richard Nixon
+3|H|Qui était président américain pendant le débarquement de Normandie ?|Who was US president during the D-Day landings?|Franklin D. Roosevelt|Franklin D. Roosevelt
+4|H|Qui était président américain pendant le début de la guerre de Corée ?|Who was US president during the start of the Korean War?|Harry Truman|Harry Truman
+5|H|Qui était président américain pendant le krach de 1929 ?|Who was US president during the 1929 crash?|Herbert Hoover|Herbert Hoover
+1|N|Quel pays a obtenu son indépendance en 1947 avec Nehru comme premier ministre ?|Which country gained independence in 1947 with Nehru as prime minister?|Inde|India
+2|N|Quel pays a obtenu son indépendance en 1963 sous Jomo Kenyatta ?|Which country gained independence in 1963 under Jomo Kenyatta?|Kenya|Kenya
+3|N|Quel pays a obtenu son indépendance en 1957 sous Kwame Nkrumah ?|Which country gained independence in 1957 under Kwame Nkrumah?|Ghana|Ghana
+4|N|Quel pays a obtenu son indépendance en 1971 après une guerre contre le Pakistan ?|Which country gained independence in 1971 after a war against Pakistan?|Bangladesh|Bangladesh
+5|N|Quel pays a obtenu son indépendance en 1990 avec Windhoek pour capitale ?|Which country gained independence in 1990 with Windhoek as capital?|Namibie|Namibia
+1|H|Quel dirigeant associe-t-on au New Deal aux États-Unis ?|Which leader is associated with the New Deal in the US?|Franklin D. Roosevelt|Franklin D. Roosevelt
+2|H|Quel dirigeant associe-t-on à la Longue Marche chinoise ?|Which leader is associated with China’s Long March?|Mao Zedong|Mao Zedong
+3|H|Quel dirigeant associe-t-on à la nationalisation du canal de Suez en 1956 ?|Which leader is associated with nationalizing the Suez Canal in 1956?|Gamal Abdel Nasser|Gamal Abdel Nasser
+4|H|Quel dirigeant portugais a été renversé en 1974 par la révolution des Œillets ?|Which Portuguese leader was overthrown in the Carnation Revolution of 1974?|Marcelo Caetano|Marcelo Caetano
+5|H|Quel dirigeant associe-t-on à la présidence de la Yougoslavie de 1953 à 1980 ?|Which leader is associated with the presidency of Yugoslavia from 1953 to 1980?|Josip Broz Tito|Josip Broz Tito

@@ -76,3 +76,28 @@
 F|H|De 1969 à la fin des années 1990, un cinéaste américain qui reniait son film pouvait le signer de ce faux nom.|From 1969 to the late 1990s, an American director who disowned a film could have it credited to this fake name.|Alan Smithee|Alan Smithee
 F|M|Dans la scène de la douche de Psychose, tournée en noir et blanc, le faux sang était en fait cette gâterie.|In the shower scene of Psycho, shot in black and white, the fake blood was actually this sweet treat.|du sirop de chocolat|chocolate syrup
 F|M|Érigée en 1923 pour vendre des maisons, cette célèbre enseigne de Los Angeles a perdu ses quatre dernières lettres en 1949.|Put up in 1923 to sell houses, this famous Los Angeles landmark lost its last four letters in 1949.|le panneau Hollywood (Hollywoodland)|the Hollywood Sign (Hollywoodland)
+1|H|Qui a réalisé le film « Les Dents de la mer » ?|Who directed “Jaws”?|Steven Spielberg|Steven Spielberg
+2|H|Qui a réalisé le film « Psychose » ?|Who directed “Psycho”?|Alfred Hitchcock|Alfred Hitchcock
+3|H|Qui a réalisé le film « Pulp Fiction » ?|Who directed “Pulp Fiction”?|Quentin Tarantino|Quentin Tarantino
+4|H|Qui a réalisé le film « Taxi Driver » ?|Who directed “Taxi Driver”?|Martin Scorsese|Martin Scorsese
+5|H|Qui a réalisé le film « Les Sept Samouraïs » ?|Who directed “Seven Samurai”?|Akira Kurosawa|Akira Kurosawa
+1|H|Quel acteur interprète Jack dans Titanic au cinéma ?|Which actor plays Jack in Titanic on film?|Leonardo DiCaprio|Leonardo DiCaprio
+2|H|Quel acteur interprète Forrest Gump en 1994 au cinéma ?|Which actor plays Forrest Gump in 1994 on film?|Tom Hanks|Tom Hanks
+3|H|Quel acteur interprète Neo dans Matrix au cinéma ?|Which actor plays Neo in The Matrix on film?|Keanu Reeves|Keanu Reeves
+4|H|Quel acteur interprète Rick dans Casablanca au cinéma ?|Which actor plays Rick in Casablanca on film?|Humphrey Bogart|Humphrey Bogart
+5|H|Quel acteur interprète Travis Bickle dans Taxi Driver au cinéma ?|Which actor plays Travis Bickle in Taxi Driver on film?|Robert De Niro|Robert De Niro
+1|O|Dans quel film des années 1990 rencontre-t-on Kevin McCallister, oublié chez lui à Noël ?|Which 1990s film features Kevin McCallister, forgotten at Christmas?|Maman, j’ai raté l’avion|Home Alone
+2|O|Dans quel film des années 1990 rencontre-t-on le parc de John Hammond sur Isla Nublar ?|Which 1990s film features John Hammond’s dinosaurs on Isla Nublar?|Jurassic Park|Jurassic Park
+3|O|Dans quel film des années 1990 rencontre-t-on Christof, réalisateur d’une téléréalité à Seahaven ?|Which 1990s film features Christof, TV producer in Seahaven?|The Truman Show|The Truman Show
+4|O|Dans quel film des années 1990 rencontre-t-on Keyser Söze ?|Which 1990s film features Keyser Söze?|Usual Suspects|The Usual Suspects
+5|O|Dans quel film des années 1990 rencontre-t-on la pianiste Ada McGrath ?|Which 1990s film features pianist Ada McGrath?|La Leçon de piano|The Piano
+1|H|Quelle actrice a joué Rose adulte en 1912 dans Titanic ?|Which actress played young adult Rose in Titanic?|Kate Winslet|Kate Winslet
+2|H|Quelle actrice a joué Ripley dans Alien ?|Which actress played Ripley in Alien?|Sigourney Weaver|Sigourney Weaver
+3|H|Quelle actrice a joué Clarice dans Le Silence des agneaux ?|Which actress played Clarice in The Silence of the Lambs?|Jodie Foster|Jodie Foster
+4|H|Quelle actrice a joué Marge Gunderson dans Fargo ?|Which actress played Marge Gunderson in Fargo?|Frances McDormand|Frances McDormand
+5|H|Quelle actrice a joué Norma Desmond dans Boulevard du crépuscule ?|Which actress played Norma Desmond in Sunset Boulevard?|Gloria Swanson|Gloria Swanson
+1|N|De quel pays vient le cinéaste Federico Fellini ?|Which country was director Federico Fellini born in?|Italie|Italy
+2|N|De quel pays vient le cinéaste Pedro Almodóvar ?|Which country was director Pedro Almodóvar born in?|Espagne|Spain
+3|N|De quel pays vient le cinéaste Ingmar Bergman ?|Which country was director Ingmar Bergman born in?|Suède|Sweden
+4|N|De quel pays vient le cinéaste Satyajit Ray ?|Which country was director Satyajit Ray born in?|Inde|India
+5|N|De quel pays vient le cinéaste Andrzej Wajda ?|Which country was director Andrzej Wajda born in?|Pologne|Poland

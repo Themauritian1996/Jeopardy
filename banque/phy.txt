@@ -76,3 +76,28 @@
 F|M|Les mineurs allemands accusaient des lutins d'avoir ensorcelé ce métal; il a donné son nom à un bleu profond.|German miners blamed goblins for bewitching this metal, which gave its name to a deep shade of blue.|le cobalt|cobalt
 F|M|Son symbole vient de son nom latin, qui a aussi donné le mot désignant l'artisan appelé quand un tuyau fuit.|Its symbol comes from its Latin name, which also gave us the word for the tradesperson you call when a pipe leaks.|le plomb|lead
 F|D|Impossible de l'écrire en chiffres romains; des savants indiens en ont fait un véritable nombre au VIIe siècle.|It can't be written in Roman numerals; Indian scholars turned it into a true number in the 7th century.|zéro (0)|zero (0)
+1|M|Quel élément chimique porte le symbole Fe ?|Which element has the symbol Fe?|fer|iron
+2|M|Quel élément chimique porte le symbole Na ?|Which element has the symbol Na?|sodium|sodium
+3|M|Quel élément chimique porte le symbole W ?|Which element has the symbol W?|tungstène|tungsten
+4|M|Quel élément chimique porte le symbole Sb ?|Which element has the symbol Sb?|antimoine|antimony
+5|M|Quel élément chimique porte le symbole Yb ?|Which element has the symbol Yb?|ytterbium|ytterbium
+1|M|Quelle est l’unité SI de mesure de l’intensité du courant électrique ?|What is the SI unit for electric current?|ampère|ampere
+2|M|Quelle est l’unité SI de mesure de la force ?|What is the SI unit for force?|newton|newton
+3|M|Quelle est l’unité SI de mesure de la puissance ?|What is the SI unit for power?|watt|watt
+4|M|Quelle est l’unité SI de mesure de la quantité de matière ?|What is the SI unit for amount of substance?|mole|mole
+5|M|Quelle est l’unité SI de mesure de la capacité électrique ?|What is the SI unit for capacitance?|farad|farad
+1|M|Quel composé chimique a pour formule CO₂ ?|Which compound has the formula CO₂?|dioxyde de carbone|carbon dioxide
+2|M|Quel composé chimique a pour formule NH₃ ?|Which compound has the formula NH₃?|ammoniac|ammonia
+3|M|Quel composé chimique a pour formule CH₄ ?|Which compound has the formula CH₄?|méthane|methane
+4|M|Quel composé chimique a pour formule H₂O₂ ?|Which compound has the formula H₂O₂?|peroxyde d’hydrogène|hydrogen peroxide
+5|M|Quel composé chimique a pour formule CaCO₃ ?|Which compound has the formula CaCO₃?|carbonate de calcium|calcium carbonate
+1|D|Combien de protons contient l’atome suivant, carbone ?|How many protons are in a nucleus of carbon?|6|6
+2|D|Combien de protons contient l’atome suivant, oxygène ?|How many protons are in a nucleus of oxygen?|8|8
+3|D|Combien de protons contient l’atome suivant, néon ?|How many protons are in a nucleus of neon?|10|10
+4|D|Combien de protons contient l’atome suivant, calcium ?|How many protons are in a nucleus of calcium?|20|20
+5|D|Combien de protons contient l’atome suivant, plomb ?|How many protons are in a nucleus of lead?|82|82
+1|H|Quel scientifique a donné son nom à l’unité de fréquence en cycles par seconde ?|Which scientist gave his name to the unit of frequency in cycles per second?|Heinrich Hertz|Heinrich Hertz
+2|H|Quel scientifique a donné son nom à l’unité de résistance électrique ?|Which scientist gave his name to the unit of electrical resistance?|Georg Ohm|Georg Ohm
+3|H|Quel scientifique a donné son nom à l’unité de charge électrique ?|Which scientist gave his name to the unit of electric charge?|Charles-Augustin de Coulomb|Charles-Augustin de Coulomb
+4|H|Quel scientifique a donné son nom à l’unité d’activité radioactive, en désintégrations par seconde ?|Which scientist gave his name to the unit of radioactivity in decays per second?|Henri Becquerel|Henri Becquerel
+5|H|Quel scientifique a donné son nom à l’unité de flux magnétique dans le SI ?|Which scientist gave his name to the unit of magnetic flux in SI?|Wilhelm Weber|Wilhelm Weber

@@ -76,3 +76,28 @@
 F|M|Composé en une nuit à Strasbourg pour l'armée du Rhin, en 1792, ce chant doit son nom à des volontaires venus du Sud.|Written overnight in Strasbourg in 1792 for the Army of the Rhine, this song is named after volunteers from a southern port.|La Marseillaise|La Marseillaise
 F|M|Pendant la Révolution, deux savants mesurèrent la distance de Dunkerque à Barcelone pour définir cette unité, « pour tous les peuples ».|During the French Revolution, two scientists surveyed the line from Dunkirk to Barcelona to define this unit.|le mètre|metre
 F|M|Les présidents Thomas Jefferson et John Adams, rivaux puis amis, sont morts tous les deux ce jour symbolique de l'année 1826.|Presidents Thomas Jefferson and John Adams, rivals turned friends, both died on this symbolic day in 1826.|le 4 juillet|the Fourth of July
+1|D|En quelle année a eu lieu la prise de la Bastille ?|In which year did the storming of the Bastille occur?|1789|1789
+2|D|En quelle année a eu lieu la Déclaration d’indépendance américaine ?|In which year did the US Declaration of Independence occur?|1776|1776
+3|D|En quelle année a eu lieu la bataille de Waterloo ?|In which year did the Battle of Waterloo occur?|1815|1815
+4|D|En quelle année a eu lieu la vente de la Louisiane aux États-Unis ?|In which year did the Louisiana Purchase occur?|1803|1803
+5|D|En quelle année a eu lieu la restauration de Meiji ?|In which year did the Meiji Restoration occur?|1868|1868
+1|N|Dans quel pays actuel a eu lieu la bataille de Gettysburg ?|In what modern country was the battle of Gettysburg fought?|États-Unis|United States
+2|N|Dans quel pays actuel a eu lieu la bataille de Waterloo ?|In what modern country was the battle of Waterloo fought?|Belgique|Belgium
+3|N|Dans quel pays actuel a eu lieu la bataille d’Austerlitz ?|In what modern country was the battle of Austerlitz fought?|Tchéquie|Czechia
+4|N|Dans quel pays actuel a eu lieu la bataille de Poltava ?|In what modern country was the battle of Poltava fought?|Ukraine|Ukraine
+5|N|Dans quel pays actuel a eu lieu la bataille de Plassey ?|In what modern country was the battle of Plassey fought?|Inde|India
+1|H|Qui dirigeait la France lors de la campagne de Russie en 1812 ?|Who ruled France at the time of the 1812 Russian campaign?|Napoléon Ier|Napoleon I
+2|H|Qui dirigeait la France lors de la révocation de l’édit de Nantes ?|Who ruled France at the time of the revocation of the Edict of Nantes?|Louis XIV|Louis XIV
+3|H|Qui dirigeait la France lors de la prise de la Bastille ?|Who ruled France at the time of the storming of the Bastille?|Louis XVI|Louis XVI
+4|H|Qui dirigeait la France lors de la défaite de Sedan en 1870 ?|Who ruled France at the time of the defeat at Sedan in 1870?|Napoléon III|Napoleon III
+5|H|Qui dirigeait la France lors de la révolution de février 1848, juste avant son abdication ?|Who ruled France at the time of the February 1848 revolution, just before his abdication?|Louis-Philippe|Louis-Philippe
+1|V|Dans quelle ville s’est déroulé cet événement, la Tea Party américaine de 1773 ?|In which city did this event take place, the American Tea Party of 1773?|Boston|Boston
+2|V|Dans quelle ville s’est déroulé cet événement, la première Exposition universelle en 1851 ?|In which city did this event take place, the first Great Exhibition in 1851?|Londres|London
+3|V|Dans quelle ville s’est déroulé cet événement, le couronnement de Napoléon en 1804 ?|In which city did this event take place, Napoleon’s coronation in 1804?|Paris|Paris
+4|V|Dans quelle ville s’est déroulé cet événement, le congrès diplomatique de 1814-1815 en Autriche ?|In which city did this event take place, the 1814–15 diplomatic congress in Austria?|Vienne|Vienna
+5|V|Dans quelle ville s’est déroulé cet événement, l’assassinat de François-Ferdinand en 1914 ?|In which city did this event take place, the 1914 assassination of Franz Ferdinand?|Sarajevo|Sarajevo
+1|H|Quel penseur a signé « Candide » ?|Which thinker wrote “Candide”?|Voltaire|Voltaire
+2|H|Quel penseur a signé « Du contrat social » ?|Which thinker wrote “The Social Contract”?|Jean-Jacques Rousseau|Jean-Jacques Rousseau
+3|H|Quel penseur a signé « De l’esprit des lois » ?|Which thinker wrote “The Spirit of the Laws”?|Montesquieu|Montesquieu
+4|H|Quel penseur a signé « La Richesse des nations » ?|Which thinker wrote “The Wealth of Nations”?|Adam Smith|Adam Smith
+5|H|Quel penseur a signé « Léviathan en 1651 » ?|Which thinker wrote “Leviathan in 1651”?|Thomas Hobbes|Thomas Hobbes

@@ -56,3 +56,45 @@
 5|V|cui|Cette gousse verte et gluante épaissit bien des ragoûts de Louisiane.|This slimy green pod thickens many Louisiana stews.|l'okra (ou gombo)|Okra|img:Hong Kong Okra Aug 25 2012.JPG
 5|V|pla|Cet arbre de Californie appartient à l'espèce la plus massive du monde.|This California tree belongs to the most massive species in the world.|le séquoia géant|the giant sequoia|img:Grizzly Giant Mariposa Grove.jpg
 5|A|ani|Avec un bec d'environ 20 cm, c'est le plus grand de sa famille. Quel oiseau est-ce?|With a bill about 20 cm long, it is the largest of its family. What bird is it?|le toucan toco|the toco toucan|img:006 Toco toucan in Encontro das Águas State Park Photo by Giles Laurent (cropped).jpg
+1|M|esp|Quelle est la réponse à cet indice sur l’image, plus grand satellite de cette planète ?|What is the answer to this picture clue, largest moon of this planet?|Titan|Titan|img:Saturn global view from Cassini, rings open Better Colour.png
+2|M|esp|Quelle est la réponse à cet indice sur l’image, nom de la tempête géante de cette planète ?|What is the answer to this picture clue, name of its giant storm?|Grande Tache rouge|Great Red Spot|img:Jupiter OPAL 2024.png
+3|M|esp|Quelle est la réponse à cet indice sur l’image, nom du plus haut volcan de cette planète ?|What is the answer to this picture clue, tallest volcano on this planet?|Olympus Mons|Olympus Mons|img:Mars - August 30 2021 - Flickr - Kevin M. Gill.png
+4|M|esp|Quelle est la réponse à cet indice sur l’image, astre au premier plan ?|What is the answer to this picture clue, body in the foreground?|Lune|Moon|img:NASA-Apollo8-Dec24-Earthrise.jpg
+5|M|esp|Quelle est la réponse à cet indice sur l’image, plus grand satellite de ce monde ?|What is the answer to this picture clue, largest moon of this world?|Charon|Charon|img:Pluto in True Color - High-Res.png
+1|L|nat|Quel lieu est associé à cette image, province canadienne ?|Which location is associated with this picture, Canadian province?|Ontario|Ontario|img:3Falls Niagara.jpg
+2|L|nat|Quel lieu est associé à cette image, fleuve qui a creusé ce canyon ?|Which location is associated with this picture, river that carved this canyon?|Colorado|Colorado|img:Canyon River Tree (165872763).jpeg
+3|L|nat|Quel lieu est associé à cette image, île principale où se trouve ce sommet ?|Which location is associated with this picture, main island containing this peak?|Honshū|Honshū|img:View of Mount Fuji from Ōwakudani 20211202.jpg
+4|L|nat|Quel lieu est associé à cette image, division administrative australienne ?|Which location is associated with this picture, Australian administrative division?|Territoire du Nord|Northern Territory|img:ULURU.jpg
+5|L|qc|Quel lieu est associé à cette image, région touristique québécoise ?|Which location is associated with this picture, Quebec tourism region?|Gaspésie|Gaspé Peninsula|img:Percé, Quebec, Canada 2.jpg
+1|L|qc|Quel lieu est associé à cette image, province dont cet oiseau est l’emblème ?|Which location is associated with this picture, province represented by this bird?|Québec|Quebec|img:Snowy Owl - Schnee-Eule.jpg
+2|L|ani|Quel lieu est associé à cette image, désert africain de ce renard ?|Which location is associated with this picture, African desert home of this fox?|Sahara|Sahara|img:Fennec Fox Vulpes zerda.jpg
+3|L|ani|Quel lieu est associé à cette image, île d’origine de ce primate ?|Which location is associated with this picture, island native to this primate?|Madagascar|Madagascar|img:Ring-tailed lemur (Lemur catta).jpg
+4|L|ani|Quel lieu est associé à cette image, île au large de Perth célèbre pour cet animal ?|Which location is associated with this picture, island off Perth known for this animal?|Rottnest|Rottnest|img:Setonix brachyurus on Rottnest Island 1.jpg
+5|L|ani|Quel lieu est associé à cette image, île australienne qui lui donne son nom ?|Which location is associated with this picture, Australian island it is named for?|Tasmanie|Tasmania|img:Sarcophilus harrisii taranna.jpg
+1|M|ani|À quel groupe appartient l’animal photographié ?|Which group does this animal belong to?|insectes|insects|img:Monarch Butterfly Danaus plexippus Male 2664px.jpg
+2|M|ani|À quel groupe appartient l’animal photographié ?|Which group does this animal belong to?|poissons|fish|img:Hippocampus hippocampus (on Ascophyllum nodosum).jpg
+3|M|ani|À quel groupe appartient l’animal photographié ?|Which group does this animal belong to?|cétacés|cetaceans|img:Oceanogràfic 29102004.jpg
+4|M|ani|À quel groupe appartient l’animal photographié ?|Which group does this animal belong to?|monotrèmes|monotremes|img:Duck-billed platypus (Ornithorhynchus anatinus) Scottsdale.jpg
+5|M|ani|À quel groupe appartient l’animal photographié ?|Which group does this animal belong to?|rongeurs|rodents|img:Capybaracropped.jpg
+1|M|ani|À quel groupe appartient l’animal photographié ?|Which group does this animal belong to?|amphibiens|amphibians|img:Axolotl ganz.jpg
+2|M|ani|À quel groupe appartient l’animal photographié ?|Which group does this animal belong to?|cervidés|deer|img:Alaska moose.jpg
+3|M|ani|À quel groupe appartient l’animal photographié ?|Which group does this animal belong to?|mangoustes|mongooses|img:Meerkat (Suricata suricatta) Tswalu.jpg
+4|M|ani|À quel groupe appartient l’animal photographié ?|Which group does this animal belong to?|cétacés|cetaceans|img:Нарвал в российской Арктике.jpg
+5|M|can|À quel groupe appartient l’animal photographié ?|Which group does this animal belong to?|mustélidés|mustelids|img:Järv1.jpg
+1|M|pla|Quel détail correspond à cette image, petites proies habituelles ?|Which detail matches this image, typical small prey?|insectes|insects|img:Venus Flytrap showing trigger hairs.jpg
+2|M|cui|Quel détail correspond à cette image, famille de plantes épineuses ?|Which detail matches this image, spiny plant family?|cactus|cacti|img:Pitaya cross section ed2.jpg
+3|M|cui|Quel détail correspond à cette image, partie centrale comestible ?|Which detail matches this image, edible centre?|cœur|heart|img:Artichoke J1.jpg
+4|M|ani|Quel détail correspond à cette image, protéine des écailles et de nos ongles ?|Which detail matches this image, protein in the scales and our nails?|kératine|keratin|img:Eupholidota.jpg
+5|M|ani|Quel détail correspond à cette image, couleur des pattes qui attirent les partenaires ?|Which detail matches this image, colour of the feet used in courtship?|bleu|blue|img:Blue-footed-booby.jpg
+1|M|ani|Quel détail correspond à cette image, plus proche parent vivant au long cou ?|Which detail matches this image, closest long-necked living relative?|girafe|giraffe|img:Saint-Aignan (Loir-et-Cher). Okapi.jpg
+2|M|ani|Quel détail correspond à cette image, appendice très développé du mâle ?|Which detail matches this image, male’s enlarged facial feature?|nez|nose|img:Proboscis Monkey in Borneo.jpg
+3|M|ani|Quel détail correspond à cette image, principal aliment de ce mammifère ?|Which detail matches this image, main food of this mammal?|bambou|bamboo|img:Red Panda (24986761703).jpg
+4|M|esp|Quel détail correspond à cette image, force qui maintient cette station en orbite ?|Which detail matches this image, force keeping this station in orbit?|gravité|gravity|img:The station pictured from the SpaceX Crew Dragon 5.jpg
+5|M|esp|Quel détail correspond à cette image, type morphologique de cette galaxie ?|Which detail matches this image, morphological galaxy type?|spirale|spiral|img:M31-Andromede-16-09-2023-Hamois.jpg
+1|L|nat|Quel lieu cette image évoque-t-elle, chaîne européenne ?|What place does this picture evoke, European mountain range?|Alpes|Alps|img:Matterhorn from Domhütte - 2.jpg
+2|L|nat|Quel lieu cette image évoque-t-elle, nom du site du nord du Vietnam ?|What place does this picture evoke, name of this northern Vietnamese site?|Ha Long|Ha Long|img:Ha Long Bay in 2019.jpg
+3|L|nat|Quel lieu cette image évoque-t-elle, parc national américain ?|What place does this picture evoke, US national park?|Yellowstone|Yellowstone|img:Yellowstone National Park (WY, USA), Old Faithful Geyser -- 2022 -- 2599.jpg
+4|L|cui|Quel lieu cette image évoque-t-elle, région du monde d’origine ?|What place does this picture evoke, native world region?|Asie du Sud-Est|Southeast Asia|img:Durian in black.jpg
+5|L|pla|Quel lieu cette image évoque-t-elle, continent d’origine de l’espèce Adansonia digitata ?|What place does this picture evoke, native continent of Adansonia digitata?|Afrique|Africa|img:Baobab Adansonia digitata.jpg
+1|L|ani|Quel lieu cette image évoque-t-elle, continent de cet oiseau ?|What place does this picture evoke, this bird’s native continent?|Afrique|Africa|img:Balaeniceps rex -Ueno Zoo, Tokyo, Japan-8a.jpg
+2|L|ani|Dans quel type de milieu aquatique cette raie vit-elle naturellement ?|What type of aquatic environment is this ray native to?|marin|marine|img:Dharavandhoo Thila - Manata Black Pearl.JPG

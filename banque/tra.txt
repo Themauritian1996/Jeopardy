@@ -76,3 +76,28 @@
 F|M|Depuis 325, on calcule la date de cette fête à l'aide de l'équinoxe de printemps et de la pleine lune, d'où ses déplacements.|Since the year 325, the date of this holiday has been worked out using the spring equinox and the full moon, which is why it moves.|Pâques|Easter
 F|V|Chaque année, la Nouvelle-Écosse offre un sapin géant à cette ville américaine, en souvenir du secours reçu après l'explosion de Halifax.|Every year, Nova Scotia sends a giant tree to this American city, in memory of help received after the Halifax Explosion.|Boston|Boston
 F|M|En 1955, un enfant a appelé par erreur un centre de défense aérienne; son successeur, cet organisme canado-américain, suit chaque année le père Noël au radar.|In 1955, a child's phone call reached an air defence centre by mistake; its successor, this Canada-U.S. organization, tracks Santa's sleigh every year.|le NORAD|NORAD
+1|N|Dans quel pays cette fête est-elle née, la fête des morts avec des calaveras ?|Which country is the birthplace of Day of the Dead with calaveras?|Mexique|Mexico
+2|N|Dans quel pays cette fête est-elle née, la fête de la bière de Munich ?|Which country is the birthplace of Munich’s Oktoberfest?|Allemagne|Germany
+3|N|Dans quel pays cette fête est-elle née, la Tomatina de Buñol ?|Which country is the birthplace of La Tomatina in Buñol?|Espagne|Spain
+4|N|Dans quel pays cette fête est-elle née, le festival de Songkran à Chiang Mai ?|Which country is the birthplace of Songkran in Chiang Mai?|Thaïlande|Thailand
+5|N|Dans quel pays cette fête est-elle née, la fête de Timkat à Gondar ?|Which country is the birthplace of Timkat in Gondar?|Éthiopie|Ethiopia
+1|M|À quelle religion est associée la fête de Pâques ?|Which religion celebrates Easter?|christianisme|Christianity
+2|M|À quelle religion est associée la fête de Hanoucca ?|Which religion celebrates Hanukkah?|judaïsme|Judaism
+3|M|À quelle religion est associée la fête de l’Aïd el-Fitr ?|Which religion celebrates Eid al-Fitr?|islam|Islam
+4|M|À quelle religion est associée la fête de Vesak ?|Which religion celebrates Vesak?|bouddhisme|Buddhism
+5|M|À quelle religion est associée la fête de la naissance de Guru Nanak ?|Which religion celebrates Guru Nanak’s birthday?|sikhisme|Sikhism
+1|V|Dans quelle ville se déroule le carnaval brésilien du Sambodrome Marquês de Sapucaí ?|Which city hosts the Brazilian carnival at the Marquês de Sapucaí Sambadrome?|Rio de Janeiro|Rio de Janeiro
+2|V|Dans quelle ville se déroule le célèbre carnaval masqué de la lagune italienne ?|Which city hosts Italy’s famous masked lagoon carnival?|Venise|Venice
+3|V|Dans quelle ville se déroule le Mardi gras de Louisiane au quartier français ?|Which city hosts Louisiana Mardi Gras in the French Quarter?|La Nouvelle-Orléans|New Orleans
+4|V|Dans quelle ville se déroule la course de taureaux de la San Fermín ?|Which city hosts the San Fermín bull run?|Pampelune|Pamplona
+5|V|Dans quelle ville se déroule la course hippique du Palio sur la Piazza del Campo ?|Which city hosts the Palio horse race on Piazza del Campo?|Sienne|Siena
+1|D|Quel jour du mois célèbre-t-on Noël en décembre ?|On what day of the month is Christmas in December celebrated?|25|25
+2|D|Quel jour du mois célèbre-t-on la Saint-Valentin en février ?|On what day of the month is Valentine’s Day in February celebrated?|14|14
+3|D|Quel jour du mois célèbre-t-on la Saint-Patrick en mars ?|On what day of the month is St Patrick’s Day in March celebrated?|17|17
+4|D|Quel jour du mois célèbre-t-on la fête nationale du Québec en juin ?|On what day of the month is Quebec’s national holiday in June celebrated?|24|24
+5|D|Quel jour du mois célèbre-t-on la fête nationale de l’Australie en janvier ?|On what day of the month is Australia Day in January celebrated?|26|26
+1|M|Quelle tradition ou quel objet associe-t-on à Noël, plante sous laquelle on s’embrasse ?|Which tradition or object fits Christmas, plant to kiss under?|gui|mistletoe
+2|M|Quelle tradition ou quel objet associe-t-on à la fête des Rois, caché dans la galette ?|Which tradition or object fits Epiphany, hidden in the cake?|fève|charm
+3|M|Quelle tradition ou quel objet associe-t-on à Hanoucca, toupie à quatre faces en yiddish ?|Which tradition or object fits Hanukkah, four-sided spinning top in Yiddish?|dreidel|dreidel
+4|M|Quel est le nom du tapis utilisé pour les prières dans la tradition musulmane, en arabe ?|What is the Arabic name for a Muslim prayer rug?|sajjada|sajjada
+5|M|Quel objet contenant un parchemin fixe-t-on au montant de la porte dans la tradition juive ?|What parchment case is attached to a doorpost in Jewish tradition?|mezouza|mezuzah

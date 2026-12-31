@@ -76,3 +76,28 @@
 F|M|L'éruption du volcan Tambora, l'année précédente, a privé d'été l'Europe et l'Amérique du Nord cette année-là.|The eruption of Mount Tambora the year before robbed Europe and North America of their summer in this year.|1816|1816
 F|B|En Utah, une forêt de 47 000 troncs appelée Pando est en réalité un seul individu de cette espèce aux feuilles frémissantes.|In Utah, a forest of 47,000 trunks called Pando is really a single individual of this species with quivering leaves.|le peuplier faux-tremble|the quaking aspen (trembling aspen)
 F|B|Pour un botaniste, ses « graines » sont les vrais fruits, et la partie rouge qu'on mange n'est qu'un faux fruit gonflé.|To a botanist, its "seeds" are the real fruits, and the red part we eat is just a swollen false fruit.|la fraise|the strawberry
+1|M|Quelle partie de la plante mange-t-on surtout avec la laitue ?|Which plant part do we mainly eat in lettuce?|feuille|leaf
+2|M|Quelle partie de la plante mange-t-on surtout avec la carotte ?|Which plant part do we mainly eat in carrots?|racine|root
+3|M|Quelle partie de la plante mange-t-on surtout avec le céleri en branches ?|Which plant part do we mainly eat in stalk celery?|pétiole|petiole
+4|M|Quelle partie de la plante mange-t-on surtout avec la cannelle ?|Which plant part do we mainly eat in cinnamon?|écorce|bark
+5|M|Quelle partie de la plante mange-t-on surtout avec le clou de girofle ?|Which plant part do we mainly eat in cloves?|bouton floral|flower bud
+1|M|Quel arbre produit ce fruit, la samare simple de l’espèce Fraxinus excelsior ?|Which plant produces this fruit, the single winged fruit of Fraxinus excelsior?|frêne|ash
+2|M|Quel nom latin de genre porte l’arbre qui produit les olives ?|What is the Latin genus name of the plant that produces olives?|Olea|Olea
+3|M|Quel arbre produit ce fruit, la faîne ?|Which plant produces this fruit, beechnut?|hêtre|beech
+4|M|Quel arbre produit ce fruit, la cabosse dont vient le chocolat ?|Which plant produces this fruit, pod used to make chocolate?|cacaoyer|cacao tree
+5|M|Quel arbre produit ce fruit, la samare double du symbole canadien ?|Which plant produces this fruit, paired winged fruit of Canada’s emblematic tree?|érable|maple
+1|M|Quelle plante fournit traditionnellement la matière première de la tequila ?|Which plant traditionally supplies the raw material for tequila?|agave|agave
+2|M|À quelle famille botanique appartient la plante utilisée pour la moutarde de Dijon ?|Which plant traditionally supplies the raw material for Dijon mustard, which botanical family?|brassicacées|Brassicaceae
+3|M|Quelle plante fournit traditionnellement la matière première du caoutchouc naturel des plantations tropicales ?|Which plant traditionally supplies the raw material for natural rubber in tropical plantations?|hévéa|Hevea brasiliensis
+4|M|Quelle plante fournit traditionnellement la matière première du bouchon naturel d’une bouteille de vin ?|Which plant traditionally supplies the raw material for a natural wine stopper?|chêne-liège|cork oak
+5|M|Quelle espèce végétale produit la fibre textile qu’on appelle sisal ?|Which plant species supplies the textile fibre called sisal?|Agave sisalana|Agave sisalana
+1|M|Quelle plante porte le nom scientifique Zea mays ?|Which plant has the scientific name Zea mays?|maïs|corn
+2|M|Quelle plante porte le nom scientifique Oryza sativa ?|Which plant has the scientific name Oryza sativa?|riz|rice
+3|M|Quelle plante porte le nom scientifique Solanum tuberosum ?|Which plant has the scientific name Solanum tuberosum?|pomme de terre|potato
+4|M|Quelle plante porte le nom scientifique Helianthus annuus ?|Which plant has the scientific name Helianthus annuus?|tournesol|sunflower
+5|M|Quelle plante porte le nom scientifique Triticum aestivum ?|Which plant has the scientific name Triticum aestivum?|blé tendre|bread wheat
+1|M|Quel terme écologique décrit la diversité du vivant ?|Which ecological term describes the variety of life?|biodiversité|biodiversity
+2|M|Quel terme écologique décrit une espèce présente naturellement dans une seule région, en un adjectif ?|Which ecological term describes a species native to just one region, in one adjective?|endémique|endemic
+3|M|Quel terme écologique décrit un échange favorable aux deux espèces ?|Which ecological term describes an interaction benefiting both species?|mutualisme|mutualism
+4|M|Quel terme écologique décrit un enrichissement excessif de l’eau en nutriments ?|Which ecological term describes excessive nutrient enrichment of water?|eutrophisation|eutrophication
+5|M|Quel terme écologique décrit la hausse de concentration d’un polluant à chaque étage alimentaire ?|Which ecological term describes increasing pollutant concentration up a food chain?|bioamplification|biomagnification

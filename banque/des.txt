@@ -76,3 +76,28 @@
 F|M|Caché dans presque tous les films de Pixar, ce code est le numéro d'un local de l'école d'art CalArts.|Hidden in almost every Pixar film, this code is the number of a classroom at the CalArts school.|A113|A113
 F|M|Plus simples à dessiner et moins coûteuses à animer, les mains de Mickey ou de Homer ont chacune ce nombre de doigts, pouce compris.|Easier to draw and cheaper to animate, the hands of Mickey and Homer each have this many digits, thumb included.|quatre|four
 F|M|Dans le logo de Pixar, cet objet surnommé Luxo Jr. sautille et écrase la lettre I.|In the Pixar logo, this object known as Luxo Jr. hops along and squashes the letter I.|une lampe de bureau|a desk lamp
+1|O|Dans quel film d’animation rencontre-t-on Sid et Manny ?|Which animated film features Sid and Manny?|L’Âge de glace|Ice Age
+2|O|Dans quel film d’animation rencontre-t-on Judy Hopps et Nick Wilde ?|Which animated film features Judy Hopps and Nick Wilde?|Zootopie|Zootopia
+3|O|Dans quel film d’animation rencontre-t-on Kuzco et Pacha ?|Which animated film features Kuzco and Pacha?|The Emperor’s New Groove|The Emperor’s New Groove
+4|O|Dans quel film d’animation rencontre-t-on Hiro et Baymax ?|Which animated film features Hiro and Baymax?|Les Nouveaux Héros|Big Hero 6
+5|O|Dans quel film d’animation rencontre-t-on Chihiro et Haku, titre international anglais ?|Which animated film features Chihiro and Haku?|Spirited Away|Spirited Away
+1|A|Quel animal est Dumbo dans ce film d’animation ?|What animal is Dumbo in this animated film?|éléphant|elephant
+2|A|Quel animal est Po, maître du kung-fu, espèce précise dans ce film d’animation ?|What animal is Po in the DreamWorks kung fu films, specific species in this animated film?|panda géant|giant panda
+3|A|Quel animal est Pascal dans Raiponce dans ce film d’animation ?|What animal is Pascal in Tangled in this animated film?|caméléon|chameleon
+4|A|Quel animal est Meeko dans Pocahontas dans ce film d’animation ?|What animal is Meeko in Pocahontas in this animated film?|raton laveur|raccoon
+5|A|Quel animal est Dory dans Le Monde de Nemo, espèce précise dans ce film d’animation ?|What animal is Dory in Finding Nemo, specific species in this animated film?|poisson-chirurgien bleu|blue tang
+1|H|Qui réalise ce long métrage animé, « Mon voisin Totoro » ?|Who directed this animated feature, “My Neighbor Totoro”?|Hayao Miyazaki|Hayao Miyazaki
+2|H|Qui réalise ce long métrage animé, « Your Name » ?|Who directed this animated feature, “Your Name”?|Makoto Shinkai|Makoto Shinkai
+3|H|Qui réalise ce long métrage animé, « Le Tombeau des lucioles » ?|Who directed this animated feature, “Grave of the Fireflies”?|Isao Takahata|Isao Takahata
+4|H|Qui réalise ce long métrage animé, « Coraline » ?|Who directed this animated feature, “Coraline”?|Henry Selick|Henry Selick
+5|H|Qui réalise ce long métrage animé, « Perfect Blue » ?|Who directed this animated feature, “Perfect Blue”?|Satoshi Kon|Satoshi Kon
+1|W|Quel est le prénom de la sœur d’Elsa ?|What is the first name of Elsa’s sister?|Anna|Anna
+2|W|Quel est le prénom de la fille aînée des Simpson ?|What is the first name of the eldest Simpson daughter?|Lisa|Lisa
+3|W|Quel est le prénom de la femme de Fred Pierrafeu en anglais ?|What is the first name of Fred Flintstone’s wife in English?|Wilma|Wilma
+4|W|Quel est le prénom de la fille de Bob et Hélène dans Les Indestructibles ?|What is the first name of Bob and Helen’s daughter in The Incredibles?|Violette|Violet
+5|W|Quel est le prénom de la sœur aînée de Lilo ?|What is the first name of Lilo’s older sister?|Nani|Nani
+1|G|Quelle entreprise a produit le film « Shrek » ?|Which company made “Shrek”?|DreamWorks Animation|DreamWorks Animation
+2|G|Quelle entreprise a produit le film « WALL-E » ?|Which company made “WALL-E”?|Pixar|Pixar
+3|G|Quelle entreprise a produit le film « Ponyo » ?|Which company made “Ponyo”?|Studio Ghibli|Studio Ghibli
+4|G|Quelle entreprise a produit le film « Les Minions » ?|Which company made “Minions”?|Illumination|Illumination
+5|G|Quelle entreprise a produit le film « Kubo et l’Armure magique » ?|Which company made “Kubo and the Two Strings”?|Laika|Laika

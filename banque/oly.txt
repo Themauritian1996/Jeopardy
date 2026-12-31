@@ -76,3 +76,28 @@
 F|V|Première hôtesse des Jeux d'été dans l'hémisphère Sud, cette ville a laissé l'équitation à la Suède à cause de sa quarantaine.|The first Southern Hemisphere city to host the Summer Games, it left the equestrian events to Sweden because of quarantine laws.|Melbourne|Melbourne
 F|N|Aux Jeux de 1936, ce minuscule pays alpin a découvert que son drapeau était identique à celui d'Haïti; il y a ajouté une couronne.|At the 1936 Games, this tiny Alpine country found out its flag was identical to Haiti's, so it added a crown.|le Liechtenstein|Liechtenstein
 F|H|Cinq fois médaillé d'or en natation dans les années 1920, il est ensuite devenu le Tarzan le plus célèbre du cinéma.|A five-time swimming gold medallist in the 1920s, he went on to become the most famous Tarzan in the movies.|Johnny Weissmuller|Johnny Weissmuller
+1|V|Quelle ville a accueilli les Jeux d’été de 2008 ?|Which city hosted the 2008 Summer Games?|Pékin|Beijing
+2|V|Quelle ville a accueilli les Jeux d’été de 2000 ?|Which city hosted the 2000 Summer Games?|Sydney|Sydney
+3|V|Quelle ville a accueilli les Jeux d’été de 1984 ?|Which city hosted the 1984 Summer Games?|Los Angeles|Los Angeles
+4|V|Quelle ville a accueilli les Jeux d’été de 1988 ?|Which city hosted the 1988 Summer Games?|Séoul|Seoul
+5|V|Quelle ville a accueilli les Jeux d’été de 1952 ?|Which city hosted the 1952 Summer Games?|Helsinki|Helsinki
+1|V|Quelle ville a accueilli les Jeux d’hiver de 2014 ?|Which city hosted the 2014 Winter Games?|Sotchi|Sochi
+2|V|Quelle ville a accueilli les Jeux d’hiver de 2006 ?|Which city hosted the 2006 Winter Games?|Turin|Turin
+3|V|Quelle ville a accueilli les Jeux d’hiver de 2018 ?|Which city hosted the 2018 Winter Games?|Pyeongchang|Pyeongchang
+4|V|Quelle ville a accueilli les Jeux d’hiver de 1994 ?|Which city hosted the 1994 Winter Games?|Lillehammer|Lillehammer
+5|V|Quelle ville a accueilli les Jeux d’hiver de 1984 ?|Which city hosted the 1984 Winter Games?|Sarajevo|Sarajevo
+1|M|Dans quel sport olympique Simone Biles a-t-elle remporté l’or ?|In which Olympic sport did Simone Biles win gold?|gymnastique artistique|artistic gymnastics
+2|M|Dans quel sport olympique Katie Ledecky a-t-elle remporté l’or ?|In which Olympic sport did Katie Ledecky win gold?|natation|swimming
+3|M|Dans quel sport olympique Mikaela Shiffrin a-t-elle remporté l’or ?|In which Olympic sport did Mikaela Shiffrin win gold?|ski alpin|alpine skiing
+4|M|Dans quel sport olympique Clara Hughes à Turin a-t-elle remporté l’or ?|In which Olympic sport did Clara Hughes in Turin win gold?|patinage de vitesse|speed skating
+5|M|Dans quel sport olympique Valentina Vezzali a-t-elle remporté l’or ?|In which Olympic sport did Valentina Vezzali win gold?|escrime|fencing
+1|N|Quelle délégation olympique représentait Usain Bolt ?|Which Olympic delegation did Usain Bolt represent?|Jamaïque|Jamaica
+2|N|Quelle délégation olympique représentait Penny Oleksiak ?|Which Olympic delegation did Penny Oleksiak represent?|Canada|Canada
+3|N|Quelle délégation olympique représentait Eliud Kipchoge ?|Which Olympic delegation did Eliud Kipchoge represent?|Kenya|Kenya
+4|N|Quelle délégation olympique représentait Nadia Comăneci ?|Which Olympic delegation did Nadia Comăneci represent?|Roumanie|Romania
+5|N|Quelle délégation olympique représentait Hicham El Guerrouj ?|Which Olympic delegation did Hicham El Guerrouj represent?|Maroc|Morocco
+1|M|À quelle discipline olympique appartient cette épreuve, le 100 m papillon ?|Which Olympic sport features 100 m butterfly?|natation|swimming
+2|M|À quelle discipline olympique appartient cette épreuve, le saut à la perche ?|Which Olympic sport features pole vault?|athlétisme|athletics
+3|M|À quelle discipline olympique appartient cette épreuve, le slalom géant masculin sur deux skis ?|Which Olympic sport features men’s giant slalom on two skis?|ski alpin|alpine skiing
+4|M|À quelle discipline olympique appartient cette épreuve, la poursuite par équipes sur vélodrome ?|Which Olympic sport features team pursuit on a velodrome?|cyclisme sur piste|track cycling
+5|M|À quelle discipline olympique appartient cette épreuve, le deux sans barreur sur 2 000 m ?|Which Olympic sport features the 2,000 m coxless pair?|aviron|rowing

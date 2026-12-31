@@ -76,3 +76,28 @@
 F|N|Ce pays a émis un timbre-poste montrant le but de Peter Forsberg qui lui avait donné l'or olympique contre le Canada en 1994.|This country issued a postage stamp showing the Peter Forsberg goal that earned it Olympic gold over Canada in 1994.|la Suède|Sweden
 F|H|Surnommé « le Concombre de Chicoutimi » pour son sang-froid, ce gardien mort en 1926 a donné son nom à un trophée.|Nicknamed the "Chicoutimi Cucumber" for staying so cool, this goalie, who died in 1926, gave his name to a trophy.|Georges Vézina|Georges Vézina
 F|D|Pour cette saison de la LNH, annulée par un lock-out, on a gravé sur la Coupe Stanley qu'elle n'avait pas été jouée.|For this NHL season, wiped out by a lockout, the engraving on the Stanley Cup states that it was not played.|2004-2005|2004-05
+1|G|Quelle équipe de la LNH a repêché Sidney Crosby ?|Which NHL team drafted Sidney Crosby?|Penguins de Pittsburgh|Pittsburgh Penguins
+2|G|Quelle équipe de la LNH a repêché Connor McDavid ?|Which NHL team drafted Connor McDavid?|Oilers d’Edmonton|Edmonton Oilers
+3|G|Quelle équipe de la LNH a repêché Auston Matthews ?|Which NHL team drafted Auston Matthews?|Maple Leafs de Toronto|Toronto Maple Leafs
+4|G|Quelle équipe de la LNH a repêché Joe Thornton ?|Which NHL team drafted Joe Thornton?|Bruins de Boston|Boston Bruins
+5|G|Quelle équipe de la LNH a repêché Dominik Hašek ?|Which NHL team drafted Dominik Hašek?|Blackhawks de Chicago|Chicago Blackhawks
+1|H|Quel joueur portait le numéro 99 à Edmonton ?|Which player wore number 99 in Edmonton?|Wayne Gretzky|Wayne Gretzky
+2|H|Quel joueur portait le numéro 8 à Washington lors de la conquête de 2018 ?|Which player wore number 8 for Washington in the 2018 Cup run?|Alex Ovechkin|Alex Ovechkin
+3|H|Quel joueur portait le numéro 33 devant le filet à Montréal en 1993 ?|Which player wore number 33 in goal for Montreal in 1993?|Patrick Roy|Patrick Roy
+4|H|Quel joueur portait le numéro 5 à la défense à Detroit en 2008 ?|Which player wore number 5 on defence for Detroit in 2008?|Nicklas Lidström|Nicklas Lidström
+5|H|Quel joueur portait le numéro 19 comme capitaine à Detroit en 1997 ?|Which player wore number 19 as Detroit captain in 1997?|Steve Yzerman|Steve Yzerman
+1|V|Dans quelle ville de la LNH jouaient les Flames en 2023 ?|Which NHL city was home to the Flames in 2023?|Calgary|Calgary
+2|V|Dans quelle ville de la LNH jouaient les Canucks en 2023 ?|Which NHL city was home to the Canucks in 2023?|Vancouver|Vancouver
+3|V|Dans quelle ville de la LNH jouaient les Kraken en 2023 ?|Which NHL city was home to the Kraken in 2023?|Seattle|Seattle
+4|V|Dans quelle ville de la LNH jouaient les Blue Jackets en 2023 ?|Which NHL city was home to the Blue Jackets in 2023?|Columbus|Columbus
+5|V|Dans quelle ville de la LNH jouaient les Predators en 2023 ?|Which NHL city was home to the Predators in 2023?|Nashville|Nashville
+1|N|De quel pays Joe Sakic a-t-il porté les couleurs aux Jeux olympiques de 2006 ?|Which country did Joe Sakic represent at the 2006 Olympics?|Canada|Canada
+2|N|De quel pays Mats Sundin a-t-il porté les couleurs aux Jeux olympiques de 2006 ?|Which country did Mats Sundin represent at the 2006 Olympics?|Suède|Sweden
+3|N|De quel pays Alexander Ovechkin a-t-il porté les couleurs aux Jeux olympiques de 2006 ?|Which country did Alexander Ovechkin represent at the 2006 Olympics?|Russie|Russia
+4|N|De quel pays Marián Hossa a-t-il porté les couleurs aux Jeux olympiques de 2006 ?|Which country did Marián Hossa represent at the 2006 Olympics?|Slovaquie|Slovakia
+5|N|De quel pays Jaromír Jágr a-t-il porté les couleurs aux Jeux olympiques de 2006 ?|Which country did Jaromír Jágr represent at the 2006 Olympics?|Tchéquie|Czech Republic
+1|G|Quelle équipe a remporté la coupe Stanley en 2023 ?|Which team won the Stanley Cup in 2023?|Golden Knights de Vegas|Vegas Golden Knights
+2|G|Quelle équipe a remporté la coupe Stanley en 2024 ?|Which team won the Stanley Cup in 2024?|Panthers de la Floride|Florida Panthers
+3|G|Quelle équipe a remporté la coupe Stanley en 2018 ?|Which team won the Stanley Cup in 2018?|Capitals de Washington|Washington Capitals
+4|G|Quelle équipe a remporté la coupe Stanley en 2011 ?|Which team won the Stanley Cup in 2011?|Bruins de Boston|Boston Bruins
+5|G|Quelle équipe a remporté la coupe Stanley en 2006 ?|Which team won the Stanley Cup in 2006?|Hurricanes de la Caroline|Carolina Hurricanes

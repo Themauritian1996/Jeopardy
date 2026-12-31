@@ -76,3 +76,28 @@
 F|N|De 1977 à 2011, le drapeau de ce pays d'Afrique du Nord était un simple rectangle vert, sans aucun motif.|From 1977 to 2011, this North African country's flag was a plain green rectangle with no design at all.|la Libye|Libya
 F|N|La plus longue frontière terrestre de la France n'est pas en Europe : elle la sépare de ce pays.|France's longest land border isn't in Europe at all: it's the one it shares with this country.|le Brésil|Brazil
 F|N|Le drapeau de ce pays d'Afrique centrale est presque identique à celui de la Roumanie : bleu, jaune et rouge à la verticale.|This Central African country's flag is almost identical to Romania's: vertical stripes of blue, yellow and red.|le Tchad|Chad
+1|N|Quel pays utilise le code international .uk sur Internet ?|Which country uses the Internet country code .uk?|Royaume-Uni|United Kingdom
+2|N|Quel pays utilise le code international .de sur Internet ?|Which country uses the Internet country code .de?|Allemagne|Germany
+3|N|Quel pays utilise le code international .es sur Internet ?|Which country uses the Internet country code .es?|Espagne|Spain
+4|N|Quel pays utilise le code international .ch sur Internet ?|Which country uses the Internet country code .ch?|Suisse|Switzerland
+5|N|Quel pays utilise le code international .za sur Internet ?|Which country uses the Internet country code .za?|Afrique du Sud|South Africa
+1|N|Dans quel pays paie-t-on en yens ?|In which country would you pay in yen?|Japon|Japan
+2|N|Dans quel pays paie-t-on en bahts ?|In which country would you pay in baht?|Thaïlande|Thailand
+3|N|Dans quel pays paie-t-on en zlotys ?|In which country would you pay in zloty?|Pologne|Poland
+4|N|Dans quel pays paie-t-on en forints ?|In which country would you pay in forints?|Hongrie|Hungary
+5|N|Dans quel pays paie-t-on en lari ?|In which country would you pay in lari?|Géorgie|Georgia
+1|N|À quel pays appartient l’île de Sicile ?|Which country does the island of Sicily belong to?|Italie|Italy
+2|N|À quel pays appartient l’île de Corse ?|Which country does the island of Corsica belong to?|France|France
+3|N|À quel pays appartient l’île de Tasmanie ?|Which country does the island of Tasmania belong to?|Australie|Australia
+4|N|À quel pays appartient l’île de Jeju ?|Which country does the island of Jeju belong to?|Corée du Sud|South Korea
+5|N|À quel pays appartient l’île de Socotra ?|Which country does the island of Socotra belong to?|Yémen|Yemen
+1|N|Dans quel pays se situent ces deux villes, Cancún et Guadalajara ?|Which country contains both Cancún and Guadalajara?|Mexique|Mexico
+2|N|Dans quel pays se situent ces deux villes, Lima et Cusco ?|Which country contains both Lima and Cusco?|Pérou|Peru
+3|N|Dans quel pays se situent ces deux villes, Fès et Tanger ?|Which country contains both Fez and Tangier?|Maroc|Morocco
+4|N|Dans quel pays se situent ces deux villes, Hanoï et Hué ?|Which country contains both Hanoi and Hue?|Vietnam|Vietnam
+5|N|Dans quel pays se situent ces deux villes, Samarkand et Boukhara ?|Which country contains both Samarkand and Bukhara?|Ouzbékistan|Uzbekistan
+1|N|Quel drapeau national présente un croissant et une étoile rouges dans un disque blanc sur fond rouge ?|Which nation has a red crescent and red star inside a white circle on a red field?|Tunisie|Tunisia
+2|N|Quel pays reconnaît-on à ce détail de son drapeau, un soleil jaune à 32 rayons sur fond bleu avec un aigle ?|Which country's flag features a yellow 32-ray sun and eagle on sky blue?|Kazakhstan|Kazakhstan
+3|N|Quel pays reconnaît-on à ce détail de son drapeau, un trident noir brisé sur fond or et bleu ?|Which country's flag features a broken black trident on gold and blue?|Barbade|Barbados
+4|N|Quel pays reconnaît-on à ce détail de son drapeau, une grue couronnée au centre de bandes noires, jaunes et rouges ?|Which country's flag features a crowned crane on black, yellow and red stripes?|Ouganda|Uganda
+5|N|Quel pays reconnaît-on à ce détail de son drapeau, un temple blanc sur une bande rouge ?|Which country's flag features a white temple on a red stripe?|Cambodge|Cambodia

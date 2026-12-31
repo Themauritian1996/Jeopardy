@@ -37,7 +37,7 @@ export const jouable = (q, { medias = true, enLigne = true, lecture = true } = {
 const PART_MEDIAS = .4; // chance qu'une case d'un sujet ordinaire sorte une question en image, en musique ou en vidéo, s'il en reste
 export function piger(banque, c, n, ctx = {}, r = Math.random) {
   const { vues = {}, cachees = new Set(), pris = new Set() } = ctx;
-  const libres = (banque.parSujet[c]?.[n] || []).filter(q => !cachees.has(q.id) && !pris.has(q.id) && jouable(q, ctx));
+  const libres = (banque.parSujet[c]?.[n] || []).filter(q => !cachees.has(q.id) && !pris.has(q.id) && !(q.m && ctx.supports?.has(q.m + ':' + q.x)) && jouable(q, ctx));
   if (!libres.length) return null;
   const neuves = libres.filter(q => !vues[q.id]);
   if (neuves.length) { const av = neuves.filter(q => q.m), sans = neuves.filter(q => !q.m), choix = av.length && (!sans.length || r() < PART_MEDIAS) ? av : sans; return choix[Math.floor(r() * choix.length)]; }
@@ -128,20 +128,20 @@ export function enQuestion(q, langue) {
 }
 
 // --- Partie sur plateau ---
-export function nouveauPlateau(banque, cats, rangs, valeurBase, nbDoubles, ctx, r = Math.random) {
+export function nouveauPlateau(banque, cats, rangs, valeurBase, ctx, r = Math.random) {
+  // Une même photo ou vidéo peut illustrer plusieurs indices.
+  const supports = new Set();
+  ctx = { ...ctx, supports };
   const plateau = cats.map(c => ({ c, cases: Array.from({ length: rangs }, (_, i) => {
     const n = rangs === 5 ? i + 1 : rangs === 3 ? [1, 3, 5][i] : rangs === 4 ? [1, 2, 4, 5][i] : i + 1;
     let q = piger(banque, c, n, ctx, r);
     if (q && ctx.vues?.[q.id]) q = [n - 1, n + 1].filter(m => m > 0 && m < 6).map(m => piger(banque, c, m, ctx, r)).find(x => x && !ctx.vues[x.id]) || q; // niveau épuisé : une nouvelle du niveau voisin plutôt qu'une reprise
     if (q) ctx.pris.add(q.id);
+    if (q?.m) supports.add(q.m + ":" + q.x);
     return { id: q?.id || null, val: valeurBase * (i + 1), fait: !q, dd: false };
   }) }));
-  const dispo = plateau.flatMap((k, i) => k.cases.map((x, j) => ({ i, j, x }))).filter(o => o.x.id && o.j > 0);
-  const cols = new Set();
-  for (const o of melange(dispo, r)) { if (cols.size >= nbDoubles) break; if (cols.has(o.i)) continue; cols.add(o.i); o.x.dd = true; }
   return plateau;
 }
-export function miseMax(score, plateau) { return Math.max(score, ...plateau.flatMap(k => k.cases.map(x => x.val))); }
 export function pointsPour(val, juste, { penalite, replique, estReplique, mise }) {
   const v = estReplique && replique === 'demi' ? val / 2 : val;
   return juste ? v : (penalite || mise) ? -v : 0;

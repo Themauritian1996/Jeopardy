@@ -76,3 +76,28 @@
 F|O|En 1911, la police a interrogé Picasso au sujet du vol de ce tableau, qu'un vitrier italien cachait en fait dans sa chambre.|In 1911, police questioned Picasso about the theft of this painting, which an Italian handyman was actually hiding in his room.|La Joconde (Mona Lisa)|the Mona Lisa
 F|M|Au Moyen Âge, les peintres réservaient au manteau de la Vierge cette couleur tirée d'une pierre d'Afghanistan, parfois plus chère que l'or.|In the Middle Ages, painters saved this colour for the Virgin Mary's robe: it came from an Afghan stone and could cost more than gold.|le bleu outremer (lapis-lazuli)|ultramarine blue (lapis lazuli)
 F|M|À Londres, en 2018, une toile de Banksy vendue plus d'un million de livres a été abîmée sur-le-champ par cet appareil caché dans le cadre.|In London in 2018, a Banksy sold for over a million pounds was damaged on the spot by this device hidden in the frame.|une déchiqueteuse|a shredder
+1|H|Qui a peint le tableau « La Liberté guidant le peuple » ?|Who painted “Liberty Leading the People”?|Eugène Delacroix|Eugène Delacroix
+2|H|Qui a peint le tableau « La Naissance de Vénus » ?|Who painted “The Birth of Venus”?|Sandro Botticelli|Sandro Botticelli
+3|H|Qui a peint le tableau « La Jeune Fille à la perle » ?|Who painted “Girl with a Pearl Earring”?|Johannes Vermeer|Johannes Vermeer
+4|H|Qui a peint le tableau « Les Ménines » ?|Who painted “Las Meninas”?|Diego Vélasquez|Diego Velázquez
+5|H|Qui a peint le tableau « Le Jardin des délices » ?|Who painted “The Garden of Earthly Delights”?|Jérôme Bosch|Hieronymus Bosch
+1|V|Dans quelle ville est situé le musée du Prado ?|In which city is the Prado museum located?|Madrid|Madrid
+2|V|Dans quelle ville est situé le musée des Offices ?|In which city is the Uffizi museum located?|Florence|Florence
+3|V|Dans quelle ville est situé le musée Rijksmuseum ?|In which city is the Rijksmuseum museum located?|Amsterdam|Amsterdam
+4|V|Dans quelle ville est situé le musée de l’Ermitage ?|In which city is the Hermitage museum located?|Saint-Pétersbourg|Saint Petersburg
+5|V|Dans quelle ville est situé le musée Mauritshuis ?|In which city is the Mauritshuis museum located?|La Haye|The Hague
+1|H|Qui a créé la sculpture « Le Penseur » ?|Who created the sculpture “The Thinker”?|Auguste Rodin|Auguste Rodin
+2|H|Qui a créé la sculpture « la statue de la Liberté à New York » ?|Who created the sculpture “the Statue of Liberty in New York”?|Frédéric Auguste Bartholdi|Frédéric Auguste Bartholdi
+3|H|Qui a créé la sculpture « Apollon et Daphné à la galerie Borghèse » ?|Who created the sculpture “Apollo and Daphne at the Borghese Gallery”?|Le Bernin|Gian Lorenzo Bernini
+4|H|Qui a créé la sculpture « Cloud Gate à Chicago » ?|Who created the sculpture “Cloud Gate in Chicago”?|Anish Kapoor|Anish Kapoor
+5|H|Qui a créé la sculpture « L’Oiseau dans l’espace » ?|Who created the sculpture “Bird in Space”?|Constantin Brâncuși|Constantin Brâncuși
+1|N|Dans quel pays actuel est né le peintre Frida Kahlo ?|In which modern country was painter Frida Kahlo born?|Mexique|Mexico
+2|N|Dans quel pays actuel est né le peintre Salvador Dalí ?|In which modern country was painter Salvador Dalí born?|Espagne|Spain
+3|N|Dans quel pays actuel est né le peintre René Magritte ?|In which modern country was painter René Magritte born?|Belgique|Belgium
+4|N|Dans quel pays actuel est né le peintre Edvard Munch ?|In which modern country was painter Edvard Munch born?|Norvège|Norway
+5|N|Dans quel pays actuel est né le peintre Marc Chagall ?|In which modern country was painter Marc Chagall born?|Biélorussie|Belarus
+1|H|Quel artiste est associé à cette série, les portraits de Dora Maar ?|Which artist is associated with this series, portraits of Dora Maar?|Pablo Picasso|Pablo Picasso
+2|H|Quel artiste est associé à cette série, les Tournesols d’Arles ?|Which artist is associated with this series, the Arles Sunflowers?|Vincent van Gogh|Vincent van Gogh
+3|H|Quel artiste est associé à cette série, les Trente-six vues du mont Fuji ?|Which artist is associated with this series, Thirty-six Views of Mount Fuji?|Hokusai|Hokusai
+4|H|Quel artiste est associé à cette série, les peintures noires de la Quinta del Sordo ?|Which artist is associated with this series, the Black Paintings at the Quinta del Sordo?|Francisco de Goya|Francisco de Goya
+5|H|Quel artiste est associé à cette série, les Carrés en hommage, série abstraite du Bauhaus après 1950 ?|Which artist is associated with this series, Homage to the Square from 1950?|Josef Albers|Josef Albers

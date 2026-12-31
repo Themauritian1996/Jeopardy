@@ -76,3 +76,28 @@
 F|M|Presque partout, le nom de cette boisson vient du chinois : une version a voyagé par bateau, l'autre, « tchaï », par la route de la soie.|Almost everywhere, this drink's name comes from Chinese: one version travelled by ship, the other, "chai," along the Silk Road.|le thé|tea
 F|M|En français, son nom évoque l'Inde; en portugais, le Pérou; en anglais, un autre pays encore. Pourtant, elle vient d'Amérique du Nord.|In French, its name points to India; in Portuguese, to Peru; in English, to yet another country. Yet this bird is North American.|la dinde|the turkey
 F|M|Son nom vient du latin « huit », mais il occupe le dixième rang, parce que l'année romaine commençait en mars.|Its name comes from the Latin for "eight," yet it ranks tenth, because the Roman year used to begin in March.|octobre|October
+1|M|Quelle langue utilise cette salutation, « bonjour » ?|Which language uses the greeting “bonjour”?|français|French
+2|M|Quelle langue utilise cette salutation, « buongiorno » ?|Which language uses the greeting “buongiorno”?|italien|Italian
+3|M|Quelle langue utilise la salutation « guten Morgen » ?|Which language uses the greeting “guten Morgen”?|allemand|German
+4|M|Quelle langue utilise cette salutation, « annyeonghaseyo » ?|Which language uses the greeting “annyeonghaseyo”?|coréen|Korean
+5|M|Quelle langue utilise cette salutation, « jó napot » ?|Which language uses the greeting “jó napot”?|hongrois|Hungarian
+1|M|Que signifie le mot japonais « arigatō » ?|What does the Japanese word “arigatō” mean?|merci|thank you
+2|M|Que signifie le mot japonais « neko » ?|What does the Japanese word “neko” mean?|chat|cat
+3|M|Que signifie le mot japonais « inu » ?|What does the Japanese word “inu” mean?|chien|dog
+4|M|Que signifie le mot japonais « yama » ?|What does the Japanese word “yama” mean?|montagne|mountain
+5|M|Que signifie le mot japonais « mizu » ?|What does the Japanese word “mizu” mean?|eau|water
+1|M|Quel nombre indique le préfixe « bi- » ?|What number is indicated by the prefix “bi-”?|deux|two
+2|M|Quel nombre indique le préfixe « tri- » ?|What number is indicated by the prefix “tri-”?|trois|three
+3|M|Quel nombre indique le préfixe « penta- » ?|What number is indicated by the prefix “penta-”?|cinq|five
+4|M|Quel nombre indique le préfixe « hepta- » ?|What number is indicated by the prefix “hepta-”?|sept|seven
+5|M|Quel nombre indique le préfixe « dodéca- » ?|What number is indicated by the prefix “dodeca-”?|douze|twelve
+1|M|Quel est le pluriel français du mot « cheval » ?|What is the French plural of “cheval”?|chevaux|chevaux
+2|M|Quel est le pluriel français du mot « bijou » ?|What is the French plural of “bijou”?|bijoux|bijoux
+3|M|Quel est le pluriel français du mot « œil » ?|What is the French plural of “œil”?|yeux|yeux
+4|M|Quel est le pluriel français du mot « travail au sens de chantier » ?|What is the French plural of “travail (construction work)”?|travaux|travaux
+5|M|Quel est le pluriel français du mot « bail » ?|What is the French plural of “bail”?|baux|baux
+1|M|Dans quelle langue dit-on « tack » pour remercier ?|In which language does “tack” mean thank you?|suédois|Swedish
+2|M|Dans quelle langue dit-on « shukran » pour remercier ?|In which language does “shukran” mean thank you?|arabe|Arabic
+3|M|Dans quelle langue dit-on « dziękuję » pour remercier ?|In which language does “dziękuję” mean thank you?|polonais|Polish
+4|M|Dans quelle langue dit-on « kiitos » pour remercier ?|In which language does “kiitos” mean thank you?|finnois|Finnish
+5|M|Dans quelle langue dit-on « köszönöm » pour remercier ?|In which language does “köszönöm” mean thank you?|hongrois|Hungarian

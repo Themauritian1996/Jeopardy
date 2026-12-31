@@ -2,13 +2,17 @@
 
 Jeu de questions bilingue (français et anglais) pour jouer entre amis sur un seul écran, ou en solo.
 
-- 40 sujets, 3120 questions, plus les 25 questions de la version d'origine
-- 377 questions avec média : drapeaux, cartes, photos, sons, chansons, clips et extraits, qui jouent dans la question
+- 4 820 questions bilingues. Les 40 sujets principaux comportent chacun 100 questions de plateau et 3 finales. La collection originale passe à 100 questions.
+- 600 questions avec média réparties entre six collections de 100 questions chacune, avec plusieurs indices par support : drapeaux, cartes, photos, sons, chansons, clips et extraits, qui jouent dans la question
 - 6 modes : Classique, Rapide, Personnalisé, Contre la montre, Survie, Entraînement
 - Les questions déjà vues ne reviennent pas tant qu'il en reste de nouvelles au même niveau du sujet
 - Tes propres sujets avec images, export et import
 - La réponse s'affiche d'un seul toucher et reste à l'écran
 - Fonctionne hors ligne après une première visite (les questions avec photo, son ou vidéo demandent Internet; drapeaux et cartes sont inclus)
+
+Pour donner la main, toucher le nom au-dessus du plateau puis choisir l’équipe. Les bonnes réponses, les répliques et les changements de manche ne transfèrent jamais la main. Il n’y a aucune case de mise double. La finale conserve ses mises. Les compteurs indiquent le nombre de questions vues sur le total du sujet, médias associés inclus. Un média partagé par deux catégories ne compte qu’une fois dans la banque.
+
+Pour produire un fichier HTML indépendant qui inclut les drapeaux et les silhouettes, lancer `node outils/construire.mjs Jeopardy-Pro.html`. Les autres médias nécessitent Internet. Les lecteurs externes peuvent refuser une page ouverte depuis le disque.
 
 ## Fichiers
 - `index.html` : le jeu complet, assemblé automatiquement. Ne pas le modifier à la main.
@@ -22,7 +26,7 @@ Jeu de questions bilingue (français et anglais) pour jouer entre amis sur un se
 Après un changement : `node outils/valider.mjs && node tests/moteur.test.mjs && node outils/construire.mjs`
 
 ## Exactitude
-Questions rédigées puis relues une par une par un second relecteur IA. Environ 160 faits ont été confirmés sur le Web (liens dans `revue/`); les autres n'ont pas de source vérifiée. Une erreur se corrige dans le jeu avec le crayon.
+La révision historique ci-dessous concerne la banque initiale. Les 1 298 nouveaux indices ont été contrôlés par programme, sans vérification documentaire exhaustive. Environ 160 faits ont été confirmés sur le Web (liens dans `revue/`); les autres n'ont pas de source vérifiée. Une erreur se corrige dans le jeu avec le crayon.
 
 ## Médias
 Les chansons, clips et extraits passent par le lecteur YouTube officiel; aucun n'est copié ici. Photos et sons viennent de Wikimedia Commons (domaine public ou licence libre), avec auteur et licence affichés après la réponse. Drapeaux : flag-icons (MIT). Cartes : Natural Earth (domaine public).

@@ -76,3 +76,28 @@
 F|G|Ce duo a dû rendre son Grammy de la révélation de 1990 quand le monde a appris que ses deux membres ne chantaient pas sur leur propre disque.|This duo had to give back its 1990 Best New Artist Grammy once the world learned that neither member had sung on their own record.|Milli Vanilli|Milli Vanilli
 F|M|Un ingénieur qui analysait des ondes sismiques pour l'industrie pétrolière a inventé ce logiciel de 1997, rendu célèbre par Believe de Cher.|An engineer who analyzed seismic waves for the oil industry invented this 1997 software, made famous by Cher's Believe.|Auto-Tune|Auto-Tune
 F|O|En 1984, Bob Geldof a réuni Bono, Sting, George Michael et d'autres vedettes pour cette chanson venant en aide à l'Éthiopie affamée.|In 1984, Bob Geldof gathered Bono, Sting, George Michael and other stars for this song to help famine-stricken Ethiopia.|Do They Know It's Christmas?|Do They Know It's Christmas?
+1|H|Quel artiste a lancé l’album « 1989 » ?|Which artist released the album “1989”?|Taylor Swift|Taylor Swift
+2|H|Quel artiste a lancé l’album « 25 » ?|Which artist released the album “25”?|Adele|Adele
+3|H|Quel artiste a lancé l’album « Future Nostalgia » ?|Which artist released the album “Future Nostalgia”?|Dua Lipa|Dua Lipa
+4|H|Quel artiste a lancé l’album « After Hours » ?|Which artist released the album “After Hours”?|The Weeknd|The Weeknd
+5|H|Quel artiste a lancé l’album « Melodrama » ?|Which artist released the album “Melodrama”?|Lorde|Lorde
+1|G|Quel groupe a popularisé la chanson « Wannabe » ?|Which group made “Wannabe” famous?|Spice Girls|Spice Girls
+2|G|Quel groupe a popularisé la chanson « Barbie Girl » ?|Which group made “Barbie Girl” famous?|Aqua|Aqua
+3|G|Quel groupe a popularisé la chanson « Waterfalls en 1995 » ?|Which group made “Waterfalls in 1995” famous?|TLC|TLC
+4|G|Quel groupe a popularisé la chanson « Losing My Religion » ?|Which group made “Losing My Religion” famous?|R.E.M.|R.E.M.
+5|G|Quel groupe a enregistré « Walking on Sunshine » en 1985 ?|Which band released the 1985 hit “Walking on Sunshine”?|Katrina and the Waves|Katrina and the Waves
+1|N|Dans quel pays est née la chanteuse Céline Dion ?|In which country was Céline Dion born?|Canada|Canada
+2|N|Dans quel pays est née la chanteuse Shakira ?|In which country was Shakira born?|Colombie|Colombia
+3|N|Dans quel pays est née la chanteuse Rihanna ?|In which country was Rihanna born?|Barbade|Barbados
+4|N|Dans quel pays est née la chanteuse Björk ?|In which country was Björk born?|Islande|Iceland
+5|N|Dans quel pays est née la chanteuse Dua Lipa ?|In which country was Dua Lipa born?|Royaume-Uni|United Kingdom
+1|H|Quel nom de scène utilise Stefani Germanotta ?|Which stage name does Stefani Germanotta use?|Lady Gaga|Lady Gaga
+2|H|Quel nom de scène utilise Peter Gene Hernandez ?|Which stage name does Peter Gene Hernandez use?|Bruno Mars|Bruno Mars
+3|H|Quel nom de scène utilise Katheryn Hudson ?|Which stage name does Katheryn Hudson use?|Katy Perry|Katy Perry
+4|H|Quel nom de scène utilise Alecia Moore ?|Which stage name does Alecia Moore use?|P!nk|P!nk
+5|H|Quel nom de scène utilise Ella Yelich-O’Connor ?|Which stage name does Ella Yelich-O’Connor use?|Lorde|Lorde
+1|G|De quel groupe Harry Styles a-t-il fait partie ?|Which group was Harry Styles a member of?|One Direction|One Direction
+2|G|De quel groupe Justin Timberlake a-t-il fait partie ?|Which group was Justin Timberlake a member of?|NSYNC|NSYNC
+3|G|De quel groupe Sting a-t-il fait partie ?|Which group was Sting a member of?|The Police|The Police
+4|G|De quel groupe Robbie Williams a-t-il fait partie ?|Which group was Robbie Williams a member of?|Take That|Take That
+5|G|De quel groupe Lionel Richie a-t-il fait partie ?|Which group was Lionel Richie a member of?|Commodores|Commodores

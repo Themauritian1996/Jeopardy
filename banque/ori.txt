@@ -23,3 +23,78 @@
 5|M|Qu'est-ce que la mitose?|What is mitosis?|la division d'une cellule en deux cellules identiques|the division of one cell into two identical cells
 5|G|Quelle civilisation a construit le Machu Picchu?|Which civilization built Machu Picchu?|les Incas|the Incas
 5|M|Comment appelle-t-on la peur d'Halloween?|What is the fear of Halloween called?|la samhainophobie|samhainophobia
+1|D|Combien de côtés possède un polygone appelé triangle ?|How many sides does a triangle have?|3|3
+2|D|Combien de côtés possède un polygone appelé hexagone ?|How many sides does a hexagon have?|6|6
+3|D|Combien de côtés possède un polygone appelé nonagone ?|How many sides does a nonagon have?|9|9
+4|D|Combien de côtés possède un polygone appelé dodécagone ?|How many sides does a dodecagon have?|12|12
+5|D|Combien de côtés possède un polygone appelé icosagone ?|How many sides does an icosagon have?|20|20
+1|D|Quel entier représente le nombre romain VII ?|Which integer is represented by the Roman numeral VII?|7|7
+2|D|Quel entier représente le nombre romain XIV ?|Which integer is represented by the Roman numeral XIV?|14|14
+3|D|Quel entier représente le nombre romain XLII ?|Which integer is represented by the Roman numeral XLII?|42|42
+4|D|Quel entier représente le nombre romain XCIX ?|Which integer is represented by the Roman numeral XCIX?|99|99
+5|D|Quel entier représente le nombre romain MCMLXXXIV ?|Which integer is represented by the Roman numeral MCMLXXXIV?|1984|1984
+1|M|Quel est le mot espagnol pour « maison » ?|What is the Spanish word for “house”?|casa|casa
+2|M|Quel est le mot espagnol pour « chien » ?|What is the Spanish word for “dog”?|perro|perro
+3|M|Quel est le mot espagnol pour « fenêtre » ?|What is the Spanish word for “window”?|ventana|ventana
+4|M|Quel est le mot espagnol pour « papillon » ?|What is the Spanish word for “butterfly”?|mariposa|mariposa
+5|M|Quel est le mot espagnol pour « chauve-souris » ?|What is the Spanish word for “bat”?|murciélago|murciélago
+1|V|Quelle ville abrite ce célèbre lieu de culte, Notre-Dame sur l’île de la Cité ?|Which city is home to this place of worship, Notre-Dame on Île de la Cité?|Paris|Paris
+2|V|Quelle ville abrite ce célèbre lieu de culte, la basilique Saint-Marc ?|Which city is home to this place of worship, St Mark’s Basilica?|Venise|Venice
+3|V|Quelle ville abrite ce célèbre lieu de culte, la cathédrale Saint-Paul de Christopher Wren ?|Which city is home to this place of worship, Christopher Wren’s St Paul’s Cathedral?|Londres|London
+4|V|Quelle ville abrite ce célèbre lieu de culte, la cathédrale Santa Maria del Fiore ?|Which city is home to this place of worship, Santa Maria del Fiore Cathedral?|Florence|Florence
+5|V|Quelle ville abrite ce célèbre lieu de culte, la grande mosquée Hassan II ?|Which city is home to this place of worship, the Hassan II Mosque?|Casablanca|Casablanca
+1|N|Quel pays a pour capitale Lisbonne ?|Which country has Lisbon as its capital?|Portugal|Portugal
+2|N|Quel pays a pour capitale Vienne ?|Which country has Vienna as its capital?|Autriche|Austria
+3|N|Quel pays a pour capitale Bogotá ?|Which country has Bogotá as its capital?|Colombie|Colombia
+4|N|Quel pays a pour capitale Dakar ?|Which country has Dakar as its capital?|Sénégal|Senegal
+5|N|Quel pays a pour capitale Bichkek ?|Which country has Bishkek as its capital?|Kirghizistan|Kyrgyzstan
+1|M|Quelle couleur obtient-on en mélangeant à intensité égale les lumières rouge et verte ?|Which colour results from mixing equal intensities of red and green light?|jaune|yellow
+2|M|Quelle couleur obtient-on en mélangeant à intensité égale les lumières rouge et bleue ?|Which colour results from mixing equal intensities of red and blue light?|magenta|magenta
+3|M|Quelle couleur obtient-on en mélangeant à intensité égale les lumières bleue et verte ?|Which colour results from mixing equal intensities of blue and green light?|cyan|cyan
+4|M|Quelle couleur obtient-on en mélangeant à intensité égale les lumières rouge, verte et bleue ?|Which colour results from mixing equal intensities of red, green and blue light?|blanc|white
+5|M|Quelle couleur obtient-on en superposant des filtres idéaux cyan et jaune devant une source blanche ?|What colour passes through ideal cyan and yellow filters stacked in front of white light?|vert|green
+1|H|Quel explorateur est associé à la fondation de Québec en 1608 ?|Which explorer is linked to founding Quebec City in 1608?|Samuel de Champlain|Samuel de Champlain
+2|H|Quel explorateur est associé à la navigation autour du cap de Bonne-Espérance en 1488 ?|Which explorer is linked to rounding the Cape of Good Hope in 1488?|Bartolomeu Dias|Bartolomeu Dias
+3|H|Qui dirigeait la première expédition à atteindre le pôle Sud ?|Which explorer is linked to leading the first expedition to reach the South Pole?|Roald Amundsen|Roald Amundsen
+4|H|Qui a dirigé la traversée du Pacifique sur le radeau Kon-Tiki ?|Which explorer is linked to the Kon-Tiki raft, name its expedition leader?|Thor Heyerdahl|Thor Heyerdahl
+5|H|Qui a achevé le premier tour du monde à la tête de la Victoria ?|Which explorer is linked to completing the first circumnavigation aboard Victoria?|Juan Sebastián Elcano|Juan Sebastián Elcano
+1|A|Quel animal devient ce petit une fois adulte, chaton ?|What animal does this youngster grow into, kitten?|chat|cat
+2|A|Quel animal devient ce petit une fois adulte, poulain ?|What animal does this youngster grow into, foal?|cheval|horse
+3|A|Quel animal devient ce petit une fois adulte, marcassin ?|What animal does a striped piglet of the species Sus scrofa grow into in the wild?|sanglier|boar
+4|A|Quel animal devient ce petit une fois adulte, levraut ?|What animal does this youngster grow into, leveret?|lièvre|hare
+5|A|Quel animal devient le vilain petit canard dans le conte d’Andersen ?|What animal does this youngster grow into, cygnet?|cygne|swan
+1|H|Qui a écrit ce classique jeunesse, « Le Petit Prince » ?|Who wrote this children's classic, “The Little Prince”?|Antoine de Saint-Exupéry|Antoine de Saint-Exupéry
+2|H|Qui a écrit ce classique jeunesse, « Matilda » ?|Who wrote this children's classic, “Matilda”?|Roald Dahl|Roald Dahl
+3|H|Qui a écrit ce classique jeunesse, « Alice au pays des merveilles » ?|Who wrote this children's classic, “Alice’s Adventures in Wonderland”?|Lewis Carroll|Lewis Carroll
+4|H|Qui a écrit ce classique jeunesse, « Fifi Brindacier » ?|Who wrote this children's classic, “Pippi Longstocking”?|Astrid Lindgren|Astrid Lindgren
+5|H|Qui a écrit ce classique jeunesse, « Le Jardin secret » ?|Who wrote this children's classic, “The Secret Garden”?|Frances Hodgson Burnett|Frances Hodgson Burnett
+1|M|Quel terme musical italien indique jouer doucement, lettre p ?|Which Italian musical term means play softly, letter p?|piano|piano
+2|M|Quel terme musical italien indique jouer fort, lettre f ?|Which Italian musical term means play loudly, letter f?|forte|forte
+3|M|Quel terme musical italien indique augmenter progressivement l’intensité ?|Which Italian musical term means gradually get louder?|crescendo|crescendo
+4|M|Quel terme musical italien indique ralentir progressivement, abréviation rit. ?|Which Italian musical term means gradually slow down, abbreviated rit.?|ritardando|ritardando
+5|M|Quel terme musical italien indique jouer en pinçant les cordes ?|Which Italian musical term means play by plucking the strings?|pizzicato|pizzicato
+1|N|De quel pays est originaire cette danse, la samba ?|Which country did this dance originate in, samba?|Brésil|Brazil
+2|N|De quel pays est originaire cette danse, le flamenco ?|Which country did this dance originate in, flamenco?|Espagne|Spain
+3|N|De quel pays est originaire cette danse, le mambo ?|Which country did this dance originate in, mambo?|Cuba|Cuba
+4|N|De quel pays est originaire cette danse, le kathak ?|Which country did this dance originate in, kathak?|Inde|India
+5|N|De quel pays est originaire cette danse, le tinikling ?|Which country did this dance originate in, tinikling?|Philippines|Philippines
+1|M|Quel nom donne-t-on au petit du mouton ?|What is a baby sheep called?|agneau|lamb
+2|M|Quel nom donne-t-on au petit de la chèvre ?|What is a baby goat called?|chevreau|kid
+3|M|Quel nom donne-t-on au petit du canard ?|What is a baby duck called?|caneton|duckling
+4|M|Quel nom donne-t-on au petit de l’oie ?|What is a baby goose called?|oison|gosling
+5|M|Quel nom donne-t-on au petit du renard ?|What is a baby fox called in three letters?|renardeau|kit
+1|M|Quelle gemme correspond à cette description, carbone cristallisé très dur ?|Which gemstone matches this clue, very hard crystalline carbon?|diamant|diamond
+2|M|Quelle gemme correspond à cette description, corindon rouge ?|Which gemstone matches this clue, red corundum?|rubis|ruby
+3|M|Quelle gemme correspond à cette description, béryl vert ?|Which gemstone matches this clue, green beryl?|émeraude|emerald
+4|M|Quelle gemme correspond à cette description, quartz violet ?|Which gemstone matches this clue, purple quartz?|améthyste|amethyst
+5|M|Quelle gemme correspond à cette description, résine fossile dorée ?|Which gemstone matches this clue, golden fossil resin?|ambre|amber
+1|V|Dans quelle ville se trouve ce lieu emblématique, la porte de Brandebourg ?|Which city is home to this landmark, Brandenburg Gate?|Berlin|Berlin
+2|V|Dans quelle ville se trouve ce lieu emblématique, la place Rouge ?|Which city is home to this landmark, Red Square?|Moscou|Moscow
+3|V|Dans quelle ville se trouve ce lieu emblématique, la statue de la Petite Sirène ?|Which city is home to this landmark, the Little Mermaid statue?|Copenhague|Copenhagen
+4|V|Dans quelle ville se trouve ce lieu emblématique, la place Jemaa el-Fna ?|Which city is home to this landmark, Jemaa el-Fna square?|Marrakech|Marrakech
+5|V|Dans quelle ville se trouve ce lieu emblématique, le pont Charles sur la Vltava ?|Which city is home to this landmark, Charles Bridge over the Vltava?|Prague|Prague
+1|M|Quelle planète du système solaire répond à cet indice, la plus proche du Soleil ?|Which Solar System planet matches this clue, closest to the Sun?|Mercure|Mercury
+2|M|Quelle planète du système solaire répond à cet indice, la plus chaude en surface ?|Which Solar System planet matches this clue, hottest surface?|Vénus|Venus
+3|M|Quelle planète du système solaire répond à cet indice, la plus éloignée du Soleil parmi les huit ?|Which Solar System planet matches this clue, farthest of the eight from the Sun?|Neptune|Neptune
+4|M|Quelle planète du système solaire répond à cet indice, un axe incliné d’environ 98 degrés ?|Which Solar System planet matches this clue, axial tilt of about 98 degrees?|Uranus|Uranus
+5|M|Quelle planète du système solaire répond à cet indice, une densité moyenne inférieure à celle de l’eau ?|Which Solar System planet matches this clue, mean density lower than water?|Saturne|Saturn
