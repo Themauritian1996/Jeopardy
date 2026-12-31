@@ -10,7 +10,9 @@ Jeu de questions bilingue (français et anglais) pour jouer entre amis sur un se
 - La réponse s'affiche d'un seul toucher et reste à l'écran
 - Fonctionne hors ligne après une première visite (les questions avec photo, son ou vidéo demandent Internet; drapeaux et cartes sont inclus)
 
-Pour donner la main, toucher le nom au-dessus du plateau puis choisir l’équipe. Les bonnes réponses, les répliques et les changements de manche ne transfèrent jamais la main. Il n’y a aucune case de mise double. La finale conserve ses mises. Les compteurs indiquent le nombre de questions vues sur le total du sujet, médias associés inclus. Un média partagé par deux catégories ne compte qu’une fois dans la banque.
+Sélectionner tous les sujets, décocher ceux à exclure puis utiliser « Au hasard » pour prévisualiser un tirage. Répéter le tirage conserve les exclusions. Le lancement direct tire aussi dans la sélection. Si elle est réduite, le plateau utilise moins de colonnes et réutilise les catégories en deuxième manche si nécessaire. Sans sujet admissible à la finale, la partie se termine après le plateau.
+
+Après chaque case ayant reçu au moins une réponse, la main passe à l’équipe suivante dans l’ordre du tableau, une seule fois même après une réplique. Si personne ne répond, la main reste à la même équipe. Toucher le nom au-dessus du plateau pour modifier le tour. Il n’y a aucune case de mise double. La finale conserve ses mises. Les compteurs indiquent le nombre de questions vues sur le total du sujet, médias associés inclus. Un média partagé par deux catégories ne compte qu’une fois dans la banque.
 
 Pour produire un fichier HTML indépendant qui inclut les drapeaux et les silhouettes, lancer `node outils/construire.mjs Jeopardy-Pro.html`. Les autres médias nécessitent Internet. Les lecteurs externes peuvent refuser une page ouverte depuis le disque.
 

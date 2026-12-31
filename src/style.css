@@ -126,3 +126,8 @@ main.solo{max-width:900px}
 .tour{font:inherit;color:inherit;background:transparent;border:1px solid currentColor;border-radius:10px;cursor:pointer;padding:5px 8px;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;vertical-align:middle}
 .tour:focus-visible,.tour:hover{outline:2px solid currentColor;outline-offset:1px}
 .feuille [data-a="main"]{margin-top:8px}
+
+.sujets .rang{gap:7px}
+.sujets .rang button{white-space:normal}
+.tirage{margin:12px 0;padding:12px 15px;line-height:1.65;border-radius:12px;background:var(--fond);overflow-wrap:anywhere}
+.tirage strong{display:block;color:var(--accent)}

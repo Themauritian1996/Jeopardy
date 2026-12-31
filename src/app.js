@@ -1,4 +1,4 @@
-import { GROUPES, lireBanque, piger, pigerParmi, tirerSujets, choix, enQuestion, nouveauPlateau, pointsPour, melange, jouable, LECTURE } from './moteur.js';
+import { GROUPES, lireBanque, piger, pigerParmi, tirerSujets, tirageFiltre, tourSuivant, choix, enQuestion, nouveauPlateau, pointsPour, melange, jouable, LECTURE } from './moteur.js';
 import { T } from './textes.js';
 
 const $ = (s, r = document) => r.querySelector(s), app = $('#app');
@@ -175,6 +175,34 @@ function config() { // options réelles selon le mode
   if (['chrono', 'survie', 'libre'].includes(m)) p.solo = true;
   return p;
 }
+let apercu = null;
+function disponibles(p) {
+  return banque.sujets.filter(([c, , , , g]) => {
+    if (c === 'ori' && (p.solo ? p.mode !== 'libre' : p.reponse === 'choix')) return false;
+    if (g === 'moi' && (p.solo || !Object.values(banque.parSujet[c]).flat().length)) return false;
+    return offert(sujet(c));
+  });
+}
+function selection(p) {
+  const actifs = disponibles(p).map(s => s[0]);
+  return prefs.sujets.filter(c => actifs.includes(c));
+}
+function modifierSelection(codes) {
+  apercu = null;
+  prefs.sujets = codes;
+  prefs.filtre = true;
+  sauvePrefs();
+  rendre(true);
+}
+function poolActif(p) {
+  const codes = selection(p);
+  return prefs.filtre || prefs.sujets.length ? codes : ordinaires();
+}
+function tirageActif(p) {
+  const pool = poolActif(p);
+  if (apercu?.some(c => !pool.includes(c))) apercu = null;
+  return apercu || pool;
+}
 function vPreparer() {
   const p = config(), m = modeChoisi, moi = p.solo;
   let h = `<div class="entete"><button class="btn doux petit" data-a="accueil">‹ ${t('retour')}</button><h1>${t('m_' + m)}</h1><p>${t('d_' + m)}</p></div><div class="colonnes"><div>`;
@@ -193,27 +221,41 @@ function vPreparer() {
   }
   h += ligne(t(m === 'chrono' ? 'images' : 'medias'), seg('p_medias', prefs.medias, oui));
   if (!moi || m === 'libre') h += ligne(t('forme'), seg('p_forme', prefs.forme, oui));
-  h += `</section></div><section class="carte sujets"><div class="titre"><div><h2>${t('sujets')}</h2><p>${esc(moi ? t('choisisSujets', prefs.sujets.length) : t('besoin', prefs.sujets.length, besoinSujets()))}</p></div><div class="rang">${prefs.sujets.length ? btn('sAucun', t('aucun'), 'doux petit') : ''}${btn('sHasard', '🎲 ' + t('hasard'), 'doux petit')}</div></div>`;
+  const visibles = disponibles(p), nb = selection(p).length, pool = tirageActif(p);
+  const info = !pool.length ? t('videSujets') : moi ? t('choisisSujets', nb) : t('besoin', nb, besoinSujets());
+  h += `</section></div><section class="carte sujets"><div class="titre"><div><h2>${t('sujets')}</h2><p role="status">${esc(info)}</p></div>
+    <div class="rang">${btn('sTous', t('tous'), 'doux petit')}${btn('sAucun', t('aucun'), 'doux petit')}${btn('sHasard', '🎲 ' + t('hasard'), 'doux petit', pool.length ? '' : 'disabled')}</div></div>`;
+  if (apercu) h += `<div class="tirage" aria-live="polite"><strong>${t('tirage')}</strong> ${apercu.map(c => esc(nomSujet(c))).join(' · ')}</div>`;
   for (const [g, [f, e]] of Object.entries(GROUPES)) {
-    const ss = banque.sujets.filter(s => s[4] === g && offert(s) && !(moi && ['moi'].includes(g)) && !(s[0] === 'ori' && moi && m !== 'libre')); if (!ss.length) continue;
+    const ss = visibles.filter(s => s[4] === g); if (!ss.length) continue;
     const tous = ss.every(s => prefs.sujets.includes(s[0]));
     h += `<div class="groupe g-${g}"><button class="gt" data-a="groupe" data-v="${g}" aria-pressed="${tous}">${esc(reg.lang === 'fr' ? f : e)}</button><div class="puces">${ss.map(s => { const qs = Object.values(banque.parSujet[s[0]]).flat(), v = qs.filter(q => vues[q.id]).length;
       return `<button class="puce" data-a="sujet" data-v="${s[0]}" aria-pressed="${prefs.sujets.includes(s[0])}"><i>${s[1]}</i>${esc(reg.lang === 'fr' ? s[2] : s[3])}<small class="compte" aria-label="${esc(t('vues', v, qs.length))}">${v}/${qs.length}</small>${v ? `<em style="--v:${v / qs.length}" title="${esc(t('vues', v, qs.length))}"></em>` : ''}</button>`; }).join('')}</div></div>`;
   }
-  return h + `</section></div><div class="barre">${btn('lancer', '▶ ' + t('lancer'), 'or grand')}</div>`;
+  return h + `</section></div><div class="barre">${btn('lancer', '▶ ' + t('lancer'), 'or grand', pool.length ? '' : 'disabled')}</div>`;
 }
 
 // --- Partie sur plateau ---
 function commencer() {
   const p = config();
-  if (p.solo) return commencerSolo(p);
-  G = { mode: p.mode, cfg: { reponse: p.reponse, chrono: p.chrono, penalite: p.penalite, replique: p.replique, finale: p.finale, manches: p.manches, nbCats: p.nbCats, rangs: p.rangs, base: p.base, forme: p.forme, sujets: prefs.sujets.filter(c => banque.sujets.some(s => s[0] === c)) },
+  const pool = tirageActif(p);
+  if (!pool.length) return rendre(true);
+  if (p.solo) return commencerSolo(p, pool);
+  G = { mode: p.mode, cfg: { reponse: p.reponse, chrono: p.chrono, penalite: p.penalite, replique: p.replique, finale: p.finale, manches: p.manches, nbCats: p.nbCats, rangs: p.rangs, base: p.base, forme: p.forme, sujets: (apercu || prefs.filtre || prefs.sujets.length) ? pool : [] },
     equipes: prefs.equipes.map(e => ({ ...e, score: 0 })), manche: 0, main: 0, cats: [], phase: 'plateau', q: null };
   mancheSuivante(); ecran = 'partie'; rendre();
 }
+const sujetDisponible = c => banque.parSujet[c] && offert(sujet(c));
 function mancheSuivante() {
+  const pool = G.cfg.sujets.filter(sujetDisponible);
+  if (G.cfg.sujets.length && !pool.length) {
+    avis(t('videSujets'));
+    return;
+  }
   G.manche++; G.phase = 'plateau'; G.q = null;
-  const cats = tirerSujets(banque, G.cfg.nbCats, { vues, choisis: G.cfg.sujets.filter(c => offert(sujet(c)) && (G.cfg.reponse !== 'choix' || c !== 'ori')), permis: ordinaires(), exclus: G.cats, ctx: ctx() }); G.cats.push(...cats);
+  const cats = pool.length ? tirageFiltre(pool, G.cfg.nbCats, G.cats)
+    : tirerSujets(banque, G.cfg.nbCats, { vues, permis: ordinaires(), exclus: G.cats, ctx: ctx() });
+  G.cats.push(...cats);
   G.plateau = nouveauPlateau(banque, cats, G.cfg.rangs, G.cfg.base * G.manche, ctx());
   sauve();
 }
@@ -253,7 +295,14 @@ function juger(ok, k) {
     if (G.cfg.replique === 'non' || !reste) q.etape = 'fin'; else { q.etape = 'buzz'; q.eq = null; departChrono(); } }
   sauve(); rendre(true);
 }
-function fermerQuestion() { arreterChrono(); taire(); const q = G.q; if (!q) return; G.plateau[q.i].cases[q.j].fait = true; G.q = null; sauve(); rendre(true); }
+function fermerQuestion() {
+  arreterChrono(); taire();
+  const q = G.q;
+  if (!q) return;
+  G.plateau[q.i].cases[q.j].fait = true;
+  G.main = tourSuivant(G.main, G.equipes.length, q.res);
+  G.q = null; sauve(); rendre(true);
+}
 
 const outilsQ = q => `<div class="outilsq"><button class="rond" data-a="lire" title="${t('lire')}" aria-label="${t('lire')}">${ico.son}</button><button class="rond" data-a="corriger" data-v="${q.id}" title="${t('corriger')}" aria-label="${t('corriger')}">${ico.crayon}</button><button class="rond" data-a="masquer" data-v="${q.id}" title="${t('masquer')}" aria-label="${t('masquer')}">${ico.cache}</button></div>`;
 const repTexte = (q, forme) => forme && q.c !== 'ori' && sujet(q.c)[4] !== 'moi' ? bi(enQuestion(q, 'fr'), enQuestion(q, 'en')) : bi(q.af, q.ae);
@@ -286,7 +335,7 @@ const champMise = (max, a, min = 0) => { const pas = [...new Set([Math.round(max
 
 // --- Finale ---
 function allerFinale() {
-  const pool = [...new Set([...G.cfg.sujets.filter(c => banque.parSujet[c]?.[6].length), ...ordinaires()])];
+  const pool = G.cfg.sujets.length ? G.cfg.sujets : ordinaires();
   const q = pigerParmi(banque, pool, 6, ctx());
   if (!q) return terminer();
   G.phase = 'finale'; G.q = null; G.f = { id: q.id, etape: 'sujet', i: 0, mises: [], pret: false, res: [], ch: G.cfg.reponse === 'choix' && G.equipes.length === 1 ? choix(banque, q) : null }; son('double'); sauve(); rendre();
@@ -312,8 +361,7 @@ function vFin() {
 }
 
 // --- Modes solo ---
-function commencerSolo(p) {
-  let pool = prefs.sujets.filter(c => sujet(c)[4] !== 'moi' && (p.mode === 'libre' || c !== 'ori') && banque.sujets.some(s => s[0] === c && offert(s))); if (!pool.length) pool = ordinaires();
+function commencerSolo(p, pool) {
   S = { mode: p.mode, pool, pts: 0, bons: 0, n: 0, serie: 0, maxSerie: 0, vies: 3, duree: p.duree, ch: null, q: null, pris: new Set(), rep: null, reponse: p.mode === 'libre' ? p.reponse : 'choix', forme: p.forme, niveaux: p.niveaux, fini: false };
   ecran = 'solo'; suivanteSolo(); if (S.mode === 'chrono') lancerChrono(S.duree, finSolo); rendre();
 }
@@ -395,13 +443,22 @@ const A = {
   theme: v => { reg.theme = v; ecrit('reglages', reg); theme(); rendre(true); }, son: v => { reg.son = v === 'true'; ecrit('reglages', reg); son('juste'); rendre(true); },
   reglages: () => feuille({ type: 'reglages' }), fermerF: () => feuille(null),
   accueil: () => { arreterChrono(); taire(); if (S) clearTimeout(S.att); S = null; feuille(null); ecran = 'accueil'; if (G?.phase === 'fin') { G = null; efface('partie'); } rendre(); }, regles: () => { ecran = 'regles'; rendre(); }, miens: () => { ecran = 'miens'; rendre(); },
-  mode: v => { modeChoisi = v; ecran = 'preparer'; rendre(); },
+  mode: v => { apercu = null; modeChoisi = v; ecran = 'preparer'; rendre(); },
   reprendre: () => { ecran = 'partie'; if (G.q && ['buzz', 'repond'].includes(G.q.etape)) departChrono(); rendre(); }, abandon: () => demande('abandon', () => { G = null; efface('partie'); rendre(); }),
   emo: v => { const e = prefs.equipes[v]; let i = EMO.indexOf(e.emo); do { i = (i + 1) % EMO.length; } while (prefs.equipes.some((x, k) => k != v && x.emo === EMO[i])); e.emo = EMO[i]; sauvePrefs(); rendre(true); },
   eqPlus: () => { prefs.equipes.push({ nom: '', emo: EMO.find(x => !prefs.equipes.some(e => e.emo === x)) }); sauvePrefs(); rendre(true); }, eqMoins: v => { prefs.equipes.splice(v, 1); sauvePrefs(); rendre(true); },
-  sujet: v => { prefs.sujets = prefs.sujets.includes(v) ? prefs.sujets.filter(x => x !== v) : [...prefs.sujets, v]; sauvePrefs(); rendre(true); },
-  groupe: v => { const ss = banque.sujets.filter(s => s[4] === v).map(s => s[0]), tous = ss.every(s => prefs.sujets.includes(s)); prefs.sujets = prefs.sujets.filter(s => !ss.includes(s)); if (!tous) prefs.sujets.push(...ss); sauvePrefs(); rendre(true); },
-  sAucun: () => { prefs.sujets = []; sauvePrefs(); rendre(true); }, sHasard: () => { prefs.sujets = melange(ordinaires()).slice(0, besoinSujets() || 8); sauvePrefs(); rendre(true); },
+  sujet: v => modifierSelection(prefs.sujets.includes(v) ? prefs.sujets.filter(x => x !== v) : [...prefs.sujets, v]),
+  groupe: v => {
+    const ss = disponibles(config()).filter(s => s[4] === v).map(s => s[0]);
+    const autres = prefs.sujets.filter(c => !ss.includes(c));
+    modifierSelection(ss.every(c => prefs.sujets.includes(c)) ? autres : autres.concat(ss));
+  },
+  sTous: () => modifierSelection(disponibles(config()).map(s => s[0])),
+  sAucun: () => modifierSelection([]),
+  sHasard: () => {
+    apercu = tirageFiltre(poolActif(config()), besoinSujets() || 8);
+    rendre(true);
+  },
   niveau: v => { v = +v; const n = prefs.niveaux.includes(v) ? prefs.niveaux.filter(x => x !== v) : [...prefs.niveaux, v]; if (n.length) prefs.niveaux = n.sort(); sauvePrefs(); rendre(true); },
   lancer: () => commencer(), case: v => ouvrirCase(...paire(v)), buzz: v => buzzer(+v), juste: () => juger(true), faux: () => juger(false),
   personne: () => { arreterChrono(); taire(); G.q.etape = 'fin'; son('fin'); sauve(); rendre(true); }, fermerQ: fermerQuestion,
@@ -422,8 +479,8 @@ const A = {
   mancheSuivante: () => reste() ? demande('mancheSuivante', () => { mancheSuivante(); rendre(); }) : (mancheSuivante(), rendre()), allerFinale: () => reste() ? demande('allerFinale', allerFinale) : allerFinale(), terminer: () => reste() ? demande('terminer', terminer) : terminer(),
   fMiser: () => { G.f.etape = 'mises'; sauve(); rendre(); }, fPret: () => { G.f.pret = true; rendre(); }, fReveler: () => { arreterChrono(); taire(); G.f.etape = 'juger'; sauve(); rendre(true); },
   fJuge: v => { const [i, k] = paire(v); G.f.res[i] = k; sauve(); rendre(true); }, fFin: finirFinale,
-  revanche: () => { modeChoisi = G.mode; const c = G.cfg, e = G.equipes; G = { mode: G.mode, cfg: c, equipes: e.map(x => ({ nom: x.nom, emo: x.emo, score: 0 })), manche: 0, main: 0, cats: [], phase: 'plateau', q: null }; mancheSuivante(); rendre(); }, finAccueil: () => { G = null; efface('partie'); ecran = 'accueil'; rendre(); },
-  rejouer: () => { modeChoisi = S.mode; commencerSolo(config()); }, arreter: () => S.n ? finSolo() : A.accueil(), suivante: () => { if (S.vies <= 0) return finSolo(); suivanteSolo(); rendre(); }, montrerSolo: () => { S.montre = true; rendre(true); }, su: () => { S.n++; S.bons++; son('juste'); suivanteSolo(); rendre(); }, pasSu: () => { S.n++; suivanteSolo(); rendre(); },
+  revanche: () => { modeChoisi = G.mode; const c = G.cfg, e = G.equipes; if (c.sujets.length && !c.sujets.some(sujetDisponible)) return avis(t('videSujets')); G = { mode: G.mode, cfg: c, equipes: e.map(x => ({ nom: x.nom, emo: x.emo, score: 0 })), manche: 0, main: 0, cats: [], phase: 'plateau', q: null }; mancheSuivante(); rendre(); }, finAccueil: () => { G = null; efface('partie'); ecran = 'accueil'; rendre(); },
+  rejouer: () => { modeChoisi = S.mode; commencerSolo(config(), S.pool); }, arreter: () => S.n ? finSolo() : A.accueil(), suivante: () => { if (S.vies <= 0) return finSolo(); suivanteSolo(); rendre(); }, montrerSolo: () => { S.montre = true; rendre(true); }, su: () => { S.n++; S.bons++; son('juste'); suivanteSolo(); rendre(); }, pasSu: () => { S.n++; suivanteSolo(); rendre(); },
   viderVues: () => demande('vues', () => { vues = {}; ecrit('vues', vues); rendre(true); }), retablir: () => { modifs = {}; cachees = new Set(); ecrit('modifs', modifs); ecrit('cachees', []); chargerBanque(); rendre(true); },
   mienPlus: () => { miens.push({ id: 'moi' + Date.now().toString(36), titre: '', qs: {} }); sauveMiens(); rendre(); const l = document.querySelectorAll('[data-i=titreMien]'); l[l.length - 1].focus(); }, mienMoins: v => demande('mien' + v, () => { prefs.sujets = prefs.sujets.filter(s => s !== miens[v].id); miens.splice(v, 1); sauveMiens(); rendre(true); }),
   mienQ: v => { const [x, n] = paire(v); feuille({ type: 'edit', mien: [x, n], titre: `${miens[x].titre || t('nouveauSujet')}, ${montant(n * 100)}`, d: { qf: '', qe: '', af: '', ae: '', ...miens[x].qs[n] } }); }, sansPhoto: () => { lireForm(); delete feuilleActive.d.img; feuille(feuilleActive); },
@@ -433,7 +490,7 @@ document.addEventListener('click', e => {
   if (e.target.id === 'feuille') return feuille(null);
   const b = e.target.closest('[data-a]'); if (!b || b.disabled) return;
   const a = b.dataset.a, v = b.dataset.v;
-  if (a.startsWith('p_')) { const k = a.slice(2); prefs[k] = v === 'true' ? true : v === 'false' ? false : /^\d+$/.test(v) ? +v : v; sauvePrefs(); return rendre(true); }
+  if (a.startsWith('p_')) { const k = a.slice(2); apercu = null; prefs[k] = v === 'true' ? true : v === 'false' ? false : /^\d+$/.test(v) ? +v : v; sauvePrefs(); return rendre(true); }
   A[a]?.(v);
 });
 document.addEventListener('input', e => { const i = e.target.dataset.i, v = e.target.dataset.v; if (i === 'eq') { prefs.equipes[v].nom = e.target.value.trim(); sauvePrefs(); } if (i === 'nomJeu') { G.equipes[v].nom = e.target.value.trim(); sauve(); } if (i === 'titreMien') { miens[v].titre = e.target.value.trim(); sauveMiens(); } if (e.target.id === 'mise') e.target.value = e.target.value.replace(/\D/g, ''); });

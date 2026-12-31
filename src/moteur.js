@@ -50,6 +50,19 @@ export function pigerParmi(banque, cs, n, ctx, r = Math.random) { // le même ti
   return neuves[0] || xs.reduce((a, b) => (v[a.id] <= v[b.id] ? a : b));
 }
 
+// Les exclusions restent valides même quand la sélection est petite.
+export function tirageFiltre(pool, taille, deja = [], r = Math.random) {
+  const vus = new Set(deja);
+  const frais = melange(pool.filter(c => !vus.has(c)), r);
+  const retour = melange(pool.filter(c => vus.has(c)), r);
+  return frais.concat(retour).slice(0, taille);
+}
+
+// Le tour appartient à l’équipe qui choisit la case, même en cas de réplique.
+export function tourSuivant(main, nombre, resultats) {
+  return Object.keys(resultats || {}).length ? (main + 1) % nombre : main;
+}
+
 // Sujets d'une manche : ceux que le joueur a choisis d'abord, puis les moins joués, au plus deux par grande famille.
 export function tirerSujets(banque, n, { vues = {}, choisis = [], permis = [], exclus = [], ctx = {} } = {}, r = Math.random) {
   const epuise = c => [1, 2, 3, 4, 5].some(k => !(banque.parSujet[c]?.[k] || []).some(q => !vues[q.id] && jouable(q, ctx))) ? 1e4 : 0;

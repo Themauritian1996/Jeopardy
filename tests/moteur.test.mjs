@@ -39,3 +39,20 @@ const ord = [...sujets.map(s => s[0]).filter(c => c !== 'ori'), ...col.map(c => 
 { const n = { oui: 0 }; for (let i = 0; i < 3000; i++) { const c = ord[i % ord.length], lv = 1 + i % 5;
     assert(!M.piger(B, c, lv, { medias: false })?.m); const h = M.piger(B, c, lv, { enLigne: false }); assert(!h?.m || M.LOCAUX.includes(h.m)); const t = M.piger(B, c, lv, { lecture: false }); assert(!t?.m || !M.LECTURE.includes(t.m));
     if (M.piger(B, c, lv)?.m) n.oui++; } console.log(`médias : ${nbM} questions, ${Math.round(n.oui / 30)} % des tirages quand l'option est à Oui`); }
+
+// Les deux manches épuisent la sélection avant de réutiliser un sujet.
+for (const taille of [1, 3, 6, 8, 12, 35]) {
+  const pool = ord.slice(0, taille);
+  const a = M.tirageFiltre(pool, 6), b = M.tirageFiltre(pool, 6, a);
+  for (const tour of [a, b]) {
+    assert.equal(new Set(tour).size, Math.min(6, taille));
+    assert(tour.every(c => pool.includes(c)));
+  }
+  assert.equal(new Set([...a, ...b]).size, Math.min(12, taille));
+}
+assert.equal(M.tourSuivant(0, 2, {0: 100}), 1);
+assert.equal(M.tourSuivant(1, 2, {0: -100, 1: 100}), 0);
+assert.equal(M.tourSuivant(1, 3, {2: 0}), 2);
+assert.equal(M.tourSuivant(1, 3, {}), 1);
+assert.equal(M.tourSuivant(0, 1, {0: 100}), 0);
+console.log('Sélection et alternance validées');
